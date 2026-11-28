@@ -1,0 +1,493 @@
+// Catálogo de videos citados (id → título, canal, duración). Se genera desde las listas de cada referente.
+window.VIDEOS = {
+"MODiFb4f19k": {
+"titulo": "La identidad te llevará a donde quieras estar",
+"canal": "Juan Martínez",
+"dur": "24:01"
+},
+"SUg89Z2pdTk": {
+"titulo": "Las 3 enseñanzas mas importantes que me dejó mi preparación para correr un Ironman",
+"canal": "Juan Martínez",
+"dur": "19:08"
+},
+"XAL_grx6Y8c": {
+"titulo": "Revisando 3 páginas de producto de mi estudiante. (+50k al mes con productos genéricos)",
+"canal": "Juan Martínez",
+"dur": "32:31"
+},
+"amS6TU9XRtQ": {
+"titulo": "Asume la responsabilidad de todo lo que te ocurra",
+"canal": "Juan Martínez",
+"dur": "18:56"
+},
+"lKezbsrOPNA": {
+"titulo": "La forma correcta de hacer más anuncios en tu ecommerce y vender +200.000 USD al mes",
+"canal": "Juan Martínez",
+"dur": "23:14"
+},
+"uZKvz5KhAjE": {
+"titulo": "Si entiendes esto, podrás crear anuncios que vendan +$100.000 USD para tu Ecommerce",
+"canal": "Juan Martínez",
+"dur": "24:31"
+},
+"snE4deZEtHs": {
+"titulo": "Así fue como mis estudiantes Arturo y Miguel vendieron 2 millones de dólares con su Ecommerce",
+"canal": "Juan Martínez",
+"dur": "41:58"
+},
+"NM3SG1qKZz8": {
+"titulo": "Se lo debes a quienes confían en ti",
+"canal": "Juan Martínez",
+"dur": "12:24"
+},
+"o2ciW3QGeOg": {
+"titulo": "Como tomar decisones de forma correcta",
+"canal": "Juan Martínez",
+"dur": "24:51"
+},
+"-inynpSP1EY": {
+"titulo": "NO eres lo que te pasa, eres como reaccionas",
+"canal": "Juan Martínez",
+"dur": "22:17"
+},
+"v5IIs4iSCuI": {
+"titulo": "Mi última semana en China como un dueño de marcas de Ecommerce",
+"canal": "Juan Martínez",
+"dur": "14:36"
+},
+"pSey9nps5j0": {
+"titulo": "Así fue como mi estudiante duplicó su facturación en su Ecommerce en un menos de 3 meses",
+"canal": "Juan Martínez",
+"dur": "7:19"
+},
+"eG1uzrAqTCQ": {
+"titulo": "Este es el paso a paso exacto para empezar una marca de Ecommerce exitosa",
+"canal": "Juan Martínez",
+"dur": "15:47"
+},
+"v0iX6b4xRME": {
+"titulo": "Me encontré a un estudiante que vendió $1.000.000USD con su Ecommerce (Así fue como lo hizo)",
+"canal": "Juan Martínez",
+"dur": "5:49"
+},
+"FeKDuK_Hy1I": {
+"titulo": "NO ser especial es tu poder mas grande",
+"canal": "Juan Martínez",
+"dur": "17:39"
+},
+"vjGkU9kIylQ": {
+"titulo": "El truco que te permitirá convertirte en la persona que quieras",
+"canal": "Juan Martínez",
+"dur": "16:33"
+},
+"yzYJNbkdkio": {
+"titulo": "Como elegir productos ganadores que vendan millones en tu tienda de Ecommerce",
+"canal": "Juan Martínez",
+"dur": "20:45"
+},
+"B4txDNuJ6_A": {
+"titulo": "El concepto más importante que debe entender cualquier founder de Ecommerce",
+"canal": "Juan Martínez",
+"dur": "23:48"
+},
+"jbM-BOhwWC0": {
+"titulo": "Así fue mi viaje de 1 semana en Shanghai siendo CEO de un Ecommerce",
+"canal": "Juan Martínez",
+"dur": "13:00"
+},
+"gz3o4ntybAw": {
+"titulo": "Por qué el hombre se siente tan atraído hacia las mujeres ?",
+"canal": "Juan Martínez",
+"dur": "22:44"
+},
+"-kjBaTcrqRo": {
+"titulo": "Así fue como me hice rico",
+"canal": "Juan Martínez",
+"dur": "22:44"
+},
+"D9xfMHDPZKw": {
+"titulo": "El camino se va iluminando mediante se va recorriendo",
+"canal": "Juan Martínez",
+"dur": "21:32"
+},
+"UquNt-SDnl8": {
+"titulo": "Tengo un amigo billonario y esto es lo que he aprendido de el",
+"canal": "Juan Martínez",
+"dur": "19:32"
+},
+"DrG-g0lwrKQ": {
+"titulo": "NO importa lo que hagas, a veces no será suficiente",
+"canal": "Juan Martínez",
+"dur": "15:33"
+},
+"6n_y9LB2-8Y": {
+"titulo": "La anatomía de un buen hook para anuncios de ecommerce",
+"canal": "Juan Martínez",
+"dur": "9:07"
+},
+"2Sp1dYzueqE": {
+"titulo": "Nunca jugué fútbol porque no me dio el nivel (Dijo ningún futbolista nunca)",
+"canal": "Juan Martínez",
+"dur": "21:59"
+},
+"11tJwOQg0FU": {
+"titulo": "Lo que tu papá nunca te explico sobre las mujeres",
+"canal": "Juan Martínez",
+"dur": "23:40"
+},
+"RRgHjxMlcdI": {
+"titulo": "Este emprendedor perdió su negocio por NO conocer este concepto",
+"canal": "Juan Martínez",
+"dur": "10:54"
+},
+"9QmSRWLzQYA": {
+"titulo": "Esta proveedora cometió un error que me costó +$20.000 USD y así fue como lo solucioné",
+"canal": "Juan Martínez",
+"dur": "19:26"
+},
+"PlY5DpFJ0KY": {
+"titulo": "Este concepto es aplicado por las grandes marcas de Ecommerce para vender millones de dolares",
+"canal": "Juan Martínez",
+"dur": "18:31"
+},
+"YnK72FmaLJk": {
+"titulo": "Que hacer cuando te copian una idea o un producto",
+"canal": "Juan Martínez",
+"dur": "18:37"
+},
+"oHtEyd0sa0Q": {
+"titulo": "Lo que aprendí cuando me despidieron de mi trabajo",
+"canal": "Juan Martínez",
+"dur": "15:51"
+},
+"6F5MljC6KSA": {
+"titulo": "El día que me dí cuenta que nadie iba a venir a salvarme",
+"canal": "Juan Martínez",
+"dur": "16:03"
+},
+"iUzkRTMCcjY": {
+"titulo": "La llamada que me cambió la vida",
+"canal": "Juan Martínez",
+"dur": "19:14"
+},
+"5thKwidTni4": {
+"titulo": "Estuve a punto de m0r1r congelado por una mala decisión... Esto fue lo que aprendí",
+"canal": "Juan Martínez",
+"dur": "21:30"
+},
+"mHPFcfV0IkY": {
+"titulo": "Después de ver este video todas las decisiones que tomes serán las correctas",
+"canal": "Juan Martínez",
+"dur": "23:55"
+},
+"16cT5E_X3qA": {
+"titulo": "Estos 15 minutos te cambiarán la forma de ver la vida",
+"canal": "Juan Martínez",
+"dur": "13:58"
+},
+"cuTXcurYrq4": {
+"titulo": "Este principio de marketing del que NADIE HABLA añadirá 100KUSD de ventas a tu Ecommerce",
+"canal": "Juan Martínez",
+"dur": "10:31"
+},
+"7E51JgxI9Io": {
+"titulo": "Me reuní con 2 de mis ESTUDIANTES que VENDEN +1M usd al año en China",
+"canal": "Juan Martínez",
+"dur": "15:54"
+},
+"BsUvYBjxEUg": {
+"titulo": "Entrevisté a 4 millonarios de ecommerce en una cena privada y esto fue lo que aprendí",
+"canal": "Juan Martínez",
+"dur": "22:10"
+},
+"vxqnzd8awjc": {
+"titulo": "El método definitivo para encontrar productos ganadores para Dropshipping en el 2026",
+"canal": "Juan Martínez",
+"dur": "14:01"
+},
+"idxG8pOhq1w": {
+"titulo": "SALIR DEL VALLE DE LA DECEPCIÓN EN ECOMMERCE",
+"canal": "Juan Martínez",
+"dur": "13:19"
+},
+"ll7msLQoiBQ": {
+"titulo": "VENDE EMOCIONES Y NO PRODUCTOS EN ECOMMERCE",
+"canal": "Juan Martínez",
+"dur": "9:51"
+},
+"QnXGVSmzhrw": {
+"titulo": "LA PSICOLOGÍA DETRÁS DE LOS ANUNCIOS QUE VENDEN",
+"canal": "Juan Martínez",
+"dur": "9:56"
+},
+"fh6oKC9qKGw": {
+"titulo": "LA LECCIÓN QUE ARRUINÓ UN ECOMMERCE MILLONARIO",
+"canal": "Juan Martínez",
+"dur": "13:41"
+},
+"osJA2fQW3RI": {
+"titulo": "EL ÉXITO ES TU PEOR ENEMIGO",
+"canal": "Juan Martínez",
+"dur": "15:27"
+},
+"5KnPTXWnYJs": {
+"titulo": "La Anatomía del Hook Perfecto para e-commerce",
+"canal": "Juan Martínez",
+"dur": "13:36"
+},
+"7FdJrwYmtVg": {
+"titulo": "LOS ANUNCIOS SON DESECHABLES (e-commerce)",
+"canal": "Juan Martínez",
+"dur": "10:12"
+},
+"wImuQKqYqzc": {
+"titulo": "Gaste +50mil USD en tiquetes de avion y esto fue lo que aprendi",
+"canal": "Juan Martínez",
+"dur": "18:51"
+},
+"4Fb_nUCOVWI": {
+"titulo": "Un día en mi vida en Dubai (así escalo una tienda de e-commerce)",
+"canal": "Juan Martínez",
+"dur": "18:00"
+},
+"u039-bAkiGw": {
+"titulo": "Los ANUNCIOS en e-commerce son DESECHABLES",
+"canal": "Juan Martínez",
+"dur": "9:50"
+},
+"Q1y1AAwxgdA": {
+"titulo": "RESPONDIENDO COMENTARIOS A SUSCRIPTORES",
+"canal": "Juan Martínez",
+"dur": "7:09"
+},
+"wd-QF6qy7P4": {
+"titulo": "Así es un apartamento de LUJO en Dubái por $150mil USD al año",
+"canal": "Juan Martínez",
+"dur": "13:41"
+},
+"SKti094lDPY": {
+"titulo": "Como crear una máquina de anuncios para e-commerce en 2026",
+"canal": "Juan Martínez",
+"dur": "14:40"
+},
+"cxHlfxT7nF4": {
+"titulo": "Cómo crear una MÁQUINA DE ANUNCIOS para E-commerce",
+"canal": "Juan Martínez",
+"dur": "17:36"
+},
+"TyKmM9yehSw": {
+"titulo": "La importancia de JUZGAR pero NO SENTENCIAR",
+"canal": "Juan Martínez",
+"dur": "6:12"
+},
+"NzXHk9ZzmM8": {
+"titulo": "La vida empieza cuando te IDENTIFICAS como la persona que quieres ser",
+"canal": "Juan Martínez",
+"dur": "15:47"
+},
+"PQrUus9fAJU": {
+"titulo": "Cómo funcionan los negocios en china",
+"canal": "Juan Martínez",
+"dur": "8:01"
+},
+"iuJVvpn0q1E": {
+"titulo": "ELIGIENDO PROVEEDORES EN CHINA",
+"canal": "Juan Martínez",
+"dur": "7:02"
+},
+"WTPsA3-wnuY": {
+"titulo": "Lo que aprendi de Daniel Dalen",
+"canal": "Juan Martínez",
+"dur": "11:09"
+},
+"ZJ_Po-7gcys": {
+"titulo": "Cuanto cuesta venir a China siendo emprendedor ?",
+"canal": "Juan Martínez",
+"dur": "11:54"
+},
+"TghKff6dzAE": {
+"titulo": "Visito a mi primera proveedora en China",
+"canal": "Juan Martínez",
+"dur": "23:27"
+},
+"ZgpxCtVAhik": {
+"titulo": "Convertí una landing page generica en una Máquina de Dinero",
+"canal": "Juan Martínez",
+"dur": "16:07"
+},
+"jMNrR8jmYGc": {
+"titulo": "Detrás de cámara de como empecé mi siguiente marca millonaria de Ecommerce",
+"canal": "Juan Martínez",
+"dur": "9:15"
+},
+"7bvE5WcfI00": {
+"titulo": "Así hice 12.000 USD en solo 10 días",
+"canal": "Juan Martínez",
+"dur": "13:03"
+},
+"nxMFyLCnvjs": {
+"titulo": "Aplica este principio SECRETO en tu e-commerce y ELEVA tu FACTURACIÓN",
+"canal": "Juan Martínez",
+"dur": "13:12"
+},
+"ErbPVhgEDtA": {
+"titulo": "Creando una NUEVA MARCA de Ecommerce dentro de una fábrica en CHINA",
+"canal": "Juan Martínez",
+"dur": "6:42"
+},
+"ZrrcyikaMfU": {
+"titulo": "Esta es la ESTRATEGIA con la que VENDO $150.000USD al mes por producto haciendo E-Commerce en LATAM",
+"canal": "Juan Martínez",
+"dur": "9:35"
+},
+"OHqgrzbMfqQ": {
+"titulo": "Rankeando los PEORES consejos para hacer Dropshipping en LATAM (Estás perdiendo dinero)",
+"canal": "Juan Martínez",
+"dur": "13:10"
+},
+"gV8CXmKhL9k": {
+"titulo": "Mi viaje de negocios a china (Invertí +100.000 USD)",
+"canal": "Juan Martínez",
+"dur": "18:29"
+},
+"zgvvGNkLx-c": {
+"titulo": "No ahorres, gasta más dinero y serás rico",
+"canal": "Juan Martínez",
+"dur": "7:05"
+},
+"1tzOniw1R84": {
+"titulo": "Así cree una marca millonaria en 15 minutos",
+"canal": "Juan Martínez",
+"dur": "12:32"
+},
+"axGP7DAFWl4": {
+"titulo": "Crea +60 Anuncios en 1 hora para tu E-Commerce",
+"canal": "Juan Martínez",
+"dur": "9:12"
+},
+"rAy7dZFWrcI": {
+"titulo": "Transforma tu realidad HOY con un simple paso",
+"canal": "Juan Martínez",
+"dur": "6:25"
+},
+"spjzlWvJwYc": {
+"titulo": "Como solucionar cualquier problema que tengas...",
+"canal": "Juan Martínez",
+"dur": "8:12"
+},
+"SI3CZafYJ-4": {
+"titulo": "Tus campañas en Facebook Ads fallan por esto (y lo estás ignorando)",
+"canal": "Juan Martínez",
+"dur": "8:41"
+},
+"_5iPeF2diMQ": {
+"titulo": "Análisis a pagina de producto que genera +5mil pedidos en E-Commerce",
+"canal": "Juan Martínez",
+"dur": "15:35"
+},
+"6e8Anh_2EAs": {
+"titulo": "El método definitivo para pasar de Dropshipping a Marca en el 2026",
+"canal": "Juan Martínez",
+"dur": "7:36"
+},
+"qqix2beGwGs": {
+"titulo": "Los 5 pilares principales de un E-Commerce de 100M USD",
+"canal": "Juan Martínez",
+"dur": "9:14"
+},
+"qRVxlRFBN30": {
+"titulo": "Mi viaje express a Tailandia (No fue lo que esperaba)",
+"canal": "Juan Martínez",
+"dur": "6:57"
+},
+"S1btCTwH3Rk": {
+"titulo": "Cómo VENDERTE como un PRODUCTO (y cerrar más negocios)",
+"canal": "Juan Martínez",
+"dur": "9:46"
+},
+"NrtVHrcAOsc": {
+"titulo": "Un día en la vida de un emprendedor en sus 20s (versión Qatar)",
+"canal": "Juan Martínez",
+"dur": "10:38"
+},
+"_cUyFjt_kpY": {
+"titulo": "Asi se arma un equipo de marketing para E-Commerce en 2026",
+"canal": "Juan Martínez",
+"dur": "7:29"
+},
+"H6x3bRLnZB8": {
+"titulo": "Marca de suplementos domina el mercado Americano (información filtrada)",
+"canal": "Juan Martínez",
+"dur": "8:37"
+},
+"40Ae3InCBkc": {
+"titulo": "El Dinero Es Una Ilusión (Así Funciona El Sistema)",
+"canal": "Juan Martínez",
+"dur": "5:24"
+},
+"3wIzezDBNx0": {
+"titulo": "Nadie Compra Por Lógica (La Verdad del E-Commerce)",
+"canal": "Juan Martínez",
+"dur": "6:23"
+},
+"tu5x-aNeWrw": {
+"titulo": "Cómo desbloquear 10.000 USD mensuales extras en tu tienda de Shopify (2026)",
+"canal": "Juan Martínez",
+"dur": "6:42"
+},
+"F-bty_k1LdE": {
+"titulo": "Esta empresa perdió 10M USD a propósito (Caso de estudio IM8)",
+"canal": "Juan Martínez",
+"dur": "7:55"
+},
+"RR4rOgb83WQ": {
+"titulo": "Gaste $50.000 USD en mi viaje a Qatar (1 semana en mi vida)",
+"canal": "Juan Martínez",
+"dur": "11:03"
+},
+"cZqgZrm2RB8": {
+"titulo": "Así fue como entré al Top 10 de las empresas que más venden por E-Commerce en Colombia (Dropi)",
+"canal": "Juan Martínez",
+"dur": "10:58"
+},
+"63CLXYZSVR0": {
+"titulo": "Como está empresa ha vendido 100M USD en 11 meses (caso de estudio)",
+"canal": "Juan Martínez",
+"dur": "6:25"
+},
+"4oMEH1kKnoc": {
+"titulo": "Los productos ganadores no existen...",
+"canal": "Juan Martínez",
+"dur": "4:31"
+},
+"mW2jUVN_b2M": {
+"titulo": "Caso de estudio: +10M USD en ventas (Estrategia Interna Filtrada)",
+"canal": "Juan Martínez",
+"dur": "12:31"
+},
+"tVIxNW2QJa4": {
+"titulo": "Como crear marcas escalables de e-commerce en LATAM 2026",
+"canal": "Juan Martínez",
+"dur": "5:15"
+},
+"ovNj5MxbNn8": {
+"titulo": "Curso gratis de Facebook ADS para este 2026 en E-commerce / Dropshipping",
+"canal": "Juan Martínez",
+"dur": "10:12"
+},
+"k0EEymeYVsE": {
+"titulo": "Pasa de DROPSHIPPER a CEO de una MARCA",
+"canal": "Juan Martínez",
+"dur": "6:36"
+},
+"KeAzKL_2ZgE": {
+"titulo": "VENDER CARO en ecommerce puede MULTIPLICAR tus ganancias",
+"canal": "Juan Martínez",
+"dur": "5:58"
+},
+"0xYmJ9wcxy4": {
+"titulo": "Mastermind filtrado: cómo vender $5M con eCommerce",
+"canal": "Juan Martínez",
+"dur": "19:51"
+}
+};

@@ -169,7 +169,7 @@ p { margin: 0; }
 
 /* El mapa: ocupa toda la pantalla y se recorre con el dedo */
 body.en-mapa { overflow: hidden; }
-body.en-mapa main { max-width: none; padding: 0; height: calc(100dvh - 65px); }
+body.en-mapa main { max-width: none; padding: 0; flex: none; min-height: 0; height: calc(var(--alto, 100dvh) - 65px); }
 .mapa {
   position: relative; width: 100%; height: 100%; overflow: auto; overscroll-behavior: contain;
   touch-action: pan-x pan-y; cursor: grab; scrollbar-width: none;
@@ -382,7 +382,7 @@ pre.prompt {
   .tabs a[aria-current="page"] { box-shadow: none; background: transparent; color: var(--texto-fuerte); }
   .tabs a[aria-current="page"] i { color: var(--texto-fuerte); }
   main { padding: 28px 16px calc(96px + env(safe-area-inset-bottom)); }
-  body.en-mapa main { height: calc(100dvh - 53px - 61px - env(safe-area-inset-bottom)); }
+  body.en-mapa main { height: calc(var(--alto, 100dvh) - 53px - 61px - env(safe-area-inset-bottom)); }
   .mapa-ui { bottom: calc(72px + env(safe-area-inset-bottom)); padding: 0 12px; }
   .mapa-pista { top: 64px; white-space: normal; text-align: center; width: max-content; max-width: calc(100% - 32px); }
   .aviso-copiado { bottom: calc(84px + env(safe-area-inset-bottom)); }
@@ -517,3 +517,14 @@ button.chip { cursor: pointer; font: inherit; font-size: 14px; }
 .lista-videos { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
 .lista-videos li { display: flex; gap: 10px; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--borde); padding: 8px 0; }
 .lista-videos a { color: inherit; }
+
+/* Conceptos como tarjetas de texto (sin miniaturas repetidas) */
+.bloque { margin-top: 44px; }
+.concepto-card.texto { position: relative; height: 100%; }
+.concepto-card.texto .concepto-txt { padding: 18px 44px 18px 18px; gap: 6px; }
+.concepto-card.texto .concepto-txt small { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.concepto-ir { position: absolute; top: 18px; right: 16px; font-size: 18px; color: var(--texto-2); }
+@media (max-width: 767px) {
+  .conceptos { grid-template-columns: 1fr; }
+  .concepto-card.texto .concepto-txt small { display: -webkit-box; }
+}

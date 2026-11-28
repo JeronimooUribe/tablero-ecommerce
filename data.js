@@ -22,15 +22,26 @@ window.TABLERO = {
   ],
 
   referentes: [
-    { nombre: "Jesús Martínez", url: "https://www.youtube.com/@Jemartinezg", estado: "en curso", total: 98, procesados: 0,
-      quien: "Fundador de marcas de e-commerce en LATAM (Colombia), con fábricas en China. Enseña marca, anuncios y escala." },
+    { nombre: "Juan Martínez", url: "https://www.youtube.com/@Jemartinezg", estado: "en curso", total: 98, procesados: 21,
+      quien: "Colombiano, fundador de marcas de e-commerce (ProSox, Hydra) y mentor de un programa. Enseña marca, producto, páginas y anuncios para LATAM. Sus cifras de ventas son autodeclaradas." },
   ],
   siguientes: [],
 
-  // Catálogo de videos citados: id → título, canal y duración.
-  videos: {},
 
-  dificiles: [],
+  dificiles: [
+    { p: "¿Las cifras de ventas que da Juan (10 millones de dólares, estudiantes con 1 millón al mes) están verificadas?",
+      r: "No. Son autodeclaradas en videos que también promocionan su programa. Sirven para entender la lógica, no como prueba de que funcionará igual para ti." },
+    { p: "¿Subir el precio nunca baja la conversión?",
+      r: "Juan dice que con subidas ligeras no cambia, pero no muestra datos. Depende del producto y del mercado: sube en escalones y mide tu tasa de conversión antes y después." },
+    { p: "¿De verdad el contenido es el 99 % del negocio?",
+      r: "Es una exageración para marcar prioridad. Sin producto con margen, operación que entregue y caja para el inventario, el mejor contenido no sostiene el negocio." },
+    { p: "¿La estructura de las campañas no importa nada?",
+      r: "Juan la minimiza frente a los creativos. En la práctica, presupuesto, stock, costos y cómo lees las métricas también deciden. Lo cierto es que sin buenos creativos ninguna estructura salva." },
+    { p: "¿Margen de 5× y ticket de 150.000 pesos son una regla del mercado?",
+      r: "Son reglas personales de Juan para que haya espacio para la pauta. Úsalas como filtro inicial y ajústalas con tus costos reales." },
+    { p: "¿Crear un enemigo de marca siempre funciona?",
+      r: "No. Juan mismo dice que es de doble filo: si se exagera, genera rechazo. Además, afirma que la necesidad de pertenecer está \"100 % comprobada\" sin dar fuente." },
+  ],
 
   notebooklm: {
     pasos: [

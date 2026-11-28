@@ -2,6 +2,7 @@
   const D = window.TABLERO;
   D.esferas = window.ESFERAS || [];
   D.conceptos = window.CONCEPTOS || [];
+  D.videos = window.VIDEOS || {};
   const app = document.getElementById('app');
   const hoja = document.getElementById('hoja');
   const velo = document.getElementById('velo');
@@ -9,6 +10,9 @@
   const bloque = id => D.bloques.find(b => b.id === id);
   const esfera = n => D.esferas.find(e => e.n === n);
   const reducido = matchMedia('(prefers-reduced-motion: reduce)');
+  // Alto real de la ventana: 100dvh no siempre coincide (vistas embebidas, barras del navegador).
+  const fijarAlto = () => document.documentElement.style.setProperty('--alto', innerHeight + 'px');
+  fijarAlto(); addEventListener('resize', fijarAlto);
 
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const parrafos = s => esc(s).split(/\n{2,}/).map(p => `<p>${p.replace(/\n/g, '<br>')}</p>`).join('');
@@ -78,9 +82,9 @@ Termina con 3 preguntas de práctica y sus respuestas.`;
   function vistaConceptos() {
     const grupos = (D.gruposConceptos || []).map((g, gi) => {
       const items = CONC.filter(c => c.grupo === g.id).map((c, i) => `
-        <li class="entra" style="--i:${gi + i}"><a class="concepto-card" href="#/concepto/${c.id}">
-          ${c.video ? `<img src="https://i.ytimg.com/vi/${c.video.id}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">` : '<span class="sin-video"><i class="ph-bold ph-book-open-text"></i></span>'}
-          <span class="concepto-txt"><strong>${esc(c.nombre)}</strong><small>${esc(c.que.split('. ')[0])}.</small></span></a></li>`).join('');
+        <li class="entra" style="--i:${gi + i}"><a class="concepto-card texto" href="#/concepto/${c.id}">
+          <span class="concepto-txt"><strong>${esc(c.nombre)}</strong><small>${esc(c.que)}</small></span>
+          <i class="ph-bold ph-arrow-up-right concepto-ir" aria-hidden="true"></i></a></li>`).join('');
       return items ? `<section class="bloque"><div class="bloque-cab"><h2>${esc(g.nombre)}</h2><p>${esc(g.idea)}</p></div><ul class="conceptos">${items}</ul></section>` : '';
     }).join('');
     return `<section class="entra"><h1>Conceptos clave</h1>
@@ -113,13 +117,13 @@ Termina con 3 preguntas de práctica y sus respuestas.`;
 
   // ---------- El mapa ----------
   // Los bloques van en círculo alrededor del centro y sus esferas se abren en abanico hacia afuera.
-  const W = 1800, H = 1600, C = { x: 900, y: 800 }, R_BLOQUE = 440, R_ESFERA = 230;
+  const W = 1800, H = 1600, C = { x: 900, y: 800 }, R_BLOQUE = 450, R_ESFERA = 255;
   function geometria() {
     const pb = {}, pe = {}, k = D.bloques.length;
     D.bloques.forEach((b, i) => {
       const a = -Math.PI / 2 + (i * 2 * Math.PI) / k;
       pb[b.id] = { x: C.x + Math.cos(a) * R_BLOQUE, y: C.y + Math.sin(a) * R_BLOQUE * 0.92 };
-      const es = D.esferas.filter(e => e.bloque === b.id), m = es.length, paso = m > 3 ? 0.5 : 0.7;
+      const es = D.esferas.filter(e => e.bloque === b.id), m = es.length, paso = m > 3 ? 0.55 : 0.8;
       es.forEach((e, j) => {
         const ang = a + (j - (m - 1) / 2) * paso;
         pe[e.n] = { x: pb[b.id].x + Math.cos(ang) * R_ESFERA, y: pb[b.id].y + Math.sin(ang) * R_ESFERA };
