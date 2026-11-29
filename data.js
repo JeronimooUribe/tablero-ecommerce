@@ -22,7 +22,7 @@ window.TABLERO = {
   ],
 
   referentes: [
-    { nombre: "Juan Martínez", url: "https://www.youtube.com/@Jemartinezg", estado: "en curso", total: 98, procesados: 21,
+    { nombre: "Juan Martínez", url: "https://www.youtube.com/@Jemartinezg", estado: "en curso", total: 98, procesados: 49,
       quien: "Colombiano, fundador de marcas de e-commerce (ProSox, Hydra) y mentor de un programa. Enseña marca, producto, páginas y anuncios para LATAM. Sus cifras de ventas son autodeclaradas." },
   ],
   siguientes: [],
@@ -41,6 +41,14 @@ window.TABLERO = {
       r: "Son reglas personales de Juan para que haya espacio para la pauta. Úsalas como filtro inicial y ajústalas con tus costos reales." },
     { p: "¿Crear un enemigo de marca siempre funciona?",
       r: "No. Juan mismo dice que es de doble filo: si se exagera, genera rechazo. Además, afirma que la necesidad de pertenecer está \"100 % comprobada\" sin dar fuente." },
+    { p: "¿Landing page sí o no? En un video un alumno dice que se ve de bajo nivel y en otro Juan pone de ejemplo una marca con 12 landings.",
+      r: "Las dos cosas encajan: lo que resta es la landing genérica de dropshipping con ofertas de relleno. Una página por audiencia, con estética de marca y que termina en la misma ficha y checkout, sí suma." },
+    { p: "¿Vale todo con la aversión a la pérdida?",
+      r: "No. Funciona porque es real (Kahneman y Tversky la documentaron), pero inventar o exagerar riesgos, sobre todo de salud, es manipular, puede violar las políticas de Meta y destruye la confianza. Juan mismo pide cuidar esa línea, aunque uno de sus ejemplos la cruza." },
+    { p: "¿De verdad el 90 % de los emprendedores se queda en el valle de la decepción?",
+      r: "Es una cifra sin fuente. La idea del valle (crecimiento exponencial, expectativa lineal) es útil para no rendirse por ansiedad, pero persistir no salva un producto sin margen o sin mercado: los datos deciden cuándo cambiar." },
+    { p: "¿No existen atajos, como dice Juan?",
+      r: "No existen atajos para las bases (producto, oferta, contenido), pero sí aceleradores legítimos: un mentor, buen proveedor, capital o un equipo. Lo que no funciona son las trampas, como las reseñas falsas que le costaron el trabajo." },
   ],
 
   notebooklm: {

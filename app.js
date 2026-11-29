@@ -9,6 +9,8 @@
   const hojaCuerpo = document.getElementById('hoja-cuerpo');
   const bloque = id => D.bloques.find(b => b.id === id);
   const esfera = n => D.esferas.find(e => e.n === n);
+  // Una esfera cita varios minutos del mismo video: se cuentan los videos distintos.
+  const nVideos = e => new Set((e.videos || []).map(v => v.id)).size;
   const reducido = matchMedia('(prefers-reduced-motion: reduce)');
   // Alto real de la ventana: 100dvh no siempre coincide (vistas embebidas, barras del navegador).
   const fijarAlto = () => document.documentElement.style.setProperty('--alto', innerHeight + 'px');
@@ -117,16 +119,19 @@ Termina con 3 preguntas de práctica y sus respuestas.`;
 
   // ---------- El mapa ----------
   // Los bloques van en círculo alrededor del centro y sus esferas se abren en abanico hacia afuera.
-  const W = 1800, H = 1600, C = { x: 900, y: 800 }, R_BLOQUE = 450, R_ESFERA = 255;
+  // Valores buscados para que ningún nodo se encime con hasta 5 esferas por bloque:
+  // el radio del abanico crece 60 px por cada esfera sobre 3 y la separación en el arco se mantiene en 210 px.
+  const W = 2040, H = 2000, C = { x: 1020, y: 1000 }, R_BLOQUE = 600, R_ESFERA = 280, ARCO = 210;
   function geometria() {
     const pb = {}, pe = {}, k = D.bloques.length;
     D.bloques.forEach((b, i) => {
       const a = -Math.PI / 2 + (i * 2 * Math.PI) / k;
       pb[b.id] = { x: C.x + Math.cos(a) * R_BLOQUE, y: C.y + Math.sin(a) * R_BLOQUE * 0.92 };
-      const es = D.esferas.filter(e => e.bloque === b.id), m = es.length, paso = m > 3 ? 0.55 : 0.8;
+      const es = D.esferas.filter(e => e.bloque === b.id), m = es.length;
+      const r = R_ESFERA + Math.max(0, m - 3) * 60, paso = ARCO / r;
       es.forEach((e, j) => {
         const ang = a + (j - (m - 1) / 2) * paso;
-        pe[e.n] = { x: pb[b.id].x + Math.cos(ang) * R_ESFERA, y: pb[b.id].y + Math.sin(ang) * R_ESFERA };
+        pe[e.n] = { x: pb[b.id].x + Math.cos(ang) * r, y: pb[b.id].y + Math.sin(ang) * r };
       });
     });
     return { pb, pe };
@@ -193,7 +198,7 @@ Termina con 3 preguntas de práctica y sus respuestas.`;
     app.dataset.vista = 'mapa';
     document.body.classList.add('en-mapa');
     const m = document.getElementById('mapa');
-    const inicial = innerWidth < 768 ? 0.7 : 0.85;
+    const inicial = innerWidth < 768 ? 0.55 : 0.7;
     zoom = inicial;
     aplicarZoom(inicial, { x: C.x * inicial, y: C.y * inicial });
     m.scrollLeft = C.x * zoom - m.clientWidth / 2; m.scrollTop = C.y * zoom - m.clientHeight / 2;
@@ -238,7 +243,7 @@ Termina con 3 preguntas de práctica y sus respuestas.`;
         <span class="tag c-${b.color}">${esc(b.nombre)}</span>
         <h2 id="hoja-titulo">${esc(e.titulo)}</h2>
         <p class="pregunta">${esc(e.pregunta)}</p>
-        <div class="ficha-datos"><span class="tag c-gris">${(e.videos || []).length} ${(e.videos || []).length === 1 ? 'video' : 'videos'} de fuente</span></div>
+        <div class="ficha-datos"><span class="tag c-gris">${nVideos(e)} ${nVideos(e) === 1 ? 'video' : 'videos'} de fuente</span></div>
       </div>
       ${e.esencial?.length ? `<div class="panel esencial"><h3>Lo esencial</h3><ol class="puntos">${e.esencial.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div>` : ''}
       ${ppc.length ? `<div class="panel"><dl class="ppc">${ppc.map(([t, v]) => `<div><dt>${t}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></div>` : ''}
