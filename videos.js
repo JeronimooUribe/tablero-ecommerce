@@ -939,5 +939,10 @@ window.VIDEOS = {
 "titulo": "EMPRESARIA CON 18 AÑOS: ¿Cómo gestiono mi dinero?",
 "canal": "Antonia Villa",
 "dur": "14:53"
+},
+"0tWDp-78bWk": {
+"titulo": "Crea Tu segundo ingreso: Dropshipping con IA en Latinoamerica explicado DESDE CERO en 2026",
+"canal": "Esteban Hype",
+"dur": "28:41"
 }
 };

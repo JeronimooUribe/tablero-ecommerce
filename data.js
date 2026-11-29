@@ -32,9 +32,13 @@ window.TABLERO = {
       quien: "Australiano, fundador de The Oodie y jurado de Shark Tank Australia. Es el de resultados más comprobables del tablero: la prensa financiera (AFR, Forbes Australia) reporta que The Oodie pasó los 500 millones de dólares australianos en ventas. Aporta diferenciación, optimización de la página, influenciadores, operación (ficha técnica, bodega tercerizada, pronóstico) y contratar. Se tomaron 27 de sus 139 videos largos, los de negocio. Vende mentoría y tiene enlaces de afiliado; sus cifras finas son dichas por él." },
     { nombre: "Antonia Villa", url: "https://www.youtube.com/@antoecom_", estado: "aprendido", total: 21, procesados: 21,
       quien: "Colombiana de unos 20 años; enseña dropshipping contra entrega con Dropi y tiene la comunidad más grande del directorio de Dropi (unos 720.000 seguidores). Aporta lo que nadie más tenía: la operación de contra entrega en Colombia (formulario, confirmación, novedades, transportadoras, métricas en pesos). Se tomaron 21 de sus 125 videos largos: su curso por capítulos y los de método; el resto son estilo de vida y entrevistas a alumnos. Vende mentoría; sus cifras y las de sus alumnos son dichas por ella." },
+    { nombre: "Esteban Hype", url: "https://www.youtube.com/@estebanhype", estado: "aprendido", total: 1, procesados: 1,
+      quien: "De Medellín; su comunidad está entre las 4 más grandes del directorio de Dropi. Casi todo su contenido son videos cortos: en YouTube tiene un solo video largo de negocio, y es sobre todo promoción de su academia. Aporta poco y concreto: vender en otros países de Dropi (Ecuador y Panamá cobran en dólares) y la regla de vender a unas tres veces el costo. Sus cifras son dichas por él." },
   ],
   siguientes: [
-    { nombre: "Esteban Hype", por: "Medellín; entre las 4 comunidades más grandes del directorio de Dropi. Dropshipping en Colombia; sus ventas son autodeclaradas." },
+    { nombre: "Ben Francis (Gymshark)", por: "Inglés; fundó Gymshark a los 19 años. Resultados públicos: la marca fue valorada en más de 1.000 millones de libras en 2020 y sus ventas salen en sus estados financieros. Canal de 286.000 suscriptores." },
+    { nombre: "Andrey Business", por: "Bucaramanga; dropshipping contra entrega en Latinoamérica, comunidad del directorio de Dropi. Sus ventas son autodeclaradas." },
+    { nombre: "Ezra Firestone (Smart Marketer)", por: "Estadounidense; fundador de marcas de e-commerce y de una agencia de anuncios. Sus resultados se conocen sobre todo por lo que él publica." },
   ],
 
 
