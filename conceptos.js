@@ -469,4 +469,12 @@ window.CONCEPTOS = [
     enTema: "Antonia lo quiere entre 10 y 20 %. Con contra entrega, calcúlalo sobre lo entregado: con los pedidos de Shopify se ve mejor de lo que es.",
     pregunta: { p: "Gastaste 1 millón en anuncios y te entregaron ventas por 6 millones. ¿Cuál es tu porcentaje de publicidad?", r: "Cerca de 17 % (1 ÷ 6)." },
     video: { id: "xDr9GJHM8g4", t: "20:18" } },
+
+  // Séptimo referente: Ben Francis (Gymshark)
+  { id: "estilo-de-vida", grupo: "negocio", nombre: "Negocio de estilo de vida",
+    que: "Un negocio pequeño, de una a pocas personas, del que los dueños viven bien con la utilidad, sin buscar volverse una empresa grande.",
+    analogia: "Es la panadería del barrio que da para vivir bien, frente a la cadena que abre locales en todo el país.",
+    enTema: "Ben Francis dice que dar el salto a empresa trae más riesgo, más horas y más costos (el equipo se come la utilidad), y que en la mayoría de casos quedarse pequeño tiene sentido.",
+    pregunta: { p: "¿Qué cambia cuando pasas de negocio de estilo de vida a empresa?", r: "Contratas equipo y sistemas: crece la base de costos y el riesgo, y la utilidad del dueño baja al principio a cambio de poder crecer más." },
+    video: { id: "zXpD_ERK-tw", t: "8:26" } },
 ];

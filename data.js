@@ -34,9 +34,10 @@ window.TABLERO = {
       quien: "Colombiana de unos 20 años; enseña dropshipping contra entrega con Dropi y tiene la comunidad más grande del directorio de Dropi (unos 720.000 seguidores). Aporta lo que nadie más tenía: la operación de contra entrega en Colombia (formulario, confirmación, novedades, transportadoras, métricas en pesos). Se tomaron 21 de sus 125 videos largos: su curso por capítulos y los de método; el resto son estilo de vida y entrevistas a alumnos. Vende mentoría; sus cifras y las de sus alumnos son dichas por ella." },
     { nombre: "Esteban Hype", url: "https://www.youtube.com/@estebanhype", estado: "aprendido", total: 1, procesados: 1,
       quien: "De Medellín; su comunidad está entre las 4 más grandes del directorio de Dropi. Casi todo su contenido son videos cortos: en YouTube tiene un solo video largo de negocio, y es sobre todo promoción de su academia. Aporta poco y concreto: vender en otros países de Dropi (Ecuador y Panamá cobran en dólares) y la regla de vender a unas tres veces el costo. Sus cifras son dichas por él." },
+    { nombre: "Ben Francis", url: "https://www.youtube.com/@BenFrancis", estado: "aprendido", total: 21, procesados: 21,
+      quien: "Inglés; fundó Gymshark a los 19 años cosiendo la ropa él mismo. Resultados públicos: en 2020 un fondo compró cerca del 21 % con una valoración de más de 1.000 millones de libras, reportada por la prensa. Aporta cómo crecer con comunidad y atletas, probar por escalones, invertir en la operación antes de que haga falta y contratar gente mejor que tú. Se tomaron 21 de sus 90 videos largos, los de negocio; sus cifras anuales son dichas por él." },
   ],
   siguientes: [
-    { nombre: "Ben Francis (Gymshark)", por: "Inglés; fundó Gymshark a los 19 años. Resultados públicos: la marca fue valorada en más de 1.000 millones de libras en 2020 y sus ventas salen en sus estados financieros. Canal de 286.000 suscriptores." },
     { nombre: "Andrey Business", por: "Bucaramanga; dropshipping contra entrega en Latinoamérica, comunidad del directorio de Dropi. Sus ventas son autodeclaradas." },
     { nombre: "Ezra Firestone (Smart Marketer)", por: "Estadounidense; fundador de marcas de e-commerce y de una agencia de anuncios. Sus resultados se conocen sobre todo por lo que él publica." },
   ],
@@ -107,6 +108,10 @@ window.TABLERO = {
       r: "No. Comprar o usar perfiles ajenos viola las políticas de Meta y, si te detectan, se caen todas las cuentas ligadas. El respaldo legítimo es otro: empresa verificada, dos administradores de confianza con su perfil real y una segunda cuenta publicitaria en tu portafolio." },
     { p: "Ella dice que más del 70 % de sus alumnos entra a la mentoría con un préstamo. ¿Me endeudo para aprender?",
       r: "Mejor no de entrada. Con lo gratis del tablero y unos 400.000 a 600.000 pesos de pauta (su propia cifra) puedes probar si te va bien en el negocio. Si después pagas un curso, que sea con plata que no necesitas para vivir y sabiendo que nadie garantiza resultados." },
+    { p: "Si hago lo mismo que Gymshark (regalar ropa a influenciadores y hacer eventos), ¿me irá igual?",
+      r: "No hay garantía, y Ben Francis lo dice: parte de su éxito fue la época (casi nadie mandaba producto a youtubers) y un producto que no existía. Lo copiable es el principio: hacer lo que tu propia comunidad quiere, escoger a los que la representan de verdad y probar cada paso con poca plata." },
+    { p: "¿Tengo que crecer hasta volverme una empresa grande?",
+      r: "No. Ben Francis, que llevó Gymshark a más de 1.000 millones de libras, dice que en la mayoría de casos tiene sentido quedarse como negocio pequeño que da buena vida: crecer trae más riesgo, más horas y más costos fijos." },
   ],
 
   notebooklm: {

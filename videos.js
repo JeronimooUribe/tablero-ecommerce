@@ -944,5 +944,110 @@ window.VIDEOS = {
 "titulo": "Crea Tu segundo ingreso: Dropshipping con IA en Latinoamerica explicado DESDE CERO en 2026",
 "canal": "Esteban Hype",
 "dur": "28:41"
+},
+"Zp3FidNWZpg": {
+"titulo": "Building Gymshark Into a $1 BILLION Dollar Brand",
+"canal": "Ben Francis",
+"dur": "39:40"
+},
+"GcjvJ4ZHlLk": {
+"titulo": "GROWING GYMSHARK TO A BILLION: The in depth story | Ben Francis Podcast",
+"canal": "Ben Francis",
+"dur": "37:31"
+},
+"54aO00i3V-Y": {
+"titulo": "MY START-UP STORY: HOW I CREATED GYMSHARK | Ben Francis Podcast Interview",
+"canal": "Ben Francis",
+"dur": "31:30"
+},
+"JRo3_W8S8i8": {
+"titulo": "GYMSHARK IS A $1.45BILLION BRAND - HOW IT HAPPENED",
+"canal": "Ben Francis",
+"dur": "13:01"
+},
+"tILNz7fWbA8": {
+"titulo": "Why I Turn Down 99% Of Gymshark Athletes",
+"canal": "Ben Francis",
+"dur": "6:55"
+},
+"q5rqFq0OwWE": {
+"titulo": "HOW TO BECOME A GYMSHARK ATHLETE | How we recruit for the Gymshark team",
+"canal": "Ben Francis",
+"dur": "15:38"
+},
+"X7TF-ysIR8M": {
+"titulo": "Designing A Gymshark Product From Start To Finish",
+"canal": "Ben Francis",
+"dur": "9:45"
+},
+"jrsu6bSIptY": {
+"titulo": "HOW WE DESIGN GYMSHARK PRODUCT - Full Walkthrough of the Process",
+"canal": "Ben Francis",
+"dur": "7:54"
+},
+"OpKLCGoYZ4Q": {
+"titulo": "15,000 GYMSHARK ORDERS A DAY | Becoming a global brand!",
+"canal": "Ben Francis",
+"dur": "11:48"
+},
+"Mv_HpZe6cH4": {
+"titulo": "HOW WE CAN SHIP UP TO 50,000 ORDERS PER DAY - NEW GYMSHARK WAREHOUSE TOUR",
+"canal": "Ben Francis",
+"dur": "11:54"
+},
+"_3NFgyvoLrw": {
+"titulo": "LOOK INSIDE GYMSHARK'S BLACK FRIDAY - FULL ACCESS TO OUR BIGGEST SALE PLANNING",
+"canal": "Ben Francis",
+"dur": "10:18"
+},
+"zXpD_ERK-tw": {
+"titulo": "HOW YOU CAN SCALE YOUR BUSINESS FAST: 1 TO 400 STAFF IN 7 YEARS | Gymshark",
+"canal": "Ben Francis",
+"dur": "12:58"
+},
+"n6wD_SisZmk": {
+"titulo": "EVER WANTED TO QUIT GYMSHARK? HOW WE SCALED SO QUICKLY | IN DEPTH Q&A",
+"canal": "Ben Francis",
+"dur": "17:59"
+},
+"21KB2lo1JHs": {
+"titulo": "MY BEST ADVICE: HOW YOU CAN GROW YOUR OWN BUSINESS",
+"canal": "Ben Francis",
+"dur": "13:12"
+},
+"xPjP4_Yedb4": {
+"titulo": "Five ways to grow your business in 2022",
+"canal": "Ben Francis",
+"dur": "8:12"
+},
+"Ytar0A6x0Ks": {
+"titulo": "GYMSHARK OWNER REACTS TO YOUR BUSINESSES",
+"canal": "Ben Francis",
+"dur": "43:03"
+},
+"HUCeRoxfMhk": {
+"titulo": "$500M REVENUE, LOCKDOWN & THE DEAL OF A LIFETIME | Gymshark's 2020 Year in Review",
+"canal": "Ben Francis",
+"dur": "8:23"
+},
+"3vgQEUJfANA": {
+"titulo": "GYMSHARK'S $300 MILLION YEAR - HOW WE DID IT: 2019 Year in Review",
+"canal": "Ben Francis",
+"dur": "7:13"
+},
+"rNj444A2GFU": {
+"titulo": "What no one tells you about being a CEO...",
+"canal": "Ben Francis",
+"dur": "14:52"
+},
+"2zQh9Phv2wE": {
+"titulo": "Why The World's Biggest Brands All Go To Sri Lanka",
+"canal": "Ben Francis",
+"dur": "19:00"
+},
+"ivhh_e-FyaA": {
+"titulo": "I'm Not Gymshark CEO Anymore",
+"canal": "Ben Francis",
+"dur": "15:37"
 }
 };
