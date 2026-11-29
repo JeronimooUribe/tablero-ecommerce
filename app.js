@@ -413,7 +413,7 @@ Termina con 3 preguntas de práctica y sus respuestas.`;
       </article>`;
     }).join('');
     return `<section class="entra"><h1>Referentes</h1><p class="bajada">De quién sale lo que dice el tablero. Cuando se termina uno, se busca el siguiente y el tablero sigue creciendo.</p></section>
-      <div class="metodos" style="margin-top:20px">${refs}</div>
+      <div class="metodos refs" style="margin-top:20px">${refs}</div>
       ${(D.siguientes || []).length ? `<section class="seccion"><h2>Los siguientes en la fila</h2><ul class="lista-videos">${D.siguientes.map(s => `<li><span><strong>${esc(s.nombre)}</strong> · ${esc(s.por)}</span></li>`).join('')}</ul></section>` : ''}
       <p class="fuentes-link">Actualizado ${esc(D.actualizado)}.</p>`;
   }
