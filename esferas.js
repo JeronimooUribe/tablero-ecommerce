@@ -811,6 +811,7 @@ window.ESFERAS = [
       { id: "_MoC-dJMSyg", t: "0:00", nota: "Tres controles contra devoluciones" },
       { id: "eJWdopHZm7Y", t: "0:00", nota: "Resultados de dos días vendiendo por chat" },
       { id: "hawHefQAdoo", t: "0:00", nota: "Un bot de IA que vende por chat" },
+      { id: "r-hsNLEeMhk", t: "2:02", nota: "Primero el producto, después el precio" },
     ],
   },
 
