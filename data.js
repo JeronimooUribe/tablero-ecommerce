@@ -44,10 +44,10 @@ window.TABLERO = {
       quien: "Andrés Orjuela, de Facatativá; comunidad del directorio de Dropi y unos 31.000 suscriptores. Aporta cómo vender por WhatsApp sin tienda (anuncios de mensajes, guion, etiquetas, catálogo), las bodegas mayoristas del centro de Bogotá y cómo poner el precio. Se tomaron 15 de sus 139 videos largos. Cerró el canal en 2026 para dedicarse a su e-commerce; sus cifras son dichas por él." },
     { nombre: "Steven Creaccion", url: "https://www.youtube.com/@steven.creaccion", estado: "aprendido", total: 8, procesados: 8,
       quien: "Colombiano; comunidad del directorio de Dropi y unos 28.000 suscriptores. Aporta la cara mala de Dropi (garantías que no se resuelven) y cómo volvió, lo que de verdad retiró frente a lo que entró, y cómo usa IA para validar ideas y montar el negocio. Se tomaron 8 de sus 51 videos largos; el resto son tutoriales de herramientas. Vende comunidad y enlaces de referido; sus cifras son dichas por él." },
+    { nombre: "The Ecom King", url: "https://www.youtube.com/@THEECOMKING", estado: "aprendido", total: 11, procesados: 11,
+      quien: "Kamil Sattar, inglés; uno de los canales de dropshipping más grandes del mundo (unos 620.000 suscriptores). Aporta anuncios con IA (imágenes baratas para probar muchas variantes), Meta tras Andrómeda, buscar productos empezando por el problema y el margen mínimo por unidad. Se tomaron 11 de sus más de 500 videos largos; sus títulos exageran, vende cursos y tiene enlaces de afiliado, y sus cifras son dichas por él." },
   ],
-  siguientes: [
-    { nombre: "Kamil Sattar (Ecom King)", por: "Inglés; uno de los canales de e-commerce más grandes del mundo. Sus resultados se conocen sobre todo por lo que él publica." },
-  ],
+  siguientes: [],
 
 
   dificiles: [

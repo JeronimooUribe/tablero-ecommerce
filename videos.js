@@ -1364,5 +1364,60 @@ window.VIDEOS = {
 "titulo": "Clase 4 | Cómo Encontrar Productos Ganadores ¡Curso Dropshipping!",
 "canal": "Steven Creaccion",
 "dur": "15:49"
+},
+"WlF-IPMFUuU": {
+"titulo": "How I Make AI Static Ads With Claude That Print Money (lazy a$$ version)",
+"canal": "The Ecom King",
+"dur": "19:35"
+},
+"MLCNXcF_brM": {
+"titulo": "How to Create AI UGC Ads That Get 3.8x ROAS (Full Tutorial)",
+"canal": "The Ecom King",
+"dur": "38:14"
+},
+"MdJsgrzMfH8": {
+"titulo": "STOP Using Video Ads: Why AI Images For Dropshipping Are Winning In 2026",
+"canal": "The Ecom King",
+"dur": "22:56"
+},
+"Br1ORwByG_s": {
+"titulo": "How to Run Facebook Ads In 2026 (Andromeda Update)",
+"canal": "The Ecom King",
+"dur": "24:20"
+},
+"6HhuRQ4tmDU": {
+"titulo": "How to Run Facebook Ads In 2026 (Full Beginners Guide)",
+"canal": "The Ecom King",
+"dur": "49:11"
+},
+"ZyAmk_ItxZY": {
+"titulo": "I Made $2,123,563 with this Product (Live Dropshipping Case Study)",
+"canal": "The Ecom King",
+"dur": "30:34"
+},
+"qwCpcclNwlE": {
+"titulo": "I Made $5,104,000 with this Product (Live Dropshipping Case Study)",
+"canal": "The Ecom King",
+"dur": "48:12"
+},
+"8cJTFBXY5gw": {
+"titulo": "Why 97% of Dropshipping Stores Fail (Avoid These Mistakes)",
+"canal": "The Ecom King",
+"dur": "14:27"
+},
+"wMbfdlZm61I": {
+"titulo": "Ultimate Dropshipping Product Research Method 2026 (FREE GUIDE)",
+"canal": "The Ecom King",
+"dur": "28:48"
+},
+"uCu1RZmnypw": {
+"titulo": "The Best Supplier For Branded Dropshipping in 2026 (It's Free!)",
+"canal": "The Ecom King",
+"dur": "25:53"
+},
+"IBt1KSPq8f8": {
+"titulo": "How To Build A Branded Dropshipping Store With AI Using Shopify In 2026",
+"canal": "The Ecom King",
+"dur": "41:47"
 }
 };
