@@ -1249,5 +1249,80 @@ window.VIDEOS = {
 "titulo": "How We Doubled Ad Spend + Boosted Revenue 65% in 60 Days",
 "canal": "Smart Marketer",
 "dur": "39:38"
+},
+"WPPji_UH9fI": {
+"titulo": "🎯Como crear una CAMPAÑA DE MENSAJES A WHATSAPP EN FACEBOOK ADS 2024",
+"canal": "EcomDropTV",
+"dur": "22:59"
+},
+"Cd4SQdBreKo": {
+"titulo": "Cómo Vender Más en WhatsApp | Estrategia Completa para Cerrar Ventas 🔥",
+"canal": "EcomDropTV",
+"dur": "13:23"
+},
+"r-hsNLEeMhk": {
+"titulo": "CAP 8📢 Cómo Vender con Éxito por WhatsApp Business🚀",
+"canal": "EcomDropTV",
+"dur": "26:07"
+},
+"7UqrUfjgKkc": {
+"titulo": "CAP 4 🚀Cómo segmentar tus clientes potenciales en WhatsApp Business con etiqueta",
+"canal": "EcomDropTV",
+"dur": "14:15"
+},
+"D47-dRkwMvk": {
+"titulo": "🚀Potencia tus ventas en WhatsApp Business 🤩Crea catálogos y respuestas rápidas e",
+"canal": "EcomDropTV",
+"dur": "19:32"
+},
+"eJWdopHZm7Y": {
+"titulo": "CAP 10 📢 Nuestros resultados reales a base de toda nuestra serie de WhatsApp Bus",
+"canal": "EcomDropTV",
+"dur": "10:18"
+},
+"csbX15rszpI": {
+"titulo": "TikTok Ads para WhatsApp 🚀 Multiplica Tus Conversaciones y Tus Ventas",
+"canal": "EcomDropTV",
+"dur": "25:28"
+},
+"dkkC7QLIfnM": {
+"titulo": "🔥 Fui al CENTRO de Bogotá a buscar PRODUCTOS GANADORES y esto encontré",
+"canal": "EcomDropTV",
+"dur": "28:39"
+},
+"B_3bc7K9634": {
+"titulo": "TOP Productos Ganadores en Bogotá para Vender Online | Precios y Dónde Encontrar",
+"canal": "EcomDropTV",
+"dur": "27:44"
+},
+"VB5blLI4W7M": {
+"titulo": "📢Guía completa: Cómo calcular el precio de venta en dropshipping [ Sesiones grup",
+"canal": "EcomDropTV",
+"dur": "1:20:07"
+},
+"tIA2scvAYyQ": {
+"titulo": "📢Estrategias Claves para Confirmar Pedidos en tu Tienda de Dropshipping & ecomme",
+"canal": "EcomDropTV",
+"dur": "14:06"
+},
+"_MoC-dJMSyg": {
+"titulo": "🚀Como disminuir la devolución de tu ecommerce [FÁCIL y RÁPIDO ]🔴",
+"canal": "EcomDropTV",
+"dur": "14:59"
+},
+"qPC5lU5PkYs": {
+"titulo": "Cuánto gana realmente una tienda de dropshipping en 2026",
+"canal": "EcomDropTV",
+"dur": "14:11"
+},
+"hawHefQAdoo": {
+"titulo": "🚨Cómo Facturar $20,000 USD en Dropshipping Usando IA y WhatsApp",
+"canal": "EcomDropTV",
+"dur": "19:13"
+},
+"_VIcZbNhIaI": {
+"titulo": "Este es el último video de EcomDropTV",
+"canal": "EcomDropTV",
+"dur": "15:13"
 }
 };

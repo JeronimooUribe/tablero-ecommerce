@@ -40,9 +40,10 @@ window.TABLERO = {
       quien: "Andrey Rojas, de Bucaramanga; dropshipping contra entrega en Latinoamérica con Dropi y comunidad del directorio de Dropi. Dice llevar más de 300.000 pedidos. Es el más fuerte en los números de la contra entrega: CPA por entrega, costeo con peor escenario, devoluciones, novedades, diagnóstico de anuncios e importar a Colombia. Se tomaron 20 de sus 411 videos largos, los de método. Vende mentoría y herramientas propias; sus cifras son dichas por él." },
     { nombre: "Smart Marketer", url: "https://www.youtube.com/@SmartMarketerYT", estado: "aprendido", total: 20, procesados: 20,
       quien: "El canal de Ezra Firestone, estadounidense: fundador de BOOM!, una marca de maquillaje para mujeres mayores, de la agencia Smart Marketer y de las apps Zipify para Shopify. Aporta la receta más detallada de página de producto, la fórmula de video \"amor, demostración, amor\", cómo subir el valor del pedido y cómo armar las ventas de temporada. Se tomaron 20 de sus 149 videos largos. Vende apps, agencia y cursos; sus cifras son dichas por él." },
+    { nombre: "EcomDropTV", url: "https://www.youtube.com/@EcomDropTV", estado: "aprendido", total: 15, procesados: 15,
+      quien: "Andrés Orjuela, de Facatativá; comunidad del directorio de Dropi y unos 31.000 suscriptores. Aporta cómo vender por WhatsApp sin tienda (anuncios de mensajes, guion, etiquetas, catálogo), las bodegas mayoristas del centro de Bogotá y cómo poner el precio. Se tomaron 15 de sus 139 videos largos. Cerró el canal en 2026 para dedicarse a su e-commerce; sus cifras son dichas por él." },
   ],
   siguientes: [
-    { nombre: "Ecomdroptv (Andrés Orjuela)", por: "Facatativá; comunidad del directorio de Dropi con unos 27.000 suscriptores en YouTube. Anuncios y Shopify para Latinoamérica; sus ventas son autodeclaradas." },
     { nombre: "Steven Creaccion", por: "Colombia; comunidad del directorio de Dropi con unos 28.000 suscriptores en YouTube; e-commerce con IA y automatización. Sus ventas son autodeclaradas." },
     { nombre: "Kamil Sattar (Ecom King)", por: "Inglés; uno de los canales de e-commerce más grandes del mundo. Sus resultados se conocen sobre todo por lo que él publica." },
   ],
@@ -121,6 +122,8 @@ window.TABLERO = {
       r: "Depende de tus números. En la prueba de Andrey Business, MasterShop salió más barato en unas transportadoras y más caro en otras, y Dropi pagaba todos los días. Él es afiliado de Dropi. Simula tu propio pedido típico en ambas, con tus ciudades, y compara flete, días de pago, soporte y cobro por devoluciones." },
     { p: "¿Puedo traer de China por un casillero en EE. UU. para pagar menos arancel?",
       r: "No como truco. El arancel depende del país de origen de la mercancía, no de por dónde pase: un producto hecho en China sigue siendo de origen chino aunque llegue desde Miami. Declararlo de otra forma puede ser evasión. Pregúntale a un agente de aduanas antes de importar." },
+    { p: "¿Vendo por WhatsApp o con tienda en Shopify?",
+      r: "Para empezar, WhatsApp es más barato y rápido: no pagas tienda ni apps, y conversar ayuda a confirmar. Pero no escala solo: cada venta necesita una persona respondiendo rápido. La tienda con formulario de contra entrega vende sin que estés y deja medir el embudo. Muchos usan las dos: tienda para el volumen y WhatsApp para confirmar y recuperar." },
   ],
 
   notebooklm: {

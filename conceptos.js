@@ -491,4 +491,12 @@ window.CONCEPTOS = [
     enTema: "Andrey pide la subpartida al fabricante y la verifica en la consulta de aranceles de la DIAN antes de importar; cosméticos y perfumes además piden registro del INVIMA.",
     pregunta: { p: "¿Qué pasa si importas cosméticos sin registro sanitario?", r: "La mercancía puede quedar retenida en aduana aunque hayas pagado los impuestos." },
     video: { id: "Mqma3fwR27g", t: "4:20" } },
+
+  // Décimo referente: EcomDropTV (vender por WhatsApp)
+  { id: "campana-mensajes", grupo: "anuncios", nombre: "Campaña de mensajes a WhatsApp",
+    que: "Un anuncio que en vez de llevar a una página abre un chat de WhatsApp con tu negocio, para vender conversando.",
+    analogia: "Es como un volante con tu número: en lugar de mandar a la gente a la tienda, la pones a hablar contigo.",
+    enTema: "EcomDropTV la usa para vender sin tienda: el anuncio deja claro precio, envío gratis y contra entrega, y un guion corto con pregunta al final cierra la venta. Se excluyen las zonas sin cobertura.",
+    pregunta: { p: "¿Qué pasa si el anuncio a WhatsApp no dice el precio ni que se paga al recibir?", r: "Te llegan muchos chats de curiosos que no compran: pagas por conversaciones que no se vuelven ventas." },
+    video: { id: "WPPji_UH9fI", t: "1:02" } },
 ];
