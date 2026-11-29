@@ -221,7 +221,7 @@ window.ESFERAS = [
     porque: "El producto se copia en semanas; la identificación con la marca, no.",
     paraque: "Para tener una comunicación propia que se note en anuncios y página, y que justifique un precio más alto.",
     como: "Escribe tu núcleo en una frase (sin ChatGPT: tienes que entender tu negocio). Elige el enemigo (por ejemplo, el agua normal o las bebidas azucaradas frente a un electrolito). Cuenta por qué naciste: qué te dolió, qué viviste.",
-    contenido: "Son los tres pilares que Juan aplica en sus marcas. El núcleo no es un párrafo: es la transformación prometida en una frase.\n\nEl enemigo crea pertenencia: la gente es emocional y quiere estar en un bando. Él lo presenta como \"100 % comprobado\", pero no da fuente; tómalo como intuición de marketing, no como ley.\n\nLa historia sale del dueño: las grandes marcas nacen de problemas que vivieron sus fundadores. Por eso copiar el nicho de otro (aguas, medias) no da el mismo resultado.\n\nEn la página de Hydra lo aplica con un video corto del fundador, de 10 a 30 segundos, contando por qué nació la marca, y con una tabla \"ellos vs nosotros\".",
+    contenido: "Son los tres pilares que Juan aplica en sus marcas. El núcleo no es un párrafo: es la transformación prometida en una frase.\n\nEl enemigo crea pertenencia: la gente es emocional y quiere estar en un bando. Él lo presenta como \"100 % comprobado\", pero no da fuente; tómalo como intuición de marketing, no como ley.\n\nLa historia sale del dueño: las grandes marcas nacen de problemas que vivieron sus fundadores. Por eso copiar el nicho de otro (aguas, medias) no da el mismo resultado.\n\nEn la página de Hydra lo aplica con un video corto del fundador, de 10 a 30 segundos, contando por qué nació la marca, y con una tabla \"ellos vs nosotros\".\n\nUn logo de 50 dólares en Fiverr no es una marca: la marca es la idea, la historia y el núcleo. Por eso no se terceriza la creatividad ni la historia, solo lo operativo; el diseñador ejecuta lo visual.\n\nEl empaque también comunica: la gente ve el producto como tú lo presentas (empaque, web y anuncios). Un envase genérico, el mismo de todos, te iguala a la copia; uno coherente y difícil de copiar te separa.",
     preguntas: [
       { p: "Escribe el núcleo de una marca de electrolitos.", r: "Una frase con la transformación, por ejemplo: 'Te hidratas de verdad en el entreno sin azúcar ni cafeína'. Debe decir de dónde a dónde lleva a la persona." },
       { p: "¿Qué riesgo tiene crear un enemigo?", r: "Si te pasas, puedes generar rechazo y dañar la marca." },
@@ -232,12 +232,41 @@ window.ESFERAS = [
       { id: "k0EEymeYVsE", t: "1:00", nota: "Núcleo y enemigo" },
       { id: "k0EEymeYVsE", t: "3:03", nota: "Historia" },
       { id: "B4txDNuJ6_A", t: "8:18", nota: "Video del fundador en la página" },
+      { id: "Q1y1AAwxgdA", t: "3:13", nota: "Un logo de Fiverr no es una marca" },
+      { id: "TghKff6dzAE", t: "15:39", nota: "El empaque crea marca" },
+    ],
+  },
+  {
+    n: 9, bloque: "modelo", titulo: "Socios: con quién asociarte",
+    pregunta: "¿Cuándo un socio te acelera y cuándo te hunde?",
+    esencial: [
+      "Asóciate con gente parecida a ti en valores, disciplina y visión.",
+      "Evita al socio que solo pone plata: espera retorno cada mes y un negocio en crecimiento no lo da.",
+      "Para capital, el banco suele ser mejor socio: presta, cobra su cuota y no te llama a pedir resultados.",
+      "Sociedad sana: todos ponen algo más que dinero (conocimiento, tiempo, experiencia) y aceptan ganar o perder.",
+      "Antes de asociarte, revisa los números y mira cómo reacciona el otro cuando las cosas van mal.",
+    ],
+    porque: "Un mal socio genera un estrés que el negocio no aguanta, y entregar mucho porcentaje a quien solo financia es difícil de deshacer.",
+    paraque: "Para elegir socios que sumen y no regalar la empresa por un poco de capital.",
+    como: "Pregúntate qué aporta cada socio además de plata, cómo se reparten pérdidas y no solo ganancias, y si los números del negocio están claros. Si solo necesitas capital, compara primero con un crédito.",
+    contenido: "Juan habla desde su experiencia con proveedores chinos y sus socios actuales (dice que ese negocio produjo más de un millón de dólares el último año, cifra suya).\n\nSu crítica al socio capitalista: mete plata, llama todos los días a preguntar y espera retornos mensuales que un negocio que reinvierte no puede dar. En un vlog lo repite: lo peor es entregar un gran porcentaje a quien solo financia; mejor alguien que aporte conocimiento, experiencia o tiempo.\n\nTambién insiste en tener plata para perder y saber perderla: en los negocios es más fácil perder que ganar.\n\nY la otra cara: él mismo desistió de asociarse con una marca porque los números no estaban claros y el dueño buscó culpables (ver esfera «Responsabilidad total»).\n\nMatiz: que el banco sea mejor socio depende del acceso a crédito, que en Colombia no siempre es fácil, como él mismo admite. Y su idea de que los negocios se hacen con gente de la misma \"vibración\" es creencia personal.",
+    preguntas: [
+      { p: "Un conocido te ofrece 50 millones por el 40 % de tu marca y no va a trabajar en ella. ¿Qué diría Juan?", r: "Que es el peor tipo de socio: solo pone capital y va a esperar retornos. Compara con un crédito o busca un socio que aporte algo más que plata." },
+      { p: "¿Qué hace sana una sociedad?", r: "Que todos pongan algo sobre la mesa además de dinero y entiendan que pueden ganar o perder." },
+    ],
+    conceptos: ["socio-capitalista"],
+    videos: [
+      { id: "iuJVvpn0q1E", t: "1:01", nota: "Asociarse con gente afín" },
+      { id: "iuJVvpn0q1E", t: "3:08", nota: "El socio que solo pone capital" },
+      { id: "iuJVvpn0q1E", t: "6:17", nota: "Una sociedad sana" },
+      { id: "TghKff6dzAE", t: "20:41", nota: "No regalar porcentaje por plata" },
+      { id: "fh6oKC9qKGw", t: "2:06", nota: "Revisar los números antes" },
     ],
   },
 
   // ---------- Producto y oferta ----------
   {
-    n: 9, bloque: "producto", titulo: "Cómo elegir el producto",
+    n: 10, bloque: "producto", titulo: "Cómo elegir el producto",
     pregunta: "¿Qué tiene que cumplir un producto para valer la pena?",
     esencial: [
       "Vínculo con el dueño: elige un mercado que conozcas (\"zapatero a su zapato\"). Es su criterio número uno.",
@@ -268,7 +297,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 10, bloque: "producto", titulo: "Vender caro",
+    n: 11, bloque: "producto", titulo: "Vender caro",
     pregunta: "¿Por qué subir el precio puede hacerte vender más, no menos?",
     esencial: [
       "Quien puede pagar más por cliente abarca más mercado y aguanta más pauta.",
@@ -293,7 +322,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 11, bloque: "producto", titulo: "Proveedores y China",
+    n: 12, bloque: "producto", titulo: "Proveedores y China",
     pregunta: "¿Hay que viajar a China para tener buenos proveedores?",
     esencial: [
       "No hace falta viajar: Alibaba (proveedores verificados) y el sitio de la Feria de Cantón sirven desde tu casa.",
@@ -305,11 +334,12 @@ window.ESFERAS = [
     porque: "El proveedor define tu calidad, tu margen y tus tiempos de entrega.",
     paraque: "Para decidir dónde poner la plata al importar y protegerte de incumplimientos.",
     como: "Busca proveedores verificados en Alibaba o en el sitio de la Feria de Cantón, pide muestras, negocia por volumen y deja todo por escrito con la unidad exacta (pares, piezas, kilos). Cuando algo salga mal, habla sin ego y acuerda una compensación.",
-    contenido: "En sus viajes a China, Juan desarrolla una marca de skincare con microinfusión y productos complementarios (máscaras LED) para subir el ticket. Admira el servicio del negociante chino, pero advierte que a veces ofrecen cosas que no tienen, como registros de la FDA.\n\nDel caso de la proveedora que no entregó: la responsabilidad de resolver es tuya (ver esfera «Responsabilidad total»).\n\nDice que trabajó seis años con proveedores chinos solo por celular, a través de Alibaba con proveedores verificados. Opina que la Feria de Cantón es cara y pide miles o decenas de miles de unidades, y que sus expositores aparecen en el sitio web, así que se pueden contactar sin ir.\n\nEl error que le costó (según el título) más de 20.000 dólares: una orden de 10.000 pares quedó escrita como 10.000 piezas y le llegó la mitad, con el doble de costo por producto. En su primer viaje dio por casualidad con esa proveedora; ella asumió el error, lo invitó a la fábrica y terminó dándole descuento y plan de pago. Ir en persona ayuda a ganar confianza, pero no garantiza crédito.\n\nEn una cena en China, un empresario de trading con años en el país resume el error más común: querer cambiar a China en vez de adaptarse.",
+    contenido: "En sus viajes a China, Juan desarrolla una marca de skincare con microinfusión y productos complementarios (máscaras LED) para subir el ticket. Admira el servicio del negociante chino, pero advierte que a veces ofrecen cosas que no tienen, como registros de la FDA.\n\nDel caso de la proveedora que no entregó: la responsabilidad de resolver es tuya (ver esfera «Responsabilidad total»).\n\nDice que trabajó seis años con proveedores chinos solo por celular, a través de Alibaba con proveedores verificados. Opina que la Feria de Cantón es cara y pide miles o decenas de miles de unidades, y que sus expositores aparecen en el sitio web, así que se pueden contactar sin ir.\n\nEl error que le costó (según el título) más de 20.000 dólares: una orden de 10.000 pares quedó escrita como 10.000 piezas y le llegó la mitad, con el doble de costo por producto. En su primer viaje dio por casualidad con esa proveedora; ella asumió el error, lo invitó a la fábrica y terminó dándole descuento y plan de pago. Ir en persona ayuda a ganar confianza, pero no garantiza crédito.\n\nEn una cena en China, un empresario de trading con años en el país resume el error más común: querer cambiar a China en vez de adaptarse.\n\nPor qué elige China la mayoría de las veces: es un mito que pidan miles de unidades. Él hace productos personalizados (empaque, logo, sublimado, bordado) desde 100 a 300 unidades, recibe muestras en unos cinco días y cambia colores o materiales con pocas unidades. El costo es la logística y el tiempo, que cortan el flujo de caja. La importación en sí suele hacerse con un agente.\n\nSu primera proveedora fue una fábrica familiar de medias en Yuyao: empezó con un pedido de unos 60 dólares (20 pares, en 2020) y terminó comprándole más de 60.000 dólares. Todavía la visita.\n\nPresupuesto que arma para un viaje de 25 días: tiquetes de 2.000 a 3.000 dólares, hotel 1.000, transporte 625, comida 625 y 1.000 de varios: unos 5.250 dólares más la visa. Recomienda tener al menos 5.500, y 10.000 a 15.000 aparte para mercancía. Su cuenta: si el viaje cuesta 5.000 y la mercancía 10.000, comprar 15.000 desde casa te da un 50 % más de producto para vender. En China casi todo se paga con Alipay (a él no le funcionó una tarjeta de crédito, solo una débito).",
     preguntas: [
       { p: "¿Cuánto cuesta, según Juan, un viaje de compras a China?", r: "Unos 20 a 25 millones de pesos de viaje, más al menos 10 millones para mercancía y desarrollo de producto." },
       { p: "Acabas de empezar y nunca has importado. ¿Vale la pena ir a la Feria de Cantón?", r: "Según Juan, no: es cara, pide cantidades grandes y los proveedores se pueden contactar desde su sitio. Viajar sirve cuando ya trabajas con chinos." },
       { p: "Pediste 10.000 pares y te llegaron 5.000. ¿Qué haces?", r: "Hablar sin ego, aceptar que los errores pasan y acordar una compensación. Si se resuelve, la relación queda más fuerte. Y en adelante, la unidad exacta por escrito." },
+      { p: "Tienes 15.000 dólares. ¿Viajas a China o compras desde casa?", r: "Según su cuenta, desde casa: el viaje se come unos 5.000 dólares que rinden más como mercancía. Viajar tiene sentido cuando ya trabajas con chinos y llevas capital aparte." },
     ],
     conceptos: [],
     videos: [
@@ -320,12 +350,16 @@ window.ESFERAS = [
       { id: "9QmSRWLzQYA", t: "8:36", nota: "El error de pares y piezas" },
       { id: "9QmSRWLzQYA", t: "13:55", nota: "No cortar al primer error" },
       { id: "BsUvYBjxEUg", t: "9:30", nota: "Adaptarse a China" },
+      { id: "iuJVvpn0q1E", t: "0:00", nota: "Pedidos personalizados desde 100 unidades" },
+      { id: "ZJ_Po-7gcys", t: "5:10", nota: "Viaje vs mercancía: la cuenta" },
+      { id: "ZJ_Po-7gcys", t: "9:20", nota: "Presupuesto de 25 días" },
+      { id: "TghKff6dzAE", t: "8:16", nota: "El primer pedido de 60 dólares" },
     ],
   },
 
   // ---------- La página ----------
   {
-    n: 12, bloque: "pagina", titulo: "La página de producto",
+    n: 13, bloque: "pagina", titulo: "La página de producto",
     pregunta: "¿Qué tiene que tener la página para que la visita compre?",
     esencial: [
       "Página de producto de marca, nunca una landing genérica \"de dropshipping\".",
@@ -353,7 +387,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 13, bloque: "pagina", titulo: "Confianza: prueba social y autoridad",
+    n: 14, bloque: "pagina", titulo: "Confianza: prueba social y autoridad",
     pregunta: "¿Cómo haces que un desconocido confíe en tu tienda en segundos?",
     esencial: [
       "Asocia la mayor cantidad de caras al producto y muéstralas arriba.",
@@ -379,7 +413,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 14, bloque: "pagina", titulo: "Psicología de la compra",
+    n: 15, bloque: "pagina", titulo: "Psicología de la compra",
     pregunta: "¿Por qué la gente compra, si no es por lógica?",
     esencial: [
       "Se compra por emociones primitivas: pertenecer, agradar, verse mejor, sobrevivir. La lógica justifica después.",
@@ -409,7 +443,7 @@ window.ESFERAS = [
 
   // ---------- Anuncios ----------
   {
-    n: 15, bloque: "anuncios", titulo: "El contenido es el negocio",
+    n: 16, bloque: "anuncios", titulo: "El contenido es el negocio",
     pregunta: "¿Dónde está la plata en un e-commerce que vive de anuncios?",
     esencial: [
       "El modelo: tráfico barato, a una tienda que convenza, y sacarle el máximo a cada visita.",
@@ -421,23 +455,26 @@ window.ESFERAS = [
     porque: "Lo que mueve la facturación está fuera del administrador de anuncios: ángulos, creativos, copy y oferta.",
     paraque: "Para poner tu tiempo donde más valor genera.",
     como: "Mide cuántos anuncios nuevos subes por semana y cuántos se ven distintos. Un estudiante de calzado sube 20 a 30 por semana y llegó a tener unos 320 corriendo.",
-    contenido: "Juan usa la analogía de una tienda en un centro comercial: hay que generar tráfico, llevarlo a la tienda y convencerlo. Como en redes el tráfico llega por video, el contenido es lo que hay que perfeccionar (él dice que es el 90 o el 99 % del negocio; es una exageración retórica, pero la idea es la prioridad).\n\nCaso del estudiante que dice haber facturado 1 millón de dólares en un mes (autodeclarado): un despliegue creativo y un testeo por semana, público frío que se desbloquea y luego se reimpacta con anuncios para público caliente.\n\nPerder cuentas es parte del negocio: ese estudiante perdió en 9-10 meses una fan page, unos 10 perfiles y 2 cuentas de Instagram, pero nunca la cuenta publicitaria. Ten contingencia lista y vuelve a prender.\n\nMatiz: Juan descarta casi del todo la estructura de campañas; en la práctica presupuesto, stock y costos también importan.",
+    contenido: "Juan usa la analogía de una tienda en un centro comercial: hay que generar tráfico, llevarlo a la tienda y convencerlo. Como en redes el tráfico llega por video, el contenido es lo que hay que perfeccionar (él dice que es el 90 o el 99 % del negocio; es una exageración retórica, pero la idea es la prioridad).\n\nCaso del estudiante que dice haber facturado 1 millón de dólares en un mes (autodeclarado): un despliegue creativo y un testeo por semana, público frío que se desbloquea y luego se reimpacta con anuncios para público caliente.\n\nPerder cuentas es parte del negocio: ese estudiante perdió en 9-10 meses una fan page, unos 10 perfiles y 2 cuentas de Instagram, pero nunca la cuenta publicitaria. Ten contingencia lista y vuelve a prender.\n\nMatiz: Juan descarta casi del todo la estructura de campañas; en la práctica presupuesto, stock y costos también importan.\n\nTres métricas para leer un anuncio que lleva tráfico a la tienda: CTR (cuántos de los que lo ven hacen clic), CPM (cuánto cuestan mil impresiones) y CPC (cuánto cuesta cada clic). Sus referencias, que él mismo pide tomar con pinzas: CTR sobre 1 % está bien; un CTR de 4 a 8 % con CPM de más de 70.000 pesos (unos 20 dólares) no es tan bueno como parece; y un CPC sobre 1.000 pesos (unos 25 centavos de dólar) es alto. Las tres se leen juntas: con CTR alto esperas CPC bajo.\n\nEl trabajo del fundador es crear, interpretar y ejecutar, no refrescar el administrador de anuncios y Shopify todo el día. Vista de lejos, la gráfica del negocio sube; de cerca tiene picos y caídas normales. Ante cualquier resultado, desglosa qué se usó (hook, modelo, formato, audio, ángulo, audiencia) y crea más.",
     preguntas: [
       { p: "Tus ventas cayeron. ¿Por dónde empiezas según Juan?", r: "Por el contenido: más anuncios y más distintos, con mejores ángulos, copy y oferta, no tocando la configuración de campañas." },
       { p: "¿Por qué dice que Meta es aliado?", r: "Porque vive de los anunciantes: le conviene que te vaya bien y por eso hace su plataforma fácil de usar." },
       { p: "Te bloquean una fan page. ¿Qué haces?", r: "Usar la contingencia (otra página o perfil), volver a prender y seguir." },
+      { p: "Un anuncio tiene CTR de 6 % pero CPM de 80.000 pesos. ¿Es un gran anuncio?", r: "No necesariamente: la gente hace clic, pero cada mil impresiones sale muy caro. Mira el CPC y lo que ese tráfico compra antes de escalarlo." },
     ],
-    conceptos: ["materia-prima", "publico-frio"],
+    conceptos: ["materia-prima", "publico-frio", "metricas-anuncio"],
     videos: [
       { id: "uZKvz5KhAjE", t: "3:13", nota: "La tienda en el centro comercial" },
       { id: "uZKvz5KhAjE", t: "6:20", nota: "Meta es tu aliado" },
       { id: "v0iX6b4xRME", t: "1:01", nota: "20 a 30 anuncios por semana" },
       { id: "v0iX6b4xRME", t: "2:03", nota: "Contingencia ante bloqueos" },
       { id: "jbM-BOhwWC0", t: "7:07", nota: "El CEO metido en el contenido" },
+      { id: "u039-bAkiGw", t: "5:09", nota: "CTR, CPM y CPC" },
+      { id: "u039-bAkiGw", t: "7:10", nota: "No refrescar el administrador todo el día" },
     ],
   },
   {
-    n: 16, bloque: "anuncios", titulo: "Anatomía de un anuncio",
+    n: 17, bloque: "anuncios", titulo: "Anatomía de un anuncio",
     pregunta: "¿De qué piezas está hecho un anuncio, y cómo sacas 50 de una sola idea?",
     esencial: [
       "Un anuncio parte de una idea y se arma con 5 piezas: modelo, formato, ángulo, spot y hook.",
@@ -464,7 +501,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 17, bloque: "anuncios", titulo: "El hook",
+    n: 18, bloque: "anuncios", titulo: "El hook",
     pregunta: "¿Qué tienen los primeros 3 segundos de un anuncio que hacen que alguien se quede?",
     esencial: [
       "El hook son los primeros segundos del video: si no captan atención, no importa lo bueno del producto.",
@@ -492,7 +529,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 18, bloque: "anuncios", titulo: "Vender la pérdida, no la ganancia",
+    n: 19, bloque: "anuncios", titulo: "Vender la pérdida, no la ganancia",
     pregunta: "¿Por qué un anuncio que muestra lo que pierdes vende más que uno que muestra lo que ganas?",
     esencial: [
       "Al cerebro le pesa más perder algo que ganar lo mismo: la aversión a la pérdida.",
@@ -521,7 +558,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 19, bloque: "anuncios", titulo: "Los 4 pilares del contenido",
+    n: 20, bloque: "anuncios", titulo: "Los 4 pilares del contenido",
     pregunta: "¿Cómo armas una estrategia creativa que escale?",
     esencial: [
       "Volumen: cuántos anuncios le entregas a la plataforma. Más anuncios abarcan más audiencia.",
@@ -532,8 +569,8 @@ window.ESFERAS = [
     ],
     porque: "Con un solo tipo de anuncio solo le hablas a un pedazo del mercado.",
     paraque: "Para tener un sistema que produce y prueba anuncios cada semana.",
-    como: "Empieza con 9 anuncios (3 audiencias × 3 problemas × 3 formatos). Saca un reporte de los ganadores y haz variaciones de todo su entorno, no solo de la letra.",
-    contenido: "Es el marco que más repite Juan. Cada conjunto de anuncios es un \"bolsillo de audiencia\" y cada anuncio un punto dentro; más puntos cubren más gente.\n\nLas campañas trabajan juntas: una con gasto alto y poco retorno puede estar llenando la parte alta del embudo que otra convierte. Si la apagas, el sistema puede dejar de funcionar.\n\nEl reparto 60/30/10 y la regla 80/20 son su práctica, no un estándar probado; tómalos como punto de partida y ajusta con tus datos.\n\nLos anuncios son desechables: uno que funciona hoy puede dejar de hacerlo mañana, aunque te haya costado tiempo y plata. No te apegues; si cinco no funcionaron, haz otros diez. A veces el más simple es el que gana.\n\nEl orden de la estrategia creativa: mercado → audiencias → dolores (psicológicos, sociales, físicos, económicos) → formatos (pantalla verde, antes y después, imagen) → cientos de ideas. Juan critica pedirle a ChatGPT \"tres guiones para este producto\": la IA sirve después de entender mercado y audiencia, no antes.\n\nEl mensaje cambia con el nivel de conciencia: no se le vende igual una funda de celular a quien nunca ha roto uno que a quien ya pagó la reparación.",
+    como: "Empieza con 9 anuncios (3 audiencias × 3 problemas × 3 formatos). Saca un reporte de los ganadores y haz variaciones de todo su entorno, no solo de la letra. Para sostenerlo, arma en papel la tabla mercado → audiencias → problemas → formatos → variaciones y fija horas del día para producir.",
+    contenido: "Es el marco que más repite Juan. Cada conjunto de anuncios es un \"bolsillo de audiencia\" y cada anuncio un punto dentro; más puntos cubren más gente.\n\nLas campañas trabajan juntas: una con gasto alto y poco retorno puede estar llenando la parte alta del embudo que otra convierte. Si la apagas, el sistema puede dejar de funcionar.\n\nEl reparto 60/30/10 y la regla 80/20 son su práctica, no un estándar probado; tómalos como punto de partida y ajusta con tus datos.\n\nLos anuncios son desechables: uno que funciona hoy puede dejar de hacerlo mañana, aunque te haya costado tiempo y plata. No te apegues; si cinco no funcionaron, haz otros diez. A veces el más simple es el que gana.\n\nEl orden de la estrategia creativa: mercado → audiencias → dolores (psicológicos, sociales, físicos, económicos) → formatos (pantalla verde, antes y después, imagen) → cientos de ideas. Juan critica pedirle a ChatGPT \"tres guiones para este producto\": la IA sirve después de entender mercado y audiencia, no antes.\n\nEl mensaje cambia con el nivel de conciencia: no se le vende igual una funda de celular a quien nunca ha roto uno que a quien ya pagó la reparación.\n\nLa \"máquina de anuncios\" es este marco convertido en proceso. Se arma en papel una tabla: mercado → audiencias (lo bastante grandes para cubrir el mercado) → 4 o 5 problemas por audiencia → formatos → variaciones (modelo, hook, spot, texto, sonido). Con la tabla, dice, pasas de los 3 a 5 anuncios que te da un ChatGPT genérico a 30, 60 o 100 distintos. Para él, audiencias y ángulos son los bloques gruesos de la escala; formatos, hooks y modelos son los bloques chicos.\n\nY necesita rutina: mirar cómo creas contenido hoy, encontrar dónde pierdes tiempo y plata, fijar horas del día para cada tarea (ideas, guiones, modelos, edición), y poner metas de cuántas piezas por semana con seguimiento diario. Dice que de más de 300 tiendas que revisó en un año, casi ninguna tenía proceso creativo (cifra suya, sin metodología).\n\nSobre Andromeda, la actualización de Meta: según él no cambia nada de fondo, porque la diversidad siempre importó.",
     preguntas: [
       { p: "¿Cuáles son los 4 pilares?", r: "Volumen, diversidad, calidad (especificidad) y niveles de conciencia." },
       { p: "Tienes 50 anuncios pero todos son el mismo video con otro texto. ¿Qué pilar fallas?", r: "Diversidad: hay que cambiar piezas reales (modelo, formato, ángulo, spot, hook)." },
@@ -549,12 +586,16 @@ window.ESFERAS = [
       { id: "7FdJrwYmtVg", t: "1:00", nota: "Los anuncios son desechables" },
       { id: "7FdJrwYmtVg", t: "5:10", nota: "Orden de la estrategia creativa" },
       { id: "7FdJrwYmtVg", t: "7:14", nota: "El mensaje según el nivel de conciencia" },
+      { id: "cxHlfxT7nF4", t: "3:02", nota: "La tabla de la máquina de anuncios" },
+      { id: "cxHlfxT7nF4", t: "8:05", nota: "De 5 anuncios a 100 con la tabla" },
+      { id: "SKti094lDPY", t: "8:33", nota: "Sin proceso no hay máquina" },
+      { id: "SKti094lDPY", t: "10:38", nota: "Horas fijas y metas diarias" },
     ],
   },
 
   // ---------- Los números ----------
   {
-    n: 20, bloque: "numeros", titulo: "Margen: quien más paga por cliente, gana",
+    n: 21, bloque: "numeros", titulo: "Margen: quien más paga por cliente, gana",
     pregunta: "¿Cómo le ganas a la competencia en un mercado saturado?",
     esencial: [
       "Quien tiene más margen puede pagar más pauta por cada cliente, y por eso escala.",
@@ -581,7 +622,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 21, bloque: "numeros", titulo: "Facturar no es tener plata",
+    n: 22, bloque: "numeros", titulo: "Facturar no es tener plata",
     pregunta: "¿Por qué una tienda que factura mucho puede estar sin plata?",
     esencial: [
       "La utilidad no es plata en el bolsillo: se reinvierte en inventario, nómina y publicidad.",
@@ -607,7 +648,35 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 22, bloque: "numeros", titulo: "El dinero y la riqueza",
+    n: 23, bloque: "numeros", titulo: "Caja para escalar",
+    pregunta: "¿Hace falta escalar, y cómo creces sin quedarte sin plata en el intento?",
+    esencial: [
+      "Antes de escalar, pregúntate si lo necesitas: unos 30 pedidos al día con buen margen ya dan una vida por encima del promedio.",
+      "Ventas, utilidad y caja tienen que funcionar juntas: crecer en ventas sin caja ahoga.",
+      "Cobra más rápido: bodegas por ciudad para entregar antes, y mayoristas o distribuidores que pagan de contado.",
+      "Paga más tarde: líneas de crédito en Meta y plazos con proveedores, para no usar tu capital de trabajo.",
+      "Compra inventario seguido y en poco volumen, no pedidos enormes por ego una o dos veces al año.",
+    ],
+    porque: "Al pasar de dropshipping a inventario propio pagas hoy, recibes el producto en un mes y cobras todavía más tarde.",
+    paraque: "Para crecer escalón por escalón con la plata del ciclo, no con la tuya, y saber cuándo no vale la pena crecer más.",
+    como: "Saca tu ganancia por pedido y tu meta de pedidos al día. Luego trabaja tres palancas: acelerar el cobro (bodegas regionales, mayoristas), aplazar los pagos (crédito, plazos) y ampliar canales (orgánico, WhatsApp, mayoristas). Suma recompra con ecosistema y base de datos.",
+    contenido: "Su ejemplo: 20.000 pesos de ganancia por despacho por 30 ventas al día son unos 600.000 pesos diarios, cerca de 18 millones al mes (unos 5.000 dólares). Del otro lado, ve operaciones gigantes, con mucho equipo y estrés, que le dejan al dueño unos 3 millones al mes.\n\nEl ciclo de caja con inventario propio: pagas al proveedor hoy, llega en unos 30 días, tarda unos 7 más en llegar al cliente y cobras después. Por eso recomienda compras mensuales o trimestrales pequeñas.\n\nMás canales bajan el costo de conseguir cada cliente, y el valor de vida (lifetime value) sube con un ecosistema de productos para los mismos problemas de la audiencia y con la base de datos: clubes, promociones exclusivas y avisos antes que nadie. Dice que muchas marcas tienen bases de 5.000 a 50.000 clientes sin explotar.\n\nMatiz: sus cifras son ejemplos para razonar, no promedios del mercado.",
+    preguntas: [
+      { p: "Ganas 20.000 pesos por pedido y haces 30 al día. ¿Cuánto es al mes?", r: "Unos 18 millones de pesos (20.000 × 30 × 30), según el ejemplo de Juan." },
+      { p: "Pasaste a inventario propio y te quedas sin caja. ¿Qué palancas tienes?", r: "Cobrar más rápido (bodegas regionales, mayoristas de contado), pagar más tarde (crédito en Meta, plazos con proveedores) y comprar inventario más seguido y en menos volumen." },
+      { p: "¿Cómo subes el valor de vida del cliente?", r: "Con un ecosistema de productos para los mismos problemas, buen trato y la base de datos: clubes, promociones exclusivas y lanzamientos anticipados." },
+    ],
+    conceptos: ["flujo-caja", "ltv", "ecosistema"],
+    videos: [
+      { id: "4Fb_nUCOVWI", t: "1:03", nota: "¿Necesitas escalar?" },
+      { id: "4Fb_nUCOVWI", t: "4:12", nota: "El ciclo de caja con inventario" },
+      { id: "4Fb_nUCOVWI", t: "6:17", nota: "Cobrar más rápido" },
+      { id: "4Fb_nUCOVWI", t: "7:17", nota: "Pagar más tarde" },
+      { id: "4Fb_nUCOVWI", t: "14:36", nota: "Valor de vida y base de datos" },
+    ],
+  },
+  {
+    n: 24, bloque: "numeros", titulo: "El dinero y la riqueza",
     pregunta: "¿Cómo piensa Juan el dinero: ahorrar, gastar o invertir?",
     esencial: [
       "El dinero es un vehículo para aportar a otros, no solo para darse gustos.",
@@ -637,7 +706,7 @@ window.ESFERAS = [
 
   // ---------- Escalar ----------
   {
-    n: 23, bloque: "escala", titulo: "Operación eficiente",
+    n: 25, bloque: "escala", titulo: "Operación eficiente",
     pregunta: "¿Qué hay que ordenar por dentro para vender más sin ahogarse?",
     esencial: [
       "Mide KPIs, procesos y sistemas: nadie te instala el sistema, lo construyes para tu empresa.",
@@ -649,7 +718,7 @@ window.ESFERAS = [
     porque: "Con volumen, cada ineficiencia se multiplica por miles de pedidos.",
     paraque: "Para crecer sin que el dueño sea el cuello de botella.",
     como: "Identifica tu cuello de botella actual, automatiza confirmaciones y novedades, y revisa cada costo operativo. En Colombia, Juan usa Dropi para despachos y un chatbot de WhatsApp para confirmaciones.",
-    contenido: "Arturo y Miguel cuentan que lo que más les sirvió fue cambiar de operador logístico y de software, y salirse de lo operativo. Usan IA para confirmar pedidos y gestionar novedades.\n\nAdvierten que tener varias marcas dispersa la atención; los sistemas ayudan, pero el enfoque importa.",
+    contenido: "Arturo y Miguel cuentan que lo que más les sirvió fue cambiar de operador logístico y de software, y salirse de lo operativo. Usan IA para confirmar pedidos y gestionar novedades.\n\nAdvierten que tener varias marcas dispersa la atención; los sistemas ayudan, pero el enfoque importa.\n\nOtra palanca operativa: despachar desde varias bodegas (por ejemplo, Bogotá, Cali y Medellín) para entregar antes, ahorrar flete y cobrar más rápido (ver «Caja para escalar»).\n\nY antes que marca, empresa: orden y procesos que se puedan repetir, cada actividad con objetivo, tiempo y responsable.",
     preguntas: [
       { p: "¿Qué tareas automatizaron con IA Arturo y Miguel?", r: "Lo operativo: confirmar pedidos y gestionar novedades, para que el equipo se dedique al cliente." },
     ],
@@ -658,10 +727,12 @@ window.ESFERAS = [
       { id: "snE4deZEtHs", t: "20:29", nota: "Automatizar con IA lo operativo" },
       { id: "snE4deZEtHs", t: "26:32", nota: "Cambiar operador y software" },
       { id: "eG1uzrAqTCQ", t: "14:05", nota: "Software de despacho y chatbot" },
+      { id: "4Fb_nUCOVWI", t: "6:17", nota: "Bodegas por ciudad" },
+      { id: "SKti094lDPY", t: "8:33", nota: "Antes que marca, empresa" },
     ],
   },
   {
-    n: 24, bloque: "escala", titulo: "El equipo de marketing",
+    n: 26, bloque: "escala", titulo: "El equipo de marketing",
     pregunta: "¿Cómo se arma el equipo que produce los anuncios?",
     esencial: [
       "Contrata a quien sabe más que tú, sin ego.",
@@ -687,7 +758,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 25, bloque: "escala", titulo: "Escalar por audiencias",
+    n: 27, bloque: "escala", titulo: "Escalar por audiencias",
     pregunta: "¿Qué mueve la aguja cuando ya vendes y quieres facturar mucho más con el mismo producto?",
     esencial: [
       "Un mercado (por ejemplo, el fútbol o el deporte) tiene varias audiencias que comparten producto pero no lenguaje.",
@@ -715,7 +786,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 26, bloque: "escala", titulo: "Casos de los que venden millones",
+    n: 28, bloque: "escala", titulo: "Casos de los que venden millones",
     pregunta: "¿Qué hicieron distinto los que llegaron a vender millones?",
     esencial: [
       "Arturo y Miguel: subnicho desesperado, margen por eficiencia y paso a marca (unos 2,1 millones de dólares en un año, autodeclarado).",

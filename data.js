@@ -22,7 +22,7 @@ window.TABLERO = {
   ],
 
   referentes: [
-    { nombre: "Juan Martínez", url: "https://www.youtube.com/@Jemartinezg", estado: "en curso", total: 98, procesados: 49,
+    { nombre: "Juan Martínez", url: "https://www.youtube.com/@Jemartinezg", estado: "en curso", total: 98, procesados: 63,
       quien: "Colombiano, fundador de marcas de e-commerce (ProSox, Hydra) y mentor de un programa. Enseña marca, producto, páginas y anuncios para LATAM. Sus cifras de ventas son autodeclaradas." },
   ],
   siguientes: [],
@@ -49,6 +49,10 @@ window.TABLERO = {
       r: "Es una cifra sin fuente. La idea del valle (crecimiento exponencial, expectativa lineal) es útil para no rendirse por ansiedad, pero persistir no salva un producto sin margen o sin mercado: los datos deciden cuándo cambiar." },
     { p: "¿No existen atajos, como dice Juan?",
       r: "No existen atajos para las bases (producto, oferta, contenido), pero sí aceleradores legítimos: un mentor, buen proveedor, capital o un equipo. Lo que no funciona son las trampas, como las reseñas falsas que le costaron el trabajo." },
+    { p: "¿Un CTR sobre 1 % significa que el anuncio es bueno?",
+      r: "No por sí solo. Es una referencia de Juan, no una regla de Meta. Un CTR alto con CPM muy caro puede salir peor que uno normal con CPM barato; lo que decide es cuánto te cuesta cada venta." },
+    { p: "Si él viaja a China varias veces al año, ¿por qué dice que no hace falta ir?",
+      r: "Porque su caso es otro: ya trabaja con chinos, tiene volumen y el viaje es parte de su contenido y su programa. Para quien empieza, los 5.000 dólares del viaje rinden más como mercancía comprada desde casa." },
   ],
 
   notebooklm: {

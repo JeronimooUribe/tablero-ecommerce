@@ -119,16 +119,16 @@ Termina con 3 preguntas de práctica y sus respuestas.`;
 
   // ---------- El mapa ----------
   // Los bloques van en círculo alrededor del centro y sus esferas se abren en abanico hacia afuera.
-  // Valores buscados para que ningún nodo se encime con hasta 5 esferas por bloque:
-  // el radio del abanico crece 60 px por cada esfera sobre 3 y la separación en el arco se mantiene en 210 px.
-  const W = 2040, H = 2000, C = { x: 1020, y: 1000 }, R_BLOQUE = 600, R_ESFERA = 280, ARCO = 210;
+  // Valores buscados por fuerza bruta para que ningún nodo se encime aunque los 7 bloques tengan 5 esferas
+  // (nodos de hasta 186×130 px): separación fija de 220 px en el arco de cada abanico.
+  const W = 2260, H = 2120, C = { x: 1130, y: 1060 }, R_BLOQUE = 800, R_ESFERA = 240, ARCO = 220;
   function geometria() {
     const pb = {}, pe = {}, k = D.bloques.length;
     D.bloques.forEach((b, i) => {
       const a = -Math.PI / 2 + (i * 2 * Math.PI) / k;
       pb[b.id] = { x: C.x + Math.cos(a) * R_BLOQUE, y: C.y + Math.sin(a) * R_BLOQUE * 0.92 };
       const es = D.esferas.filter(e => e.bloque === b.id), m = es.length;
-      const r = R_ESFERA + Math.max(0, m - 3) * 60, paso = ARCO / r;
+      const r = R_ESFERA, paso = ARCO / r;
       es.forEach((e, j) => {
         const ang = a + (j - (m - 1) / 2) * paso;
         pe[e.n] = { x: pb[b.id].x + Math.cos(ang) * r, y: pb[b.id].y + Math.sin(ang) * r };
@@ -276,7 +276,10 @@ Termina con 3 preguntas de práctica y sus respuestas.`;
     if (abierta === null) {
       ultimoFoco = document.activeElement;
       hoja.hidden = false; velo.hidden = false;
-      requestAnimationFrame(() => { hoja.classList.add('abierta'); velo.classList.add('abierto'); });
+      // Forzar el layout antes de agregar la clase hace que la transición corra sin depender de
+      // requestAnimationFrame, que el navegador pausa en pestañas en segundo plano.
+      void hoja.offsetWidth;
+      hoja.classList.add('abierta'); velo.classList.add('abierto');
       document.getElementById('hoja-cerrar').focus({ preventScroll: true });
     }
     abierta = n;
