@@ -834,5 +834,110 @@ window.VIDEOS = {
 "titulo": "Can I Save This Failing Dog Treat Business?",
 "canal": "Davie Fogarty",
 "dur": "20:44"
+},
+"zAl7SCgbmn8": {
+"titulo": "Capítulo 1: El inicio de Todo - De $0 a Empresaria a mis 17 años",
+"canal": "Antonia Villa",
+"dur": "13:19"
+},
+"vXxqYBQEY4s": {
+"titulo": "Capítulo 2: La verdad de Cómo hacer Dropshipping en 2026 | ¿Es este el modelo de negocio para ti?",
+"canal": "Antonia Villa",
+"dur": "12:39"
+},
+"MGPwyVM5KUk": {
+"titulo": "Capítulo 3: ¿Es posible hacer Dropshipping en LATAM 2026? | Conoce a Dropi",
+"canal": "Antonia Villa",
+"dur": "22:05"
+},
+"fGEWwhjpKic": {
+"titulo": "Capítulo 4: Primeros pasos | Creando el Nombre, Logo y Dominio de tu Tienda Online",
+"canal": "Antonia Villa",
+"dur": "16:56"
+},
+"qUsFDDkCHbU": {
+"titulo": "Capítulo 5: Guía Completa para Crear una Tienda en Shopify desde Cero | Paso a paso",
+"canal": "Antonia Villa",
+"dur": "28:36"
+},
+"dRcM4mzhGeM": {
+"titulo": "Capítulo 6: Domina las Ventas Contra Entrega en Shopify 2024 | ¡Descubre las Apps esenciales GRATIS!",
+"canal": "Antonia Villa",
+"dur": "45:38"
+},
+"4tof6gcJQi4": {
+"titulo": "Capítulo 7: Las 12 Características de un Producto Ganador en Dropshipping + Análisis en Vivo",
+"canal": "Antonia Villa",
+"dur": "37:44"
+},
+"jxPwE4s4r0w": {
+"titulo": "Capítulo 8: Búsqueda de Productos GANADORES | Descubre 11 Plataformas Esenciales (GRATIS y de Pago)",
+"canal": "Antonia Villa",
+"dur": "45:57"
+},
+"xDr9GJHM8g4": {
+"titulo": "Capítulo 10: Cómo analizar tus métricas y optimizar tus anuncios | Paso a paso",
+"canal": "Antonia Villa",
+"dur": "33:59"
+},
+"Kc_z5hFXNNY": {
+"titulo": "Revisando Tiendas Online de Seguidores *Por esto NO VENDES*",
+"canal": "Antonia Villa",
+"dur": "37:04"
+},
+"Xp8Q5AgkFEk": {
+"titulo": "7 Errores que Cometen TODOS los Dropshippers (Consejos de dos personas que hicieron $5M USD)",
+"canal": "Antonia Villa",
+"dur": "29:53"
+},
+"PRG3DrIR_vM": {
+"titulo": "Los 3 Errores que Casi Arruinan mi Negocio por Completo y cómo puedes TÚ Evitarlos",
+"canal": "Antonia Villa",
+"dur": "10:20"
+},
+"mwVAaUc9uOM": {
+"titulo": "CONTINGENCIA: Como Evitar BLOQUEOS En FACEBOOK ADS 2025",
+"canal": "Antonia Villa",
+"dur": "26:09"
+},
+"Lybw5MtZFXI": {
+"titulo": "¿Por qué tus anuncios en Facebook ya no funcionan? (Acualización Andrómeda)",
+"canal": "Antonia Villa",
+"dur": "16:16"
+},
+"u0KmKJ3YnlE": {
+"titulo": "Guía Completa TikTok Ads para Principiantes 2026 - PASO A PASO",
+"canal": "Antonia Villa",
+"dur": "1:05:33"
+},
+"7nDs1dDNpac": {
+"titulo": "hice $104’706.077 en 30 días con dropshipping brandeado (solo cópiame)",
+"canal": "Antonia Villa",
+"dur": "17:14"
+},
+"gV063UeuZFY": {
+"titulo": "Por qué el 99% falla en Dropshipping.",
+"canal": "Antonia Villa",
+"dur": "11:10"
+},
+"V2L2UvnSnvE": {
+"titulo": "Nuevo Método para Hacer Dropshipping en 2027",
+"canal": "Antonia Villa",
+"dur": "10:39"
+},
+"jjuqgn7uvDw": {
+"titulo": "De Quebrar a Facturar +190K USD Este Mes con Dropshipping | Entrevista a Caso de Éxito Rolo",
+"canal": "Antonia Villa",
+"dur": "36:14"
+},
+"Wh2TlEGOzIo": {
+"titulo": "El DROPSHIPPING NO te Hará MILLONARIO.",
+"canal": "Antonia Villa",
+"dur": "10:40"
+},
+"Fq_JBeSiXMc": {
+"titulo": "EMPRESARIA CON 18 AÑOS: ¿Cómo gestiono mi dinero?",
+"canal": "Antonia Villa",
+"dur": "14:53"
 }
 };

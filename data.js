@@ -30,9 +30,10 @@ window.TABLERO = {
       quien: "Neerlandés criado en China, habla mandarín; fundó ecomflow, empresa de cadena de suministro y fulfillment desde China para marcas de e-commerce. Aporta lo que nadie más había cubierto: proveedores, bodega, despacho y cómo delegar. Se tomaron los 16 videos de negocio de sus 79 públicos (el resto son vlogs). Su bodega y su equipo se ven en video; sus cifras de facturación y ahorros son dichas por él." },
     { nombre: "Davie Fogarty", url: "https://www.youtube.com/@DavieFogarty", estado: "aprendido", total: 27, procesados: 27,
       quien: "Australiano, fundador de The Oodie y jurado de Shark Tank Australia. Es el de resultados más comprobables del tablero: la prensa financiera (AFR, Forbes Australia) reporta que The Oodie pasó los 500 millones de dólares australianos en ventas. Aporta diferenciación, optimización de la página, influenciadores, operación (ficha técnica, bodega tercerizada, pronóstico) y contratar. Se tomaron 27 de sus 139 videos largos, los de negocio. Vende mentoría y tiene enlaces de afiliado; sus cifras finas son dichas por él." },
+    { nombre: "Antonia Villa", url: "https://www.youtube.com/@antoecom_", estado: "aprendido", total: 21, procesados: 21,
+      quien: "Colombiana de unos 20 años; enseña dropshipping contra entrega con Dropi y tiene la comunidad más grande del directorio de Dropi (unos 720.000 seguidores). Aporta lo que nadie más tenía: la operación de contra entrega en Colombia (formulario, confirmación, novedades, transportadoras, métricas en pesos). Se tomaron 21 de sus 125 videos largos: su curso por capítulos y los de método; el resto son estilo de vida y entrevistas a alumnos. Vende mentoría; sus cifras y las de sus alumnos son dichas por ella." },
   ],
   siguientes: [
-    { nombre: "Antonia Villa", por: "Pereira; la comunidad número 1 del directorio de Dropi (unos 720.000 seguidores). Dropshipping contra entrega en Colombia; sus ventas son autodeclaradas." },
     { nombre: "Esteban Hype", por: "Medellín; entre las 4 comunidades más grandes del directorio de Dropi. Dropshipping en Colombia; sus ventas son autodeclaradas." },
   ],
 
@@ -94,6 +95,14 @@ window.TABLERO = {
       r: "Con contra entrega, no de la misma forma, porque el cliente paga al recibir. Además a él la aduana le retuvo el envío cinco semanas con 400 clientes esperando. Si haces preventa con pago anticipado, di la fecha real y cúmplela; si no, valida con pocas unidades antes de importar." },
     { p: "En uno de sus videos, dos invitados sugieren usar cuentas de familiares o esconder la ubicación para que Meta no te bloquee. ¿Vale?",
       r: "No. Es evadir los controles de la plataforma: si te detectan, pierdes todas las cuentas ligadas. Lo que sí sirve es lo que también dicen ahí: empresa registrada, contenido propio, productos que cumplan las políticas, buena página y atención rápida." },
+    { p: "¿Los resultados de Antonia Villa están comprobados?",
+      r: "No. Ser la comunidad más grande del directorio de Dropi mide seguidores, no ventas. Sus cifras (millones de dólares facturados) y las de sus alumnos son dichas por ella, y \"facturado\" no es utilidad: ella misma calcula que queda entre 10 y 15 %. Muchos de sus videos terminan vendiendo su mentoría." },
+    { p: "En sus videos sugiere subir el precio tachado, poner \"quedan 4 unidades\" y testimonios con foto. ¿Lo hago en mi tienda nueva?",
+      r: "No si no es real. Un descuento sobre un precio que nunca cobraste, una escasez inventada o testimonios fabricados son publicidad engañosa: en Colombia los prohíbe el Estatuto del Consumidor (Ley 1480 de 2011) y los vigila la Superintendencia de Industria y Comercio. Usa descuentos por cantidad reales y reseñas de clientes reales." },
+    { p: "Para no perder la pauta por un bloqueo, ella sugiere comprar perfiles y cuentas publicitarias. ¿Vale?",
+      r: "No. Comprar o usar perfiles ajenos viola las políticas de Meta y, si te detectan, se caen todas las cuentas ligadas. El respaldo legítimo es otro: empresa verificada, dos administradores de confianza con su perfil real y una segunda cuenta publicitaria en tu portafolio." },
+    { p: "Ella dice que más del 70 % de sus alumnos entra a la mentoría con un préstamo. ¿Me endeudo para aprender?",
+      r: "Mejor no de entrada. Con lo gratis del tablero y unos 400.000 a 600.000 pesos de pauta (su propia cifra) puedes probar si te va bien en el negocio. Si después pagas un curso, que sea con plata que no necesitas para vivir y sabiendo que nadie garantiza resultados." },
   ],
 
   notebooklm: {
