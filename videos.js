@@ -619,5 +619,85 @@ window.VIDEOS = {
 "titulo": "How Seeding 1,000 Products to Influencers Generated $100M in Sales",
 "canal": "Common Thread Collective",
 "dur": "34:02"
+},
+"vzPdCzkuZRU": {
+"titulo": "I Went to China to Negotiate With a Supplier (Saved $1,000,000/Year)",
+"canal": "Daniel Dalen",
+"dur": "15:42"
+},
+"istDWQgyxQs": {
+"titulo": "I launched a new company in 48h",
+"canal": "Daniel Dalen",
+"dur": "33:47"
+},
+"KA43T4xzS4g": {
+"titulo": "we built an entire company in 12h and documented everything",
+"canal": "Daniel Dalen",
+"dur": "1:00:24"
+},
+"SA_WtzEQkzQ": {
+"titulo": "10 years of team structure knowledge in 26 minutes (live training)",
+"canal": "Daniel Dalen",
+"dur": "26:40"
+},
+"jXqaahmlqB8": {
+"titulo": "*LIVE* How To Lead Your Team As A Business Owner",
+"canal": "Daniel Dalen",
+"dur": "29:09"
+},
+"wPLxoU6mSUs": {
+"titulo": "lessons i've learned from 4,017 days of entrepreneurship (vlog)",
+"canal": "Daniel Dalen",
+"dur": "20:21"
+},
+"ABT4j6PTbH8": {
+"titulo": "pov: inside my China warehouse during Black Friday week",
+"canal": "Daniel Dalen",
+"dur": "28:54"
+},
+"CixI5CnHcck": {
+"titulo": "pov: you bought a warehouse in China at just 27 years old",
+"canal": "Daniel Dalen",
+"dur": "19:22"
+},
+"QWI_yQK1BGY": {
+"titulo": "pov: you're a 26 y/o online entrepreneur buying a packaging factory in China",
+"canal": "Daniel Dalen",
+"dur": "8:27"
+},
+"GqIpFupQnW4": {
+"titulo": "pov: 26 y/o entrepreneur scaling an 8-fig company in public",
+"canal": "Daniel Dalen",
+"dur": "16:26"
+},
+"6dNhofdQPW0": {
+"titulo": "pov: you run an 8-figure company at 26 y/o",
+"canal": "Daniel Dalen",
+"dur": "27:42"
+},
+"DBqZA7garI8": {
+"titulo": "pov: you're building an 8-fig company in China at 27 y/o",
+"canal": "Daniel Dalen",
+"dur": "10:57"
+},
+"gRZ8-pBsdsM": {
+"titulo": "pov: a 26 y/o entrepreneur in China sharing his most VALUABLE lessons",
+"canal": "Daniel Dalen",
+"dur": "16:33"
+},
+"wLm_nFjWWZ8": {
+"titulo": "pov: you're a 26 year old online entrepreneur doing business in China",
+"canal": "Daniel Dalen",
+"dur": "17:54"
+},
+"bK6283rQ7c0": {
+"titulo": "How To Document Your Journey Authentically (The Blueprint And Gear I Use)",
+"canal": "Daniel Dalen",
+"dur": "35:56"
+},
+"_WNaIJr73Ro": {
+"titulo": "pov: you almost quit",
+"canal": "Daniel Dalen",
+"dur": "44:19"
 }
 };

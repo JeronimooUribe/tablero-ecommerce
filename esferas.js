@@ -91,7 +91,7 @@ window.ESFERAS = [
     porque: "Esperar el momento perfecto es la forma más común de no empezar. Juan dice que por no dejarse guiar perdió dos años al arrancar.",
     paraque: "Para pasar de la idea a la primera venta en semanas, no en meses.",
     como: "Define qué quieres, haz solo lo necesario para lanzar, lanza y ajusta con datos. Si alguien ya está donde quieres estar, sigue su plan en vez de discutirlo.",
-    contenido: "Juan saca tres lecciones de prepararse para un medio Ironman en 80 a 90 días sin estar listo: estar listo es una decisión; contratar a quien sabe más (él siguió el plan de su entrenador sin discutirlo); y buscar terminar, no la perfección.\n\nLo lleva a los negocios: en salud o leyes todos buscan un experto, pero en negocios muchos creen saberlo todo. Critica el \"negocio del vago\": querer todo automatizado sin llamar ni escribir a nadie.\n\nSu plan de lanzamiento (esfera «El plan de 5 fases») parte de la misma idea: un mes, o una semana con cuatro horas diarias, aceptando errores.\n\nSu propio arranque lo ilustra: a los 16 años, sin saber de importación, pauta ni fotos, pidió 20 pares de medias en Alibaba tras preguntarle a sus amigos quién compraba. Dice que alguien le escribió durante un año analizando su idea sin empezar; quien actúa le gana a quien analiza.\n\nUsa el mito de Perseo para lo mismo: nadie recibe el mapa de entrada; el camino se aclara al recorrerlo, y las personas y obstáculos del camino te dan las herramientas.\n\nY una historia en Finlandia: por no echar gasolina a tiempo (por pura incomodidad) quedó varado de noche bajo cero. Lección: la incomodidad no se va, y lo que aplazas hoy lo pagas después.\n\nAdvierte también que el éxito es el momento más peligroso: sin necesidad, cuesta mantener el hambre.\n\nSu marca de lujo la arrancó así: logo y nombre en Canva en una hora, un Instagram con fotos hechas en 10 minutos y el depósito a la fábrica el mismo día, en vez de cotizar hasta encontrar al proveedor perfecto. Escucha el feedback, pero no reinicia todo cada vez que alguien (la mamá, un amigo) no aprueba un nombre o un color: demasiadas opiniones bloquean.\n\nPara destrabarse propone un tablero: los problemas a la izquierda, las soluciones a la derecha y, abajo, entregables con hora. Casi siempre la solución es hacer: si faltan formatos, haz más; si falta rutina, arma la rutina. Organiza el día de 8 horas en bloques, cada uno con una misión.\n\nNo hay decisiones correctas de entrada: tomas una y la haces correcta con trabajo.\n\nMatiz: cita los casos de quien actuó rápido y le fue bien, no los de quien fracasó (sesgo de supervivencia), y \"hacerlo\" sirve si ya sabes qué hacer.",
+    contenido: "Juan saca tres lecciones de prepararse para un medio Ironman en 80 a 90 días sin estar listo: estar listo es una decisión; contratar a quien sabe más (él siguió el plan de su entrenador sin discutirlo); y buscar terminar, no la perfección.\n\nLo lleva a los negocios: en salud o leyes todos buscan un experto, pero en negocios muchos creen saberlo todo. Critica el \"negocio del vago\": querer todo automatizado sin llamar ni escribir a nadie.\n\nSu plan de lanzamiento (esfera «El plan de 5 fases») parte de la misma idea: un mes, o una semana con cuatro horas diarias, aceptando errores.\n\nSu propio arranque lo ilustra: a los 16 años, sin saber de importación, pauta ni fotos, pidió 20 pares de medias en Alibaba tras preguntarle a sus amigos quién compraba. Dice que alguien le escribió durante un año analizando su idea sin empezar; quien actúa le gana a quien analiza.\n\nUsa el mito de Perseo para lo mismo: nadie recibe el mapa de entrada; el camino se aclara al recorrerlo, y las personas y obstáculos del camino te dan las herramientas.\n\nY una historia en Finlandia: por no echar gasolina a tiempo (por pura incomodidad) quedó varado de noche bajo cero. Lección: la incomodidad no se va, y lo que aplazas hoy lo pagas después.\n\nAdvierte también que el éxito es el momento más peligroso: sin necesidad, cuesta mantener el hambre.\n\nSu marca de lujo la arrancó así: logo y nombre en Canva en una hora, un Instagram con fotos hechas en 10 minutos y el depósito a la fábrica el mismo día, en vez de cotizar hasta encontrar al proveedor perfecto. Escucha el feedback, pero no reinicia todo cada vez que alguien (la mamá, un amigo) no aprueba un nombre o un color: demasiadas opiniones bloquean.\n\nPara destrabarse propone un tablero: los problemas a la izquierda, las soluciones a la derecha y, abajo, entregables con hora. Casi siempre la solución es hacer: si faltan formatos, haz más; si falta rutina, arma la rutina. Organiza el día de 8 horas en bloques, cada uno con una misión.\n\nNo hay decisiones correctas de entrada: tomas una y la haces correcta con trabajo.\n\nMatiz: cita los casos de quien actuó rápido y le fue bien, no los de quien fracasó (sesgo de supervivencia), y \"hacerlo\" sirve si ya sabes qué hacer.\n\nDaniel Dalen lo lleva al extremo: lanza negocios en 48 horas. Nombre en máximo 30 minutos (cobra sentido con el uso), logo con referencias e IA en un par de horas, página con plantilla y a mandar tráfico. Prefiere 80 % de calidad en uno o dos días que 100 % en dos semanas, porque así sabe antes si hace plata. Y para él lo peor de un fundador es la fatiga de decisión: mejor una decisión regular que ninguna.\n\nMatiz: él mismo reconoce que lo logra porque ya tiene equipo, agencia, red y audiencia. Lo que sí se copia es acortar el tiempo entre la idea y la prueba.",
     preguntas: [
       { p: "Tu tienda no está perfecta pero ya tiene producto, página y 9 anuncios. ¿Lanzas?", r: "Sí. Según Juan, apuntas a terminar, no a perfecto: lanzas, mides y corriges. Esperar te cuesta aprendizaje." },
       { p: "¿Por qué recomienda pagar por un mentor o un experto?", r: "Porque quien ya recorrió el camino te lleva al resultado más rápido y con menos fricción; el ego de creer que lo sabes todo cuesta tiempo y plata." },
@@ -113,6 +113,9 @@ window.ESFERAS = [
       { id: "spjzlWvJwYc", t: "5:19", nota: "El día en bloques con entregables" },
       { id: "rAy7dZFWrcI", t: "5:24", nota: "Decides y la haces correcta" },
       { id: "osJA2fQW3RI", t: "6:12", nota: "El éxito te quita la necesidad" },
+      { id: "istDWQgyxQs", t: "6:12", nota: "La velocidad lo es todo" },
+      { id: "istDWQgyxQs", t: "30:30", nota: "80 % en dos días o 100 % en dos semanas" },
+      { id: "KA43T4xzS4g", t: "16:52", nota: "Mejor una decisión regular que ninguna" },
     ],
   },
   {
@@ -149,10 +152,41 @@ window.ESFERAS = [
       { id: "NzXHk9ZzmM8", t: "6:23", nota: "Herramientas, no ausencia de problemas" },
     ],
   },
+  {
+    n: 5, bloque: "mentalidad", titulo: "Delegar: de hacerlo todo a dirigir",
+    pregunta: "¿Cómo pasas de hacerlo todo tú a que el negocio funcione sin ti en cada detalle?",
+    esencial: [
+      "Si todo vive en tu cabeza, eres el cuello de botella: no puedes delegar, te quemas y el negocio se frena si faltas.",
+      "Documenta cada tarea recurrente en un solo lugar: objetivo, responsable, accesos, pasos en orden y cómo se mide.",
+      "Al delegar, pide que la persona grabe cómo entendió la tarea: así compruebas que la entendió antes de soltarla.",
+      "Pon números a cada área: \"fue una buena semana\" no dice nada; \"10 clientes nuevos\" sí.",
+      "Primero vende y genera caja; luego usa esa caja para contratar y comprar tu tiempo. Sistematizar sin ventas es perder el tiempo.",
+    ],
+    porque: "Juan y Taylor enseñan a vender y a contar la plata; nadie en el tablero había explicado cómo se arma la operación para que crezca sin que el fundador lo haga todo. Dalen dirige empresas con más de 100 personas (dicho por él) y lo cuenta desde adentro.",
+    paraque: "Para contratar la primera persona sin perder calidad, saber qué documentar primero y salir del día a día cuando el negocio lo permita.",
+    como: "Haz una lista de lo que repites cada semana. Por cada tarea escribe una página: qué es, cada cuánto, accesos, pasos y un video corto (Loom) haciéndola. Entrégala, pide a la persona que te explique en video lo que entendió y define el número con el que vas a medirla.",
+    contenido: "Daniel Dalen lo resume como pasar del control personal al control sistémico. En el control personal el conocimiento está en la cabeza de una persona: es un cuello de botella, bloquea la delegación, quema a quien lo carga y deja un hueco si se va. En el sistémico los procesos están escritos en una fuente de verdad (él usa Notion para procedimientos, Airtable o un software propio como base de clientes, Linear para tareas con fecha y Slack para conversar), y cualquiera puede retomar una tarea.\n\nSu plantilla de procedimiento (SOP): título y dueño, introducción y objetivo, accesos necesarios, pasos simples en orden y cómo se mide; escrito como para alguien que no conoce el negocio. Para delegar a una asistente arma un \"playbook de delegación\": una página por tarea recurrente con resumen, frecuencia, accesos, instrucciones y un video explicándola, y al final la persona graba su propia explicación de cómo la entendió.\n\nSus etapas de un negocio: primero habilidades, validación (que alguien pague por tu solución) y caja; después usas la caja para comprar tiempo contratando; luego optimizas los sistemas para ahorrar el tiempo del equipo y armas una mesa de responsables por área. Reconoce que se quedó mucho tiempo entre la primera y la segunda por no confiar en delegar. Para él hay cinco pasos que todo negocio debe escribir: marketing, ventas, entrada del cliente, entrega y seguimiento; y las quejas de los clientes sirven para mejorar cada uno.\n\nReglas con su equipo: comunicar en canales públicos y no por mensajes directos, cambiar reuniones largas por videos cortos, fijar expectativas y fechas claras en vez de microgestionar, y medir todo con números. Si alguien pregunta \"¿cuál es el siguiente paso?\", falta documentación. En una crisis: calma frente al equipo, partir el problema y resolver una cosa a la vez.\n\nMatices: su referencia para salirse de la operación (unos 500.000 dólares de caja al mes) es una regla suya. Su frase \"somos un equipo deportivo profesional, no una familia\", con gerentes que \"nadan o se ahogan\", es su estilo y puede generar miedo y rotación; tómalo como exigencia de resultados, no como forma de tratar a la gente.\n\nAl incorporar gente, Dalen le entrega desde el primer día buen equipo de trabajo y todas las herramientas configuradas (Notion, Slack), con líneas solo para el trabajo: lo ve como lo mínimo frente a lo que esa persona va a producir.",
+    preguntas: [
+      { p: "Contratas a tu primera persona para responder WhatsApp. ¿Qué le entregas el primer día?", r: "Una página por tarea con objetivo, accesos, pasos y un video tuyo haciéndola, más el número con que se medirá (por ejemplo, tiempo de respuesta). Luego le pides que te explique en video lo que entendió." },
+      { p: "¿Qué señal indica que te falta documentación?", r: "Que el equipo pregunte cuál es el siguiente paso o a quién preguntarle." },
+      { p: "¿Por qué Dalen dice que no hay que montar sistemas antes de vender?", r: "Porque sin clientes no sabes qué sistematizar: el volumen da la retroalimentación con la que mejoras cada paso." },
+    ],
+    conceptos: ["sop", "fuente-verdad"],
+    videos: [
+      { id: "SA_WtzEQkzQ", t: "10:35", nota: "Control personal frente a control sistémico" },
+      { id: "SA_WtzEQkzQ", t: "22:15", nota: "Plantilla de un procedimiento (SOP)" },
+      { id: "DBqZA7garI8", t: "4:16", nota: "Playbook de delegación" },
+      { id: "wPLxoU6mSUs", t: "5:20", nota: "Las tres etapas de un negocio" },
+      { id: "jXqaahmlqB8", t: "6:26", nota: "Reglas de comunicación del equipo" },
+      { id: "ABT4j6PTbH8", t: "11:53", nota: "Los cinco pasos que todo negocio escribe" },
+      { id: "wPLxoU6mSUs", t: "14:54", nota: "Cómo manejar una crisis" },
+      { id: "wLm_nFjWWZ8", t: "3:11", nota: "Equipar bien al equipo nuevo" },
+    ],
+  },
 
   // ---------- El negocio ----------
   {
-    n: 5, bloque: "modelo", titulo: "El plan de 5 fases para lanzar",
+    n: 6, bloque: "modelo", titulo: "El plan de 5 fases para lanzar",
     pregunta: "¿Cuál es el paso a paso para pasar de cero a vender en un mes?",
     esencial: [
       "Fase 1: elegir el producto (la base de todo) con criterios, no por moda.",
@@ -178,7 +212,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 6, bloque: "modelo", titulo: "Validar antes de invertir",
+    n: 7, bloque: "modelo", titulo: "Validar antes de invertir",
     pregunta: "¿Cómo sabes que alguien va a comprar antes de gastar en marca, estudio o inventario grande?",
     esencial: [
       "El único que valida es el mercado: muestra el producto y mira si alguien paga el precio que pides.",
@@ -190,7 +224,7 @@ window.ESFERAS = [
     porque: "Lo más caro es construir mucho alrededor de algo que nadie quiere comprar.",
     paraque: "Para arriesgar poca plata al principio y crecer solo con lo que el mercado ya confirmó.",
     como: "Sigue la secuencia: detectar un producto que no existe en tu ciudad, preguntar quién lo compra, importar poco, vender por Instagram o WhatsApp con buenas fotos, cobrar por adelantado y reinvertir en empaque, fotos y producto propio.",
-    contenido: "ProSox nació así: Juan vio que unas medias que se traían de EE. UU. no existían en su ciudad, avisó a sus amigos que haría un pedido y les preguntó cuántos pares les guardaba. Duplicó la plata rápido y regaló un par a quien lo publicara en historias. Sin Shopify, sin pauta y sin IA: chat, sobres y despacho diario, con 7 a 20 pedidos al día al inicio y cobro anticipado.\n\nSe diferenció de un competidor mal hecho con lo visible: fotos, letras y presentación. Y tenía ventaja real: conocía el gremio porque jugaba fútbol (\"zapatero a su zapato\").\n\nCon un negocio de accesorios de cuero de cocodrilo hizo lo mismo: los vendió en persona en su edificio y en un centro comercial antes de invertir más. Un revendedor al que le regaló producto para pedirle opinión sacó luego algo igual.\n\nSobre las copias: según él, no se puede patentar un material ni un color; sí diseños, formas y nombres (aclara que no es abogado; depende del país). Persiguiendo copias abrió 10 a 15 casos, no cerró ninguno y perdió al menos 20 millones de pesos.\n\nMatiz: un negocio que vende mucho un mes pero se basa en un producto copiable es frágil; validar no reemplaza construir marca después.\n\nLos anuncios sirven para comprar información (qué formato, hook, oferta y estructura funciona). Por eso critica el testeo tacaño: tres anuncios con 20.000 pesos y borrados a los dos días no prueban nada, y descartar un producto por sus primeros tres días tampoco. Antes de descartarlo debería haber una estrategia creativa con muchas piezas (habla de unas 60) y audiencias separadas.\n\nComo referencia propia para lanzar en Meta: al menos 40.000 pesos diarios por conjunto y mínimo tres conjuntos, unos 120.000 pesos al día.\n\nMatiz: ese presupuesto es su criterio y puede no ser viable al empezar; lo que se mantiene es la lógica de darle a cada prueba datos suficientes para decidir.",
+    contenido: "ProSox nació así: Juan vio que unas medias que se traían de EE. UU. no existían en su ciudad, avisó a sus amigos que haría un pedido y les preguntó cuántos pares les guardaba. Duplicó la plata rápido y regaló un par a quien lo publicara en historias. Sin Shopify, sin pauta y sin IA: chat, sobres y despacho diario, con 7 a 20 pedidos al día al inicio y cobro anticipado.\n\nSe diferenció de un competidor mal hecho con lo visible: fotos, letras y presentación. Y tenía ventaja real: conocía el gremio porque jugaba fútbol (\"zapatero a su zapato\").\n\nCon un negocio de accesorios de cuero de cocodrilo hizo lo mismo: los vendió en persona en su edificio y en un centro comercial antes de invertir más. Un revendedor al que le regaló producto para pedirle opinión sacó luego algo igual.\n\nSobre las copias: según él, no se puede patentar un material ni un color; sí diseños, formas y nombres (aclara que no es abogado; depende del país). Persiguiendo copias abrió 10 a 15 casos, no cerró ninguno y perdió al menos 20 millones de pesos.\n\nMatiz: un negocio que vende mucho un mes pero se basa en un producto copiable es frágil; validar no reemplaza construir marca después.\n\nLos anuncios sirven para comprar información (qué formato, hook, oferta y estructura funciona). Por eso critica el testeo tacaño: tres anuncios con 20.000 pesos y borrados a los dos días no prueban nada, y descartar un producto por sus primeros tres días tampoco. Antes de descartarlo debería haber una estrategia creativa con muchas piezas (habla de unas 60) y audiencias separadas.\n\nComo referencia propia para lanzar en Meta: al menos 40.000 pesos diarios por conjunto y mínimo tres conjuntos, unos 120.000 pesos al día.\n\nMatiz: ese presupuesto es su criterio y puede no ser viable al empezar; lo que se mantiene es la lógica de darle a cada prueba datos suficientes para decidir.\n\nLos filtros de Daniel Dalen antes de meterse en algo: palanca (qué ventaja tuya ya tienes: habilidades, audiencia, infraestructura), recurrencia (que el cliente compre seguido o que el ticket sea alto) y momento del mercado. Y para validar: que resuelva un problema que duela o que tenga un potencial de plata claro (ahorrar costos, vender más), que la solución escale sin contratar gente al mismo ritmo y que el impacto sea medible. Su mejor fuente de ideas: lo que tu propio negocio necesita y pagarías por ello.",
     preguntas: [
       { p: "Tienes una idea de producto y 2 millones de pesos. ¿Qué haces primero según Juan?", r: "Validar con poca plata: preguntar a conocidos quién compra, pedir una tanda pequeña, venderla y mirar si pagan el precio. La marca y el estudio vienen después." },
       { p: "Un competidor copió tu producto. ¿Qué haces?", r: "No tomarlo personal ni gastar en abogados: mejorar calidad, comunicación, contenido y diseños. Los partidos se ganan en la cancha." },
@@ -206,10 +240,12 @@ window.ESFERAS = [
       { id: "7bvE5WcfI00", t: "4:18", nota: "Los anuncios compran información" },
       { id: "tVIxNW2QJa4", t: "2:06", nota: "Apagar al tercer día no tiene sentido" },
       { id: "ovNj5MxbNn8", t: "7:25", nota: "Presupuesto mínimo para lanzar" },
+      { id: "istDWQgyxQs", t: "2:01", nota: "Palanca, recurrencia y momento" },
+      { id: "CixI5CnHcck", t: "12:00", nota: "Problema que duele, solución que escala" },
     ],
   },
   {
-    n: 7, bloque: "modelo", titulo: "De dropshipping a marca",
+    n: 8, bloque: "modelo", titulo: "De dropshipping a marca",
     pregunta: "¿Qué cambia cuando dejas de ser dropshipper y te vuelves dueño de una marca?",
     esencial: [
       "Marca es más un cambio de mentalidad que de modelo: operar como empresa desde el primer día.",
@@ -247,7 +283,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 8, bloque: "modelo", titulo: "Marca: núcleo, enemigo e historia",
+    n: 9, bloque: "modelo", titulo: "Marca: núcleo, enemigo e historia",
     pregunta: "¿Qué hace que la gente se identifique con tu marca y no solo con tu producto?",
     esencial: [
       "Núcleo: la transformación que prometes, en una sola frase (de punto A a punto B).",
@@ -283,7 +319,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 9, bloque: "modelo", titulo: "Socios: con quién asociarte",
+    n: 10, bloque: "modelo", titulo: "Socios: con quién asociarte",
     pregunta: "¿Cuándo un socio te acelera y cuándo te hunde?",
     esencial: [
       "Asóciate con gente parecida a ti en valores, disciplina y visión.",
@@ -314,7 +350,7 @@ window.ESFERAS = [
 
   // ---------- Producto y oferta ----------
   {
-    n: 10, bloque: "producto", titulo: "Cómo elegir el producto",
+    n: 11, bloque: "producto", titulo: "Cómo elegir el producto",
     pregunta: "¿Qué tiene que cumplir un producto para valer la pena?",
     esencial: [
       "Vínculo con el dueño: elige un mercado que conozcas (\"zapatero a su zapato\"). Es su criterio número uno.",
@@ -352,7 +388,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 11, bloque: "producto", titulo: "Vender caro",
+    n: 12, bloque: "producto", titulo: "Vender caro",
     pregunta: "¿Por qué subir el precio puede hacerte vender más, no menos?",
     esencial: [
       "Quien puede pagar más por cliente abarca más mercado y aguanta más pauta.",
@@ -388,7 +424,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 12, bloque: "producto", titulo: "Proveedores y China",
+    n: 13, bloque: "producto", titulo: "Proveedores y China",
     pregunta: "¿Hay que viajar a China para tener buenos proveedores?",
     esencial: [
       "No hace falta viajar: Alibaba (proveedores verificados) y el sitio de la Feria de Cantón sirven desde tu casa.",
@@ -400,7 +436,7 @@ window.ESFERAS = [
     porque: "El proveedor define tu calidad, tu margen y tus tiempos de entrega.",
     paraque: "Para decidir dónde poner la plata al importar y protegerte de incumplimientos.",
     como: "Busca proveedores verificados en Alibaba o en el sitio de la Feria de Cantón, pide muestras, negocia por volumen y deja todo por escrito con la unidad exacta (pares, piezas, kilos). Cuando algo salga mal, habla sin ego y acuerda una compensación.",
-    contenido: "En sus viajes a China, Juan desarrolla una marca de skincare con microinfusión y productos complementarios (máscaras LED) para subir el ticket. Admira el servicio del negociante chino, pero advierte que a veces ofrecen cosas que no tienen, como registros de la FDA.\n\nDel caso de la proveedora que no entregó: la responsabilidad de resolver es tuya (ver esfera «Responsabilidad total»).\n\nDice que trabajó seis años con proveedores chinos solo por celular, a través de Alibaba con proveedores verificados. Opina que la Feria de Cantón es cara y pide miles o decenas de miles de unidades, y que sus expositores aparecen en el sitio web, así que se pueden contactar sin ir.\n\nEl error que le costó (según el título) más de 20.000 dólares: una orden de 10.000 pares quedó escrita como 10.000 piezas y le llegó la mitad, con el doble de costo por producto. En su primer viaje dio por casualidad con esa proveedora; ella asumió el error, lo invitó a la fábrica y terminó dándole descuento y plan de pago. Ir en persona ayuda a ganar confianza, pero no garantiza crédito.\n\nEn una cena en China, un empresario de trading con años en el país resume el error más común: querer cambiar a China en vez de adaptarse.\n\nPor qué elige China la mayoría de las veces: es un mito que pidan miles de unidades. Él hace productos personalizados (empaque, logo, sublimado, bordado) desde 100 a 300 unidades, recibe muestras en unos cinco días y cambia colores o materiales con pocas unidades. El costo es la logística y el tiempo, que cortan el flujo de caja. La importación en sí suele hacerse con un agente.\n\nSu primera proveedora fue una fábrica familiar de medias en Yuyao: empezó con un pedido de unos 60 dólares (20 pares, en 2020) y terminó comprándole más de 60.000 dólares. Todavía la visita.\n\nPresupuesto que arma para un viaje de 25 días: tiquetes de 2.000 a 3.000 dólares, hotel 1.000, transporte 625, comida 625 y 1.000 de varios: unos 5.250 dólares más la visa. Recomienda tener al menos 5.500, y 10.000 a 15.000 aparte para mercancía. Su cuenta: si el viaje cuesta 5.000 y la mercancía 10.000, comprar 15.000 desde casa te da un 50 % más de producto para vender. En China casi todo se paga con Alipay (a él no le funcionó una tarjeta de crédito, solo una débito).\n\nDel mes que pasó en Guangzhou visitando fábricas: en Alibaba los precios listados suelen estar por encima de los reales, y verlos en persona ayuda a negociar precio, tiempos y forma de pago (no garantiza descuento). Pide ver otras referencias y calidades, no solo la muestra. Los proveedores chinos rara vez dicen que no: verifica lo que de verdad pueden hacer con requerimientos concretos. Y cotiza siempre con al menos tres.\n\nLas trading companies no son malas: cobran comisión, pero conocen fábricas y hablan el idioma. Llegar a la fábrica final no garantiza ganar más.\n\nEl empaque también es logística: el flete se cobra por volumen (peso volumétrico), y un proveedor que mandó todo armado y embalado le subió el costo del producto. Cajas desarmadas ocupan mucho menos.\n\nCrear un producto propio (moldes, empaques, fórmulas, patentes) es una brecha grande frente a comprar en Alibaba: más caro y lento, pero da un producto único que sube recompra, LTV y ticket. Con cosméticos o dispositivos, revisa certificaciones y registros sanitarios; una fábrica con certificación FDA a veces solo hace una parte (el dispositivo o el sérum), y eso complica centralizar.\n\nNota: su relación con proveedores le da crédito, que libera flujo de caja (ver «Caja para escalar»).\n\nSobre la relación: buscar buen precio está bien, pero exprimir al proveedor sale caro. Si no eres un cliente rentable para la fábrica, baja la calidad, se demora y la relación se daña; las empresas no quieren al cliente que más descuento pide. En China sentarse a hablar y conocerse pesa mucho, y un malentendido resuelto de frente fortalece la relación.",
+    contenido: "En sus viajes a China, Juan desarrolla una marca de skincare con microinfusión y productos complementarios (máscaras LED) para subir el ticket. Admira el servicio del negociante chino, pero advierte que a veces ofrecen cosas que no tienen, como registros de la FDA.\n\nDel caso de la proveedora que no entregó: la responsabilidad de resolver es tuya (ver esfera «Responsabilidad total»).\n\nDice que trabajó seis años con proveedores chinos solo por celular, a través de Alibaba con proveedores verificados. Opina que la Feria de Cantón es cara y pide miles o decenas de miles de unidades, y que sus expositores aparecen en el sitio web, así que se pueden contactar sin ir.\n\nEl error que le costó (según el título) más de 20.000 dólares: una orden de 10.000 pares quedó escrita como 10.000 piezas y le llegó la mitad, con el doble de costo por producto. En su primer viaje dio por casualidad con esa proveedora; ella asumió el error, lo invitó a la fábrica y terminó dándole descuento y plan de pago. Ir en persona ayuda a ganar confianza, pero no garantiza crédito.\n\nEn una cena en China, un empresario de trading con años en el país resume el error más común: querer cambiar a China en vez de adaptarse.\n\nPor qué elige China la mayoría de las veces: es un mito que pidan miles de unidades. Él hace productos personalizados (empaque, logo, sublimado, bordado) desde 100 a 300 unidades, recibe muestras en unos cinco días y cambia colores o materiales con pocas unidades. El costo es la logística y el tiempo, que cortan el flujo de caja. La importación en sí suele hacerse con un agente.\n\nSu primera proveedora fue una fábrica familiar de medias en Yuyao: empezó con un pedido de unos 60 dólares (20 pares, en 2020) y terminó comprándole más de 60.000 dólares. Todavía la visita.\n\nPresupuesto que arma para un viaje de 25 días: tiquetes de 2.000 a 3.000 dólares, hotel 1.000, transporte 625, comida 625 y 1.000 de varios: unos 5.250 dólares más la visa. Recomienda tener al menos 5.500, y 10.000 a 15.000 aparte para mercancía. Su cuenta: si el viaje cuesta 5.000 y la mercancía 10.000, comprar 15.000 desde casa te da un 50 % más de producto para vender. En China casi todo se paga con Alipay (a él no le funcionó una tarjeta de crédito, solo una débito).\n\nDel mes que pasó en Guangzhou visitando fábricas: en Alibaba los precios listados suelen estar por encima de los reales, y verlos en persona ayuda a negociar precio, tiempos y forma de pago (no garantiza descuento). Pide ver otras referencias y calidades, no solo la muestra. Los proveedores chinos rara vez dicen que no: verifica lo que de verdad pueden hacer con requerimientos concretos. Y cotiza siempre con al menos tres.\n\nLas trading companies no son malas: cobran comisión, pero conocen fábricas y hablan el idioma. Llegar a la fábrica final no garantiza ganar más.\n\nEl empaque también es logística: el flete se cobra por volumen (peso volumétrico), y un proveedor que mandó todo armado y embalado le subió el costo del producto. Cajas desarmadas ocupan mucho menos.\n\nCrear un producto propio (moldes, empaques, fórmulas, patentes) es una brecha grande frente a comprar en Alibaba: más caro y lento, pero da un producto único que sube recompra, LTV y ticket. Con cosméticos o dispositivos, revisa certificaciones y registros sanitarios; una fábrica con certificación FDA a veces solo hace una parte (el dispositivo o el sérum), y eso complica centralizar.\n\nNota: su relación con proveedores le da crédito, que libera flujo de caja (ver «Caja para escalar»).\n\nSobre la relación: buscar buen precio está bien, pero exprimir al proveedor sale caro. Si no eres un cliente rentable para la fábrica, baja la calidad, se demora y la relación se daña; las empresas no quieren al cliente que más descuento pide. En China sentarse a hablar y conocerse pesa mucho, y un malentendido resuelto de frente fortalece la relación.\n\nDaniel Dalen, que negocia en mandarín con fábricas chinas, da el método para negociar. Antes de la reunión: cotiza a otros proveedores de calidad parecida y pide muestras (si pagas 10 y otro cobra 8 por lo mismo, ahí está tu palanca) y averigua cuánto cuestan el material y la mano de obra para rebatir el \"no se puede por el material\". En la mesa: reconoce la relación, explica con franqueza qué te preocupa, muestra tus alternativas y entra con el resultado en mente, por ejemplo pagar 60 días después de la producción, preguntando \"¿qué necesitarías para darme esas condiciones?\". A veces conviene pagar un poco más a cambio de mejor plazo. No se trata de exprimir: el proveedor también tiene que ganar.\n\nOtra señal de calidad: pregunta qué marcas le fabrica. Y ojo con un proveedor que lleva años sin bajarte el precio mientras tu volumen crece.",
     preguntas: [
       { p: "¿Cuánto cuesta, según Juan, un viaje de compras a China?", r: "Unos 20 a 25 millones de pesos de viaje, más al menos 10 millones para mercancía y desarrollo de producto." },
       { p: "Acabas de empezar y nunca has importado. ¿Vale la pena ir a la Feria de Cantón?", r: "Según Juan, no: es cara, pide cantidades grandes y los proveedores se pueden contactar desde su sitio. Viajar sirve cuando ya trabajas con chinos." },
@@ -409,8 +445,9 @@ window.ESFERAS = [
       { p: "¿Por qué revisar cómo viene embalado un pedido de China?", r: "Porque el flete se cobra por volumen: un producto armado y embalado ocupa mucho más que uno en caja desarmada y te sube el costo unitario." },
       { p: "¿Conviene trabajar con una trading company en vez de ir directo a la fábrica?", r: "Puede convenir: cobra comisión, pero conoce fábricas y maneja el idioma. Ir directo no asegura más utilidad." },
       { p: "¿Por qué no conviene regatear al máximo con tu fábrica en China?", r: "Porque si no eres rentable para ella, baja la calidad, se demora y te atiende peor. Conviene ser un cliente con el que quieran seguir trabajando." },
+      { p: "Tu proveedor dice que no puede bajar el precio. ¿Qué llevas a la próxima reunión?", r: "Cotizaciones y muestras de otros proveedores, el costo aproximado del material y la mano de obra, y la condición que quieres (precio o plazo de pago), para preguntarle qué necesita para dártela." },
     ],
-    conceptos: ["peso-volumetrico"],
+    conceptos: ["peso-volumetrico", "palanca"],
     videos: [
       { id: "v5IIs4iSCuI", t: "3:13", nota: "La Feria de Cantón no es necesaria" },
       { id: "v5IIs4iSCuI", t: "4:17", nota: "Lleva plata para mercancía" },
@@ -431,12 +468,44 @@ window.ESFERAS = [
       { id: "1tzOniw1R84", t: "1:04", nota: "Tres cotizaciones siempre" },
       { id: "PQrUus9fAJU", t: "1:01", nota: "Sé un cliente rentable" },
       { id: "PQrUus9fAJU", t: "3:09", nota: "Sentarse a conocerse" },
+      { id: "vzPdCzkuZRU", t: "2:11", nota: "Cotizar a otros para tener palanca" },
+      { id: "vzPdCzkuZRU", t: "13:47", nota: "Entrar con el plazo de pago en mente" },
+    ],
+  },
+  {
+    n: 14, bloque: "producto", titulo: "Fulfillment: del proveedor a la puerta del cliente",
+    pregunta: "¿Qué pasa con un pedido desde que el cliente paga hasta que el paquete llega a su casa?",
+    esencial: [
+      "Fulfillment es todo lo físico después de la venta: recibir el stock, guardarlo, alistar cada pedido, empacarlo y despacharlo.",
+      "Al recibir mercancía se cuenta referencia por referencia contra la lista de empaque del proveedor; si el conteo falla, vendes lo que no tienes.",
+      "Cada pedido se escanea al alistarlo: así el inventario del sistema coincide con el de la estantería.",
+      "El empaque se negocia aparte y directo con su fábrica: evitas el doble margen y, como el envío se cobra por peso, un empaque más liviano baja el flete.",
+      "Mira qué marcas le fabrica tu proveedor: si produce para marcas reconocidas, es una señal de calidad.",
+    ],
+    porque: "Con dropshipping el proveedor hace esto por ti, pero cuando pasas a marca y stock propio la operación decide los tiempos de entrega, los errores y buena parte del costo de entrega.",
+    paraque: "Para entender qué estás pagando cuando tercerizas la bodega, qué preguntarle a un operador logístico (3PL) y dónde se escapa la plata entre la fábrica y el cliente.",
+    como: "Escribe el recorrido de un pedido en tu negocio, paso por paso, y pon quién lo hace y cuánto cuesta cada paso. Si tienes stock propio, exige conteo por referencia al recibir y escaneo al alistar. Cotiza el empaque con su fábrica y pésalo: cada gramo cuenta en el flete.",
+    contenido: "Daniel Dalen es un emprendedor neerlandés que creció en China y habla mandarín. Fundó ecomflow, que da cadena de suministro y fulfillment desde China a marcas de e-commerce, y muestra su operación en video: bodegas en China y una nueva de 10.000 m² (dicho por él).\n\nEl recorrido de un pedido en su bodega: la fábrica manda la mercancía con una lista de empaque; la bodega la cuenta referencia por referencia (SKU) y solo entonces la carga al sistema para venderla. Al llegar un pedido se alista escaneando cada ítem, otro equipo lo empaca y el sistema de bodega (WMS) imprime la etiqueta con país, ubicación y número de rastreo. Para envíos internacionales usan dos etiquetas: la de primera milla (de China al país de destino) y la de última milla (la del transportador local, que se pone al llegar). Los paquetes salen en una bandeja diaria hacia el aeropuerto.\n\nSu argumento para despachar directo desde China: menos inventario inmovilizado en el país de destino, menos tiempo entre producir y vender, y la opción de que el cliente no note que viene de China. Dice haber logrado entregas de China a EE. UU. en hasta 3 días (dicho por él).\n\nSobre el empaque: la fábrica del producto suele subcontratar la caja a otra fábrica cercana y le suma su margen. Si negocias directo con la de empaque, te ahorras ese doble margen, y como desde China todo se cotiza por peso, un empaque más liviano baja el flete. Él compró parte de una fábrica de empaques: su idea es volver proveedores en activos propios.\n\nPara Colombia, matiz: el envío internacional desde China no permite pago contra entrega, así que este modelo sirve para marca propia con pago anticipado o para traer el stock e importar. En dropshipping local con Dropi el proveedor hace el fulfillment; lo que sí aplica siempre es exigir conteos exactos, medir errores de despacho y cuidar el peso del paquete.",
+    preguntas: [
+      { p: "Llegan 1.000 unidades y la bodega las carga al sistema sin contarlas. ¿Qué riesgo corres?", r: "Vender unidades que no existen o perder unas que sí: si el proveedor mandó menos, tendrás pedidos sin despachar y clientes molestos. Por eso se cuenta por referencia contra la lista de empaque antes de cargar." },
+      { p: "¿Por qué Dalen negocia el empaque directo con su fábrica?", r: "Porque la fábrica del producto lo subcontrata y le suma margen; directo evitas ese doble margen y puedes aligerarlo, lo que baja el flete cobrado por peso." },
+      { p: "¿Qué es la etiqueta de última milla?", r: "La del transportador local que lleva el paquete hasta la puerta del cliente, después de que el envío internacional (primera milla) lo trae al país." },
+    ],
+    conceptos: ["fulfillment", "primera-ultima-milla", "doble-margen"],
+    videos: [
+      { id: "_WNaIJr73Ro", t: "27:50", nota: "Cómo se alista y despacha un pedido" },
+      { id: "_WNaIJr73Ro", t: "28:55", nota: "Etiqueta de primera y de última milla" },
+      { id: "6dNhofdQPW0", t: "13:39", nota: "Recibir stock contra la lista de empaque" },
+      { id: "QWI_yQK1BGY", t: "2:28", nota: "El doble margen del empaque" },
+      { id: "QWI_yQK1BGY", t: "3:28", nota: "Empaque liviano, flete más barato" },
+      { id: "gRZ8-pBsdsM", t: "4:06", nota: "Fulfillment desde China: qué ofrece" },
+      { id: "_WNaIJr73Ro", t: "35:20", nota: "Qué marcas le fabrica tu proveedor" },
     ],
   },
 
   // ---------- La página ----------
   {
-    n: 13, bloque: "pagina", titulo: "La página de producto",
+    n: 15, bloque: "pagina", titulo: "La página de producto",
     pregunta: "¿Qué tiene que tener la página para que la visita compre?",
     esencial: [
       "Página de producto de marca, nunca una landing genérica \"de dropshipping\".",
@@ -448,7 +517,7 @@ window.ESFERAS = [
     porque: "El tráfico es caro; la página decide cuánto de ese tráfico se vuelve plata.",
     paraque: "Para convertir más visitas con la misma pauta.",
     como: "Orden de la página de Hydra: portada con promesa, beneficios específicos, carrusel de prueba social, tabla comparativa, cómo se usa, reseñas, paquetes con garantía, videos testimoniales, autoridad y, al final, el problema de no actuar.",
-    contenido: "Juan revisa la página de su marca Hydra (electrolitos) y tres páginas de un estudiante. Puntos que repite:\n\nLos beneficios explican el efecto, no la causa: \"recuperar electrolitos\" es causa; la gente quiere el efecto.\n\nEl carrusel de imágenes funciona como un mini embudo: objeciones, transformación, prueba social y autoridad. El gif o video explicativo va en el segundo o tercer scroll, no en la portada.\n\nBotones y estética genérica de dropshipping restan confianza: cuida colores, tipografía y fotos que se vean premium, sin mentir. Dice que las páginas con cara de hechas con IA le dan desconfianza (impresión suya, no un dato).\n\nUn pop-up con un video de 10 a 30 segundos del fundador cuenta por qué nació la marca.\n\nDos posturas que parecen chocar: un alumno dice que no volvería a usar una landing page porque se ve de bajo nivel y que las marcas grandes usan tienda completa; pero Juan también cuenta que una marca grande (Grüns) tenía unas 12 landing pages, una por avatar. Se concilian así: lo que resta es la landing genérica de dropshipping con ofertas de relleno; una página por audiencia hecha con estética de marca y que termina en la tienda sí suma (ver esfera «Escalar por audiencias»).\n\nEn otro análisis rehace la página de un cliente (protectores antiarrugas para tenis). Sus reglas:\n\nQuita el menú en la página de producto: distrae del botón de compra y ocupa cerca del 20 % de la pantalla en cada scroll. El primer pantallazo es el más importante, porque dice que alrededor del 80 % no pasa de ahí (estimación suya): ahí deben quedar claros la transformación, el mecanismo y qué es el producto.\n\nImágenes sobre fondo blanco se ven de AliExpress; el carrusel debe informar (reseñas, unboxing, antes y después). Nada de selector de cantidad abierto: opciones cerradas de 1, 2 o 3 y combos, que además suben el ticket. Ponle al producto un nombre propio para que te vean como su creador, y USPs en íconos frente a la alternativa tradicional. Cada sección tiene un objetivo: quitar una objeción, dar confianza o posicionarte como el número uno.\n\nEl caso de las gomitas de hongos Tao (más de 5.000 unidades en el primer lanzamiento, en unos dos meses, según él) agrega: una portada atada a la historia de la marca, un video corto real del producto, una línea de tiempo de resultados (qué sentirás a los 12, 33 y 65 días), aviso de despacho inmediato y la explicación a fondo de los ingredientes. La página nunca está terminada: se prueban cambios todos los días.",
+    contenido: "Juan revisa la página de su marca Hydra (electrolitos) y tres páginas de un estudiante. Puntos que repite:\n\nLos beneficios explican el efecto, no la causa: \"recuperar electrolitos\" es causa; la gente quiere el efecto.\n\nEl carrusel de imágenes funciona como un mini embudo: objeciones, transformación, prueba social y autoridad. El gif o video explicativo va en el segundo o tercer scroll, no en la portada.\n\nBotones y estética genérica de dropshipping restan confianza: cuida colores, tipografía y fotos que se vean premium, sin mentir. Dice que las páginas con cara de hechas con IA le dan desconfianza (impresión suya, no un dato).\n\nUn pop-up con un video de 10 a 30 segundos del fundador cuenta por qué nació la marca.\n\nDos posturas que parecen chocar: un alumno dice que no volvería a usar una landing page porque se ve de bajo nivel y que las marcas grandes usan tienda completa; pero Juan también cuenta que una marca grande (Grüns) tenía unas 12 landing pages, una por avatar. Se concilian así: lo que resta es la landing genérica de dropshipping con ofertas de relleno; una página por audiencia hecha con estética de marca y que termina en la tienda sí suma (ver esfera «Escalar por audiencias»).\n\nEn otro análisis rehace la página de un cliente (protectores antiarrugas para tenis). Sus reglas:\n\nQuita el menú en la página de producto: distrae del botón de compra y ocupa cerca del 20 % de la pantalla en cada scroll. El primer pantallazo es el más importante, porque dice que alrededor del 80 % no pasa de ahí (estimación suya): ahí deben quedar claros la transformación, el mecanismo y qué es el producto.\n\nImágenes sobre fondo blanco se ven de AliExpress; el carrusel debe informar (reseñas, unboxing, antes y después). Nada de selector de cantidad abierto: opciones cerradas de 1, 2 o 3 y combos, que además suben el ticket. Ponle al producto un nombre propio para que te vean como su creador, y USPs en íconos frente a la alternativa tradicional. Cada sección tiene un objetivo: quitar una objeción, dar confianza o posicionarte como el número uno.\n\nEl caso de las gomitas de hongos Tao (más de 5.000 unidades en el primer lanzamiento, en unos dos meses, según él) agrega: una portada atada a la historia de la marca, un video corto real del producto, una línea de tiempo de resultados (qué sentirás a los 12, 33 y 65 días), aviso de despacho inmediato y la explicación a fondo de los ingredientes. La página nunca está terminada: se prueban cambios todos los días.\n\nSobre formularios, Daniel Dalen aporta algo útil para el formulario de contra entrega: pide pocos datos en el primer paso (nombre, teléfono, ciudad) y el resto después, porque cada campo extra pesa. Con parámetros en el enlace sabes de qué anuncio llegó la persona y puedes saltarte preguntas. Su regla para cualquier página: decir qué haces, cómo ayudas, a quién ya ayudaste y cómo comprar o registrarse.",
     preguntas: [
       { p: "Tu página dice 'batería visible y cabe en el bolsillo'. ¿Qué le cambias?", r: "Son características. Cámbialas por la transformación exacta que logra el producto, en una frase." },
       { p: "¿Dónde va el gif que explica el producto?", r: "En el segundo o tercer scroll o dentro del carrusel, no en la portada." },
@@ -468,10 +537,12 @@ window.ESFERAS = [
       { id: "ZgpxCtVAhik", t: "10:52", nota: "El primer pantallazo" },
       { id: "_5iPeF2diMQ", t: "3:05", nota: "Portada atada a la historia" },
       { id: "_5iPeF2diMQ", t: "8:18", nota: "Línea de tiempo de resultados" },
+      { id: "KA43T4xzS4g", t: "25:09", nota: "Formulario en pasos" },
+      { id: "istDWQgyxQs", t: "17:56", nota: "Qué debe decir una página" },
     ],
   },
   {
-    n: 14, bloque: "pagina", titulo: "Confianza: prueba social y autoridad",
+    n: 16, bloque: "pagina", titulo: "Confianza: prueba social y autoridad",
     pregunta: "¿Cómo haces que un desconocido confíe en tu tienda en segundos?",
     esencial: [
       "Asocia la mayor cantidad de caras al producto y muéstralas arriba.",
@@ -505,7 +576,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 15, bloque: "pagina", titulo: "Psicología de la compra",
+    n: 17, bloque: "pagina", titulo: "Psicología de la compra",
     pregunta: "¿Por qué la gente compra, si no es por lógica?",
     esencial: [
       "Se compra por emociones primitivas: pertenecer, agradar, verse mejor, sobrevivir. La lógica justifica después.",
@@ -539,7 +610,7 @@ window.ESFERAS = [
 
   // ---------- Anuncios ----------
   {
-    n: 16, bloque: "anuncios", titulo: "El contenido es el negocio",
+    n: 18, bloque: "anuncios", titulo: "El contenido es el negocio",
     pregunta: "¿Dónde está la plata en un e-commerce que vive de anuncios?",
     esencial: [
       "El modelo: tráfico barato, a una tienda que convenza, y sacarle el máximo a cada visita.",
@@ -551,7 +622,7 @@ window.ESFERAS = [
     porque: "Lo que mueve la facturación está fuera del administrador de anuncios: ángulos, creativos, copy y oferta.",
     paraque: "Para poner tu tiempo donde más valor genera.",
     como: "Mide cuántos anuncios nuevos subes por semana y cuántos se ven distintos. Un estudiante de calzado sube 20 a 30 por semana y llegó a tener unos 320 corriendo.",
-    contenido: "Juan usa la analogía de una tienda en un centro comercial: hay que generar tráfico, llevarlo a la tienda y convencerlo. Como en redes el tráfico llega por video, el contenido es lo que hay que perfeccionar (él dice que es el 90 o el 99 % del negocio; es una exageración retórica, pero la idea es la prioridad).\n\nCaso del estudiante que dice haber facturado 1 millón de dólares en un mes (autodeclarado): un despliegue creativo y un testeo por semana, público frío que se desbloquea y luego se reimpacta con anuncios para público caliente.\n\nPerder cuentas es parte del negocio: ese estudiante perdió en 9-10 meses una fan page, unos 10 perfiles y 2 cuentas de Instagram, pero nunca la cuenta publicitaria. Ten contingencia lista y vuelve a prender.\n\nMatiz: Juan descarta casi del todo la estructura de campañas; en la práctica presupuesto, stock y costos también importan.\n\nTres métricas para leer un anuncio que lleva tráfico a la tienda: CTR (cuántos de los que lo ven hacen clic), CPM (cuánto cuestan mil impresiones) y CPC (cuánto cuesta cada clic). Sus referencias, que él mismo pide tomar con pinzas: CTR sobre 1 % está bien; un CTR de 4 a 8 % con CPM de más de 70.000 pesos (unos 20 dólares) no es tan bueno como parece; y un CPC sobre 1.000 pesos (unos 25 centavos de dólar) es alto. Las tres se leen juntas: con CTR alto esperas CPC bajo.\n\nEl trabajo del fundador es crear, interpretar y ejecutar, no refrescar el administrador de anuncios y Shopify todo el día. Vista de lejos, la gráfica del negocio sube; de cerca tiene picos y caídas normales. Ante cualquier resultado, desglosa qué se usó (hook, modelo, formato, audio, ángulo, audiencia) y crea más.\n\nSu analogía: Meta es un camión de reparto. Si le cargas un solo tipo de mercancía sabe a quién entregarla; si le cargas de todo, la reparte al azar. CPM, CTR y CPC no se controlan directamente; lo que controlas es la materia prima que le entregas.\n\nPor eso el administrador es lo de menos: para él es \"apretar botones\". Su estructura, por si sirve de referencia: una campaña con varios conjuntos y de 1 a 5 anuncios por conjunto; para lanzar y testear, presupuesto por conjunto (ABO); para escalar, junta los mejores anuncios en una campaña con presupuesto de campaña (CBO). Objetivo siempre de compra, solo ciudades principales (sobre todo con contra entrega) y, por anuncio, al menos tres textos principales y tres títulos.\n\nMatiz: el CPM, el CTR y el CPC sí se mueven con tus creativos y tu estructura; lo que quiere decir es que no hay botón que los arregle sin buen contenido.\n\nTaylor Holiday (Common Thread Collective) reduce el crecimiento a cinco cosas: página, oferta, creativo, recorrido del cliente y momentos de marketing. En la subasta gana quien puede pagar más, y paga más quien saca más valor de cada cliente; por eso diseñan un recorrido por cohorte (qué compra primero, qué se le ofrece después). Las marcas pequeñas mueren produciendo pocos anuncios con poco gasto cada uno; con una oferta ganadora la tasa de anuncios exitosos sube (dicen que de 2 % a 6 o 7 %) y la producción se vuelve viable. Recomiendan cuatro momentos de marketing al mes (dos visibles en el sitio y dos solo en anuncios, con su propia página) y probar con campañas nuevas a páginas nuevas en vez de partir el tráfico de la tienda.",
+    contenido: "Juan usa la analogía de una tienda en un centro comercial: hay que generar tráfico, llevarlo a la tienda y convencerlo. Como en redes el tráfico llega por video, el contenido es lo que hay que perfeccionar (él dice que es el 90 o el 99 % del negocio; es una exageración retórica, pero la idea es la prioridad).\n\nCaso del estudiante que dice haber facturado 1 millón de dólares en un mes (autodeclarado): un despliegue creativo y un testeo por semana, público frío que se desbloquea y luego se reimpacta con anuncios para público caliente.\n\nPerder cuentas es parte del negocio: ese estudiante perdió en 9-10 meses una fan page, unos 10 perfiles y 2 cuentas de Instagram, pero nunca la cuenta publicitaria. Ten contingencia lista y vuelve a prender.\n\nMatiz: Juan descarta casi del todo la estructura de campañas; en la práctica presupuesto, stock y costos también importan.\n\nTres métricas para leer un anuncio que lleva tráfico a la tienda: CTR (cuántos de los que lo ven hacen clic), CPM (cuánto cuestan mil impresiones) y CPC (cuánto cuesta cada clic). Sus referencias, que él mismo pide tomar con pinzas: CTR sobre 1 % está bien; un CTR de 4 a 8 % con CPM de más de 70.000 pesos (unos 20 dólares) no es tan bueno como parece; y un CPC sobre 1.000 pesos (unos 25 centavos de dólar) es alto. Las tres se leen juntas: con CTR alto esperas CPC bajo.\n\nEl trabajo del fundador es crear, interpretar y ejecutar, no refrescar el administrador de anuncios y Shopify todo el día. Vista de lejos, la gráfica del negocio sube; de cerca tiene picos y caídas normales. Ante cualquier resultado, desglosa qué se usó (hook, modelo, formato, audio, ángulo, audiencia) y crea más.\n\nSu analogía: Meta es un camión de reparto. Si le cargas un solo tipo de mercancía sabe a quién entregarla; si le cargas de todo, la reparte al azar. CPM, CTR y CPC no se controlan directamente; lo que controlas es la materia prima que le entregas.\n\nPor eso el administrador es lo de menos: para él es \"apretar botones\". Su estructura, por si sirve de referencia: una campaña con varios conjuntos y de 1 a 5 anuncios por conjunto; para lanzar y testear, presupuesto por conjunto (ABO); para escalar, junta los mejores anuncios en una campaña con presupuesto de campaña (CBO). Objetivo siempre de compra, solo ciudades principales (sobre todo con contra entrega) y, por anuncio, al menos tres textos principales y tres títulos.\n\nMatiz: el CPM, el CTR y el CPC sí se mueven con tus creativos y tu estructura; lo que quiere decir es que no hay botón que los arregle sin buen contenido.\n\nTaylor Holiday (Common Thread Collective) reduce el crecimiento a cinco cosas: página, oferta, creativo, recorrido del cliente y momentos de marketing. En la subasta gana quien puede pagar más, y paga más quien saca más valor de cada cliente; por eso diseñan un recorrido por cohorte (qué compra primero, qué se le ofrece después). Las marcas pequeñas mueren produciendo pocos anuncios con poco gasto cada uno; con una oferta ganadora la tasa de anuncios exitosos sube (dicen que de 2 % a 6 o 7 %) y la producción se vuelve viable. Recomiendan cuatro momentos de marketing al mes (dos visibles en el sitio y dos solo en anuncios, con su propia página) y probar con campañas nuevas a páginas nuevas en vez de partir el tráfico de la tienda.\n\nDaniel Dalen hizo crecer su canal a más de 200.000 suscriptores documentando su empresa, y todo su equipo llegó por ese contenido (dicho por él). Su receta para documentar: abrir con entretenimiento y autoridad (qué vas a ver y por qué importa), mostrar el trabajo crudo, cortar con transiciones que den ritmo y cerrar con la lección. Su verdad dura: a nadie le importa tu día a día si no estás haciendo algo que valga la pena documentar; primero construye la sustancia. Y hay que publicar mucho y con constancia para encontrar tu formato: la calidad sale de la cantidad.",
     preguntas: [
       { p: "Tus ventas cayeron. ¿Por dónde empiezas según Juan?", r: "Por el contenido: más anuncios y más distintos, con mejores ángulos, copy y oferta, no tocando la configuración de campañas." },
       { p: "¿Por qué dice que Meta es aliado?", r: "Porque vive de los anunciantes: le conviene que te vaya bien y por eso hace su plataforma fácil de usar." },
@@ -576,10 +647,12 @@ window.ESFERAS = [
       { id: "tIMQIWMd6LM", t: "0:00", nota: "Las cinco palancas del crecimiento" },
       { id: "tIMQIWMd6LM", t: "5:14", nota: "Por qué mueren las marcas pequeñas" },
       { id: "tIMQIWMd6LM", t: "13:44", nota: "Cuatro momentos de marketing al mes" },
+      { id: "bK6283rQ7c0", t: "3:03", nota: "Entretener, documentar, enseñar" },
+      { id: "bK6283rQ7c0", t: "29:45", nota: "Primero algo que valga la pena mostrar" },
     ],
   },
   {
-    n: 17, bloque: "anuncios", titulo: "Anatomía de un anuncio",
+    n: 19, bloque: "anuncios", titulo: "Anatomía de un anuncio",
     pregunta: "¿De qué piezas está hecho un anuncio, y cómo sacas 50 de una sola idea?",
     esencial: [
       "Un anuncio parte de una idea y se arma con 5 piezas: modelo, formato, ángulo, spot y hook.",
@@ -611,7 +684,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 18, bloque: "anuncios", titulo: "El hook",
+    n: 20, bloque: "anuncios", titulo: "El hook",
     pregunta: "¿Qué tienen los primeros 3 segundos de un anuncio que hacen que alguien se quede?",
     esencial: [
       "El hook son los primeros segundos del video: si no captan atención, no importa lo bueno del producto.",
@@ -643,7 +716,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 19, bloque: "anuncios", titulo: "Vender la pérdida, no la ganancia",
+    n: 21, bloque: "anuncios", titulo: "Vender la pérdida, no la ganancia",
     pregunta: "¿Por qué un anuncio que muestra lo que pierdes vende más que uno que muestra lo que ganas?",
     esencial: [
       "Al cerebro le pesa más perder algo que ganar lo mismo: la aversión a la pérdida.",
@@ -673,7 +746,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 20, bloque: "anuncios", titulo: "Los 4 pilares del contenido",
+    n: 22, bloque: "anuncios", titulo: "Los 4 pilares del contenido",
     pregunta: "¿Cómo armas una estrategia creativa que escale?",
     esencial: [
       "Volumen: cuántos anuncios le entregas a la plataforma. Más anuncios abarcan más audiencia.",
@@ -720,7 +793,7 @@ window.ESFERAS = [
 
   // ---------- Los números ----------
   {
-    n: 21, bloque: "numeros", titulo: "Margen: quien más paga por cliente, gana",
+    n: 23, bloque: "numeros", titulo: "Margen: quien más paga por cliente, gana",
     pregunta: "¿Cómo le ganas a la competencia en un mercado saturado?",
     esencial: [
       "Quien tiene más margen puede pagar más pauta por cada cliente, y por eso pauta más tiempo, gana reconocimiento y se queda con el mercado.",
@@ -758,7 +831,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 22, bloque: "numeros", titulo: "Facturar no es tener plata",
+    n: 24, bloque: "numeros", titulo: "Facturar no es tener plata",
     pregunta: "¿Por qué una tienda que factura mucho puede estar sin plata?",
     esencial: [
       "La utilidad no es plata en el bolsillo: se reinvierte en inventario, nómina y publicidad.",
@@ -791,7 +864,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 23, bloque: "numeros", titulo: "Caja para escalar",
+    n: 25, bloque: "numeros", titulo: "Caja para escalar",
     pregunta: "¿Hace falta escalar, y cómo creces sin quedarte sin plata en el intento?",
     esencial: [
       "Antes de escalar, pregúntate si lo necesitas: unos 30 pedidos al día con buen margen ya dan una vida por encima del promedio.",
@@ -831,7 +904,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 24, bloque: "numeros", titulo: "El dinero y la riqueza",
+    n: 26, bloque: "numeros", titulo: "El dinero y la riqueza",
     pregunta: "¿Cómo piensa Juan el dinero: ahorrar, gastar o invertir?",
     esencial: [
       "El dinero es un vehículo para aportar a otros, no solo para darse gustos.",
@@ -843,7 +916,7 @@ window.ESFERAS = [
     porque: "Cómo ves el dinero cambia cómo decides en el negocio: cuánto reinviertes, cuánto gastas y cuánto aguantas.",
     paraque: "Para tener criterio propio sobre ahorro, gasto e inversión.",
     como: "Separa lo del negocio de lo personal, reinvierte mientras construyes y guarda colchón en los meses buenos.",
-    contenido: "Juan cuenta que empezó a los 16 años vendiendo bolsas para la basura de perro a mil pesos y luego medias importadas, reinvirtiendo cada peso: en fotógrafa, empaques propios, medias personalizadas y más referencias, hasta llegar a unos 100 pedidos al día y presencia en cinco países (cifras suyas).\n\nAcepta errores caros de esa etapa: inventario y oficina por ego, y una demanda, sin detallarlos.\n\nSobre el dinero en sí: sirve para dar bienestar a otros (familia, equipo), no solo placer o estatus. De un empresario muy rico que conoció en Dubái aprendió la austeridad mientras se trabaja y que la vida cambia con una llamada, para bien o para mal: hay que estar preparado para ambas.\n\nMatiz: muestra lujo (viajes, hoteles) sin cifras verificables, y el título \"Así fue como me hice rico\" no viene con márgenes ni patrimonio; tómalo como relato, no como prueba.\n\nEn otros videos defiende la idea contraria a la austeridad, con matices: gastar en lo mejor (el mejor gimnasio posible, buenas herramientas, viajar cómodo) para subir el nivel de exigencia, porque a los empresarios se les paga por pensar y el descanso y el entorno mejoran el pensamiento. Dice que no gastar teniendo con qué suele ser miedo a no repetir los ingresos. Aclara: sin endeudarse ni darse gustos que no se pueden pagar. Y prefiere una imagen sobria, sin logos enormes, para que las cosas hablen sin hablar de plata.\n\nSobre la abundancia: usa ejemplos como un hotel de Dubái de 2.000 dólares la noche con ocupación alta, o miles de camionetas caras vendidas en Colombia en un trimestre, para decir que el dinero existe y que cada uno es responsable de ir por su parte con algún vehículo (él recomienda algo digital).\n\nMatiz: \"gastar para exigirse\" lo dice alguien que ya tiene ingresos altos; para quien empieza, primero van la caja y el margen. Y su afirmación de que el dinero \"es una ilusión\" por la impresión de dólares no trae fuentes.\n\nSobre viajar en business o primera clase da tres razones: valora su tiempo y su comodidad, ahí conoce gente (a una persona en primera clase le presentó su proyecto de una marca de cuero) y las experiencias suben los estándares: uno recibe lo que acepta. Reconoce también el costo: tanto viaje le quitó rutina, ejercicio y foco en el negocio.",
+    contenido: "Juan cuenta que empezó a los 16 años vendiendo bolsas para la basura de perro a mil pesos y luego medias importadas, reinvirtiendo cada peso: en fotógrafa, empaques propios, medias personalizadas y más referencias, hasta llegar a unos 100 pedidos al día y presencia en cinco países (cifras suyas).\n\nAcepta errores caros de esa etapa: inventario y oficina por ego, y una demanda, sin detallarlos.\n\nSobre el dinero en sí: sirve para dar bienestar a otros (familia, equipo), no solo placer o estatus. De un empresario muy rico que conoció en Dubái aprendió la austeridad mientras se trabaja y que la vida cambia con una llamada, para bien o para mal: hay que estar preparado para ambas.\n\nMatiz: muestra lujo (viajes, hoteles) sin cifras verificables, y el título \"Así fue como me hice rico\" no viene con márgenes ni patrimonio; tómalo como relato, no como prueba.\n\nEn otros videos defiende la idea contraria a la austeridad, con matices: gastar en lo mejor (el mejor gimnasio posible, buenas herramientas, viajar cómodo) para subir el nivel de exigencia, porque a los empresarios se les paga por pensar y el descanso y el entorno mejoran el pensamiento. Dice que no gastar teniendo con qué suele ser miedo a no repetir los ingresos. Aclara: sin endeudarse ni darse gustos que no se pueden pagar. Y prefiere una imagen sobria, sin logos enormes, para que las cosas hablen sin hablar de plata.\n\nSobre la abundancia: usa ejemplos como un hotel de Dubái de 2.000 dólares la noche con ocupación alta, o miles de camionetas caras vendidas en Colombia en un trimestre, para decir que el dinero existe y que cada uno es responsable de ir por su parte con algún vehículo (él recomienda algo digital).\n\nMatiz: \"gastar para exigirse\" lo dice alguien que ya tiene ingresos altos; para quien empieza, primero van la caja y el margen. Y su afirmación de que el dinero \"es una ilusión\" por la impresión de dólares no trae fuentes.\n\nSobre viajar en business o primera clase da tres razones: valora su tiempo y su comodidad, ahí conoce gente (a una persona en primera clase le presentó su proyecto de una marca de cuero) y las experiencias suben los estándares: uno recibe lo que acepta. Reconoce también el costo: tanto viaje le quitó rutina, ejercicio y foco en el negocio.\n\nDaniel Dalen agrega una observación: la incomodidad con los montos no desaparece al crecer, se corre. Gastar seis cifras en una semana le incomoda hoy igual que antes le incomodaban montos mucho menores, porque las responsabilidades suben con el ingreso. Para él el dinero amplifica lo que ya eres; no lo define.",
     preguntas: [
       { p: "Tuviste un mes récord. ¿Qué haces con la utilidad según estas ideas?", r: "Reinvertir lo que el negocio necesita y guardar un colchón: en las épocas buenas se construyen las bases para las malas, en vez de subir el gasto personal." },
       { p: "¿Qué errores de dinero admite Juan?", r: "Comprar inventario y tomar una oficina por ego, y una demanda; gastos que no respondían a una necesidad del negocio." },
@@ -864,10 +937,11 @@ window.ESFERAS = [
       { id: "NrtVHrcAOsc", t: "8:43", nota: "Imagen sobria, sin ostentación" },
       { id: "wImuQKqYqzc", t: "5:12", nota: "Por qué viaja en business" },
       { id: "wImuQKqYqzc", t: "7:19", nota: "Uno recibe lo que acepta" },
+      { id: "GqIpFupQnW4", t: "11:40", nota: "La incomodidad con la plata se corre" },
     ],
   },
   {
-    n: 25, bloque: "numeros", titulo: "Economía unitaria: cuánto puedes pagar por cliente",
+    n: 27, bloque: "numeros", titulo: "Economía unitaria: cuánto puedes pagar por cliente",
     pregunta: "¿Cuánto puedes pagar en pauta por cada cliente nuevo sin perder plata?",
     esencial: [
       "Costo de entrega: todo lo variable para llevar un pedido del fabricante al cliente (producto, flete, recepción, comisión de pagos, empaque, envío y devoluciones).",
@@ -898,7 +972,7 @@ window.ESFERAS = [
 
   // ---------- Escalar ----------
   {
-    n: 26, bloque: "escala", titulo: "Operación eficiente",
+    n: 28, bloque: "escala", titulo: "Operación eficiente",
     pregunta: "¿Qué hay que ordenar por dentro para vender más sin ahogarse?",
     esencial: [
       "Mide KPIs, procesos y sistemas: nadie te instala el sistema, lo construyes para tu empresa.",
@@ -910,7 +984,7 @@ window.ESFERAS = [
     porque: "Con volumen, cada ineficiencia se multiplica por miles de pedidos.",
     paraque: "Para crecer sin que el dueño sea el cuello de botella.",
     como: "Identifica tu cuello de botella actual, automatiza confirmaciones y novedades, y revisa cada costo operativo. En Colombia, Juan usa Dropi para despachos y un chatbot de WhatsApp para confirmaciones.",
-    contenido: "Arturo y Miguel cuentan que lo que más les sirvió fue cambiar de operador logístico y de software, y salirse de lo operativo. Usan IA para confirmar pedidos y gestionar novedades.\n\nAdvierten que tener varias marcas dispersa la atención; los sistemas ayudan, pero el enfoque importa.\n\nOtra palanca operativa: despachar desde varias bodegas (por ejemplo, Bogotá, Cali y Medellín) para entregar antes, ahorrar flete y cobrar más rápido (ver «Caja para escalar»).\n\nY antes que marca, empresa: orden y procesos que se puedan repetir, cada actividad con objetivo, tiempo y responsable.\n\nLa prueba de que tienes empresa y no tienda: si te enfermas o te vas, ¿sigue funcionando? Para eso, documenta todos los procesos, desde la idea del producto hasta la entrega (compra, proveedor, branding, importación, estrategia creativa), y revisa cuáles se pueden hacer más rápido, más barato o eliminar. Una empresa son personas haciendo cosas repetidas con orden.\n\nNo dependas de un solo canal: su marca vende cada día por Instagram, WhatsApp y mayoristas, y dice que ese canal le dio ingresos casi pasivos durante casi dos años de un problema jurídico. Un truco del caso Tao: un folleto en el paquete para que el cliente se vuelva mayorista desde 6 unidades.\n\nPara la gestión, comités semanales de 20 minutos por proyecto: qué pasó y qué se hará para mejorar. Las reuniones largas sin plan no llevan a nada.\n\nReferencias de Taylor Holiday (Common Thread Collective) para gastos fijos: menos de 15 % de las ventas en las marcas que más caja generan; la nómina de tiempo completo cerca de 10 % (con contratistas y agencias para la estacionalidad); y, en EE. UU., alrededor de un millón de dólares de ventas por empleado. La marca más rentable que muestran no usa ERP ni plataformas de atribución: un solo canal, un mercado claro y la mayoría del equipo en atención al cliente.",
+    contenido: "Arturo y Miguel cuentan que lo que más les sirvió fue cambiar de operador logístico y de software, y salirse de lo operativo. Usan IA para confirmar pedidos y gestionar novedades.\n\nAdvierten que tener varias marcas dispersa la atención; los sistemas ayudan, pero el enfoque importa.\n\nOtra palanca operativa: despachar desde varias bodegas (por ejemplo, Bogotá, Cali y Medellín) para entregar antes, ahorrar flete y cobrar más rápido (ver «Caja para escalar»).\n\nY antes que marca, empresa: orden y procesos que se puedan repetir, cada actividad con objetivo, tiempo y responsable.\n\nLa prueba de que tienes empresa y no tienda: si te enfermas o te vas, ¿sigue funcionando? Para eso, documenta todos los procesos, desde la idea del producto hasta la entrega (compra, proveedor, branding, importación, estrategia creativa), y revisa cuáles se pueden hacer más rápido, más barato o eliminar. Una empresa son personas haciendo cosas repetidas con orden.\n\nNo dependas de un solo canal: su marca vende cada día por Instagram, WhatsApp y mayoristas, y dice que ese canal le dio ingresos casi pasivos durante casi dos años de un problema jurídico. Un truco del caso Tao: un folleto en el paquete para que el cliente se vuelva mayorista desde 6 unidades.\n\nPara la gestión, comités semanales de 20 minutos por proyecto: qué pasó y qué se hará para mejorar. Las reuniones largas sin plan no llevan a nada.\n\nReferencias de Taylor Holiday (Common Thread Collective) para gastos fijos: menos de 15 % de las ventas en las marcas que más caja generan; la nómina de tiempo completo cerca de 10 % (con contratistas y agencias para la estacionalidad); y, en EE. UU., alrededor de un millón de dólares de ventas por empleado. La marca más rentable que muestran no usa ERP ni plataformas de atribución: un solo canal, un mercado claro y la mayoría del equipo en atención al cliente.\n\nDaniel Dalen agrega la idea de volver proveedores en activos: compró parte de una fábrica de empaques y tiene bodega propia, así lo que antes era un costo pasa a dar servicio a sus marcas y a terceros. No es para empezar, pero muestra hacia dónde va una operación grande: integrarse con la cadena que más pesa en tus costos.",
     preguntas: [
       { p: "¿Qué tareas automatizaron con IA Arturo y Miguel?", r: "Lo operativo: confirmar pedidos y gestionar novedades, para que el equipo se dedique al cliente." },
       { p: "¿Cuál es la prueba de Juan para saber si tienes una empresa o una tienda?", r: "Si te enfermas o te vas, ¿la operación sigue? Si no, faltan procesos documentados y personas que los ejecuten." },
@@ -929,10 +1003,11 @@ window.ESFERAS = [
       { id: "NrtVHrcAOsc", t: "6:31", nota: "Comités semanales de 20 minutos" },
       { id: "kcDXY78cIZM", t: "10:45", nota: "Gastos fijos sin inflar" },
       { id: "9IEZMoq8f60", t: "10:34", nota: "Nómina y arriendo" },
+      { id: "QWI_yQK1BGY", t: "6:37", nota: "Volver un proveedor en activo propio" },
     ],
   },
   {
-    n: 27, bloque: "escala", titulo: "El equipo de marketing",
+    n: 29, bloque: "escala", titulo: "El equipo de marketing",
     pregunta: "¿Cómo se arma el equipo que produce los anuncios?",
     esencial: [
       "Contrata a quien sabe más que tú, sin ego.",
@@ -964,7 +1039,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 28, bloque: "escala", titulo: "Escalar por audiencias",
+    n: 30, bloque: "escala", titulo: "Escalar por audiencias",
     pregunta: "¿Qué mueve la aguja cuando ya vendes y quieres facturar mucho más con el mismo producto?",
     esencial: [
       "Un mercado (por ejemplo, el fútbol o el deporte) tiene varias audiencias que comparten producto pero no lenguaje.",
@@ -1003,7 +1078,7 @@ window.ESFERAS = [
     ],
   },
   {
-    n: 29, bloque: "escala", titulo: "Casos de los que venden millones",
+    n: 31, bloque: "escala", titulo: "Casos de los que venden millones",
     pregunta: "¿Qué hicieron distinto los que llegaron a vender millones?",
     esencial: [
       "IM8: modelo financiero que aguanta pauta alta y un ecosistema creativo por audiencia (cifras de Juan, sin verificar).",
@@ -1015,7 +1090,7 @@ window.ESFERAS = [
     porque: "Los casos muestran los marcos aplicados con números.",
     paraque: "Para comparar tu operación con la de alguien que ya pasó por ahí.",
     como: "Lee cada caso buscando qué decisión tomaron, no qué herramienta usaron. Todas las cifras son autodeclaradas en videos que promocionan el programa del autor.",
-    contenido: "ProSox (cifras de Juan): empezó con 20 pares de Alibaba vendidos a amigos y regalos a cambio de historias. Luego la volvió aspiracional regalando producto a futbolistas profesionales hasta que uno lo usó y los demás pidieron; dice que la usaron más de 350 futbolistas, llegó a cinco países y a unos 100 pedidos al día con 10 a 12 referencias.\n\nDe la cena en China: una dueña de marca de ropa con unos 150.000 seguidores en Instagram vende a EE. UU. con cerca del 95 % de tráfico orgánico. Su ventaja: conoce a su audiencia (tallas que el mercado no cubre), lo dice en los primeros segundos del contenido y hace encuestas periódicas a sus clientes. Y un vendedor de gorras de Malasia que relanzó su negocio con una marca local tras perder una licencia extranjera.\n\nDos alumnos que fueron a China (el título habla de más de 1 millón de dólares al año, que la conversación no justifica): lo que más los aceleró fue el contacto con fábricas, los empaques, una página bien hecha, UGC y videos de venta.\n\nCasos de la última tanda, todos con cifras que da Juan y que no se pueden verificar en los videos:\n\nIM8 (suplementos por suscripción): unos 100 millones de dólares en menos de un año, el 80 % por suscripción, con ROAS de 1 a 2 que le sirven porque mide el valor de vida del cliente; 3.500 anuncios y más de 12 landings (ver «Margen»).\n\nLas gomitas de hongos Tao: más de 5.000 unidades en unos dos meses con una página de producto de marca, no una landing (ver «La página de producto»).\n\nLumia, en Colombia: productos de 399.000 pesos a 1 millón, con ventas que estima de oídas entre 3 y 6 millones de dólares al año (ver «Vender caro»).\n\nSu propia operación: dice que quedó sexto en el ranking de despachos de Dropi en su primer mes con más de 6.000 paquetes mensuales, y que una tienda nueva vendió más de 12.000 dólares en dos semanas (sin margen informado). Los atribuye a procesos documentados, estrategia creativa con volumen, branding y audiencias con su propio proceso de venta.\n\nOtros que ya estaban: una estudiante dominicana que le dio identidad de marca a un producto saturado y saltó a otros mercados cuando el local se llenó; y una marca de ropa vendida a EE. UU. desde China con cerca del 95 % de tráfico orgánico de Instagram y tallas que nadie cubría.\n\nCasos de Taylor Holiday (Common Thread Collective) (cifras de su portafolio, en EE. UU.): Bamboo Earth, su marca de skincare, que parecía perder con ROAS 1,19 y era ganadora a 60 días; una marca de suplementos de un solo canal con cerca de 45 % de utilidad operativa; Born Primitive, que lanzó zapatos (devoluciones cerca de 5 %, sin descuento) para escapar de unos leggings saturados con devoluciones de 15 a 20 %; y Qalo, su marca de anillos, que creció regalando producto en gimnasios de CrossFit.",
+    contenido: "ProSox (cifras de Juan): empezó con 20 pares de Alibaba vendidos a amigos y regalos a cambio de historias. Luego la volvió aspiracional regalando producto a futbolistas profesionales hasta que uno lo usó y los demás pidieron; dice que la usaron más de 350 futbolistas, llegó a cinco países y a unos 100 pedidos al día con 10 a 12 referencias.\n\nDe la cena en China: una dueña de marca de ropa con unos 150.000 seguidores en Instagram vende a EE. UU. con cerca del 95 % de tráfico orgánico. Su ventaja: conoce a su audiencia (tallas que el mercado no cubre), lo dice en los primeros segundos del contenido y hace encuestas periódicas a sus clientes. Y un vendedor de gorras de Malasia que relanzó su negocio con una marca local tras perder una licencia extranjera.\n\nDos alumnos que fueron a China (el título habla de más de 1 millón de dólares al año, que la conversación no justifica): lo que más los aceleró fue el contacto con fábricas, los empaques, una página bien hecha, UGC y videos de venta.\n\nCasos de la última tanda, todos con cifras que da Juan y que no se pueden verificar en los videos:\n\nIM8 (suplementos por suscripción): unos 100 millones de dólares en menos de un año, el 80 % por suscripción, con ROAS de 1 a 2 que le sirven porque mide el valor de vida del cliente; 3.500 anuncios y más de 12 landings (ver «Margen»).\n\nLas gomitas de hongos Tao: más de 5.000 unidades en unos dos meses con una página de producto de marca, no una landing (ver «La página de producto»).\n\nLumia, en Colombia: productos de 399.000 pesos a 1 millón, con ventas que estima de oídas entre 3 y 6 millones de dólares al año (ver «Vender caro»).\n\nSu propia operación: dice que quedó sexto en el ranking de despachos de Dropi en su primer mes con más de 6.000 paquetes mensuales, y que una tienda nueva vendió más de 12.000 dólares en dos semanas (sin margen informado). Los atribuye a procesos documentados, estrategia creativa con volumen, branding y audiencias con su propio proceso de venta.\n\nOtros que ya estaban: una estudiante dominicana que le dio identidad de marca a un producto saturado y saltó a otros mercados cuando el local se llenó; y una marca de ropa vendida a EE. UU. desde China con cerca del 95 % de tráfico orgánico de Instagram y tallas que nadie cubría.\n\nCasos de Taylor Holiday (Common Thread Collective) (cifras de su portafolio, en EE. UU.): Bamboo Earth, su marca de skincare, que parecía perder con ROAS 1,19 y era ganadora a 60 días; una marca de suplementos de un solo canal con cerca de 45 % de utilidad operativa; Born Primitive, que lanzó zapatos (devoluciones cerca de 5 %, sin descuento) para escapar de unos leggings saturados con devoluciones de 15 a 20 %; y Qalo, su marca de anillos, que creció regalando producto en gimnasios de CrossFit.\n\nCaso de Daniel Dalen: ecomflow, su empresa de cadena de suministro y fulfillment desde China. Muestra en video sus bodegas, la de 10.000 m² en Ningbo y su equipo de más de 100 personas, y cobra a algunas marcas un porcentaje del ahorro que les consigue con los proveedores. Las cifras de facturación (\"8 cifras\") y de ahorros son dichas por él; lo que se ve es que la operación existe.",
     preguntas: [
       { p: "¿Qué tienen en común los tres casos?", r: "Más y mejor contenido, una marca o identidad que los separa de la copia, y foco en margen o en ampliar el mercado." },
       { p: "¿Qué tienen en común Grüns, Create y Nordic Biolab según Juan?", r: "Separan su mercado en audiencias, cada una con sus anuncios y su prelanding, y todo termina en una misma página de producto y checkout." },
@@ -1038,10 +1113,12 @@ window.ESFERAS = [
       { id: "7bvE5WcfI00", t: "0:00", nota: "12.000 dólares en dos semanas" },
       { id: "kCrgz6HXP3c", t: "2:07", nota: "Bamboo Earth" },
       { id: "xV8lunF9Dw8", t: "20:33", nota: "Born Primitive: de leggings a zapatos" },
+      { id: "CixI5CnHcck", t: "0:00", nota: "La bodega nueva de 10.000 m²" },
+      { id: "vzPdCzkuZRU", t: "12:39", nota: "Cobrar un porcentaje del ahorro" },
     ],
   },
   {
-    n: 30, bloque: "escala", titulo: "Pronosticar y medir el crecimiento",
+    n: 32, bloque: "escala", titulo: "Pronosticar y medir el crecimiento",
     pregunta: "¿Cómo sabes, a mitad de mes, si tu tienda va bien o mal?",
     esencial: [
       "El marcador es el margen de contribución en pesos: ventas menos costo de entrega menos pauta. Las demás métricas son insumos.",

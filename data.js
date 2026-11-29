@@ -26,8 +26,14 @@ window.TABLERO = {
       quien: "Colombiano, fundador de marcas de e-commerce (ProSox, Hydra) y mentor de un programa. Enseña marca, producto, páginas y anuncios para LATAM. Sus cifras de ventas son autodeclaradas." },
     { nombre: "Common Thread Collective", url: "https://www.youtube.com/@commonthreadco", estado: "aprendido", total: 26, procesados: 26,
       quien: "Agencia de crecimiento de marcas DTC en EE. UU.; habla sobre todo su CEO, Taylor Holiday. Aporta lo que más le faltaba al tablero: números (margen de contribución, CAC objetivo, caja, pronóstico, precio). Se tomaron 26 de sus 685 videos, los de finanzas y crecimiento. Videos en inglés, resumidos en español; sus referencias son de EE. UU." },
+    { nombre: "Daniel Dalen", url: "https://www.youtube.com/@danieldalen", estado: "aprendido", total: 16, procesados: 16,
+      quien: "Neerlandés criado en China, habla mandarín; fundó ecomflow, empresa de cadena de suministro y fulfillment desde China para marcas de e-commerce. Aporta lo que nadie más había cubierto: proveedores, bodega, despacho y cómo delegar. Se tomaron los 16 videos de negocio de sus 79 públicos (el resto son vlogs). Su bodega y su equipo se ven en video; sus cifras de facturación y ahorros son dichas por él." },
   ],
-  siguientes: [],
+  siguientes: [
+    { nombre: "Davie Fogarty (The Oodie)", por: "Australiano; su marca pasó los 500 millones de dólares australianos en ventas según la prensa financiera (AFR, Forbes Australia). Resultados comprobables por fuera de sus videos." },
+    { nombre: "Antonia Villa", por: "Pereira; la comunidad número 1 del directorio de Dropi (unos 720.000 seguidores). Dropshipping contra entrega en Colombia; sus ventas son autodeclaradas." },
+    { nombre: "Esteban Hype", por: "Medellín; entre las 4 comunidades más grandes del directorio de Dropi. Dropshipping en Colombia; sus ventas son autodeclaradas." },
+  ],
 
 
   dificiles: [
@@ -71,6 +77,14 @@ window.TABLERO = {
       r: "Porque adelantas ventas futuras y dejas de sumar clientes nuevos: la base activa se encoge y el golpe llega meses después. Taylor pide medir los clientes activos netos, no solo la utilidad del mes." },
     { p: "Mi búsqueda de marca en Google tiene el mejor ROAS de la cuenta. ¿Por qué no meterle todo?",
       r: "Porque ese ROAS se atribuye ventas de gente que ya te iba a comprar. Lo que importa es cuánto agrega de verdad (incrementalidad); según CTC, la búsqueda de marca casi siempre está inflada." },
+    { p: "¿Los resultados de Daniel Dalen están comprobados?",
+      r: "En parte. Su bodega, su equipo y su trato con fábricas se ven en video, así que la operación existe. Lo que no está comprobado son las cifras: \"empresa de 8 cifras\", ahorros de un millón de dólares al año o entregas en 3 días son dichas por él, y muchos videos también promocionan su servicio de fulfillment." },
+    { p: "Si Dalen lanza un negocio en 48 horas, ¿yo también puedo?",
+      r: "La parte de no gastar semanas en el nombre o el logo, sí. Pero él ya tiene equipo, agencia, fábricas, audiencia y casos de éxito, y lo reconoce. Para quien empieza, lo copiable es acortar el tiempo entre la idea y la primera prueba, no el plazo de dos días." },
+    { p: "¿Me sirve el fulfillment desde China que ofrece Dalen para vender en Colombia?",
+      r: "Para dropshipping contra entrega, no: el envío internacional se paga por adelantado y no hay recaudo en la puerta. Sirve para una marca propia que cobra antes de enviar o para importar el stock y despacharlo desde aquí. Lo que sí aplica siempre: contar bien el stock, medir los errores de despacho y cuidar el peso del paquete." },
+    { p: "\"Somos un equipo deportivo, no una familia\", dice Dalen. ¿Hay que dirigir así?",
+      r: "Es su estilo, no una regla. La parte útil es exigir resultados medibles y que cada puesto se gane. Llevado al extremo (\"nadar o ahogarse\") genera miedo y rotación, y en Colombia despedir tiene reglas laborales que hay que cumplir." },
   ],
 
   notebooklm: {
