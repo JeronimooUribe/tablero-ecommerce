@@ -2,7 +2,7 @@
 // El contenido de cada esfera vive en esferas.js; el glosario, en conceptos.js.
 
 window.TABLERO = {
-  actualizado: "2026-11-28",
+  actualizado: "2026-11-29",
 
   tema: {
     nombre: "E-commerce",
@@ -22,7 +22,7 @@ window.TABLERO = {
   ],
 
   referentes: [
-    { nombre: "Juan Martínez", url: "https://www.youtube.com/@Jemartinezg", estado: "en curso", total: 98, procesados: 63,
+    { nombre: "Juan Martínez", url: "https://www.youtube.com/@Jemartinezg", estado: "aprendido", total: 98, procesados: 98,
       quien: "Colombiano, fundador de marcas de e-commerce (ProSox, Hydra) y mentor de un programa. Enseña marca, producto, páginas y anuncios para LATAM. Sus cifras de ventas son autodeclaradas." },
   ],
   siguientes: [],
@@ -53,6 +53,14 @@ window.TABLERO = {
       r: "No por sí solo. Es una referencia de Juan, no una regla de Meta. Un CTR alto con CPM muy caro puede salir peor que uno normal con CPM barato; lo que decide es cuánto te cuesta cada venta." },
     { p: "Si él viaja a China varias veces al año, ¿por qué dice que no hace falta ir?",
       r: "Porque su caso es otro: ya trabaja con chinos, tiene volumen y el viaje es parte de su contenido y su programa. Para quien empieza, los 5.000 dólares del viaje rinden más como mercancía comprada desde casa." },
+    { p: "¿De verdad no existen los productos ganadores?",
+      r: "Es una postura suya para que no busques atajos. La comunicación y conocer el nicho pesan mucho, pero el producto sí decide el margen, la recompra y la demanda. Además dice acertar el 90 % de sus lanzamientos sin estudios de mercado, una cifra sin respaldo." },
+    { p: "¿Gastar más te hace rico, como dice en uno de sus videos?",
+      r: "No por sí solo. Su punto es invertir en lo que sube tu exigencia y rendimiento, y él mismo aclara que sin deuda. Lo dice alguien con ingresos altos; para quien empieza, primero van la caja y el margen del negocio." },
+    { p: "Si IM8 es rentable con ROAS de 1, ¿puedo aceptar un ROAS bajo?",
+      r: "Solo si el cliente te vuelve a comprar lo suficiente. IM8 vende por suscripción y recupera lo pagado en meses; en LATAM, con contra entrega y casi sin suscripciones, un ROAS bajo con una sola compra suele ser pérdida. Juan mismo lo reconoce." },
+    { p: "¿Sirve conseguir los primeros testimonios con familiares o fotos de IA, como sugiere en un video?",
+      r: "No. Un testimonio fabricado es engañoso, puede violar las políticas de Meta y las normas de protección al consumidor, y contradice su propio consejo de usar datos reales. Lo honesto: regalar producto a cambio de opiniones reales y decirlo." },
   ],
 
   notebooklm: {
