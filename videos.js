@@ -489,5 +489,135 @@ window.VIDEOS = {
 "titulo": "Mastermind filtrado: cómo vender $5M con eCommerce",
 "canal": "Juan Martínez",
 "dur": "19:51"
+},
+"XnguKt2Rpuc": {
+"titulo": "Ecommerce Growth Equation\r",
+"canal": "Common Thread Collective",
+"dur": "13:24"
+},
+"gCo34Jl1RkQ": {
+"titulo": "Unit Economics of Ecommerce Growth\r",
+"canal": "Common Thread Collective",
+"dur": "9:31"
+},
+"ng_DV3grwoY": {
+"titulo": "Cost Per Acquisition (CPA): Ecommerce Growth\r",
+"canal": "Common Thread Collective",
+"dur": "7:07"
+},
+"WlJci1ml7IE": {
+"titulo": "Ecommerce Growth Equation: Cash Multiplier\r",
+"canal": "Common Thread Collective",
+"dur": "9:26"
+},
+"kCrgz6HXP3c": {
+"titulo": "LTV:CAC Cohort Analysis\r",
+"canal": "Common Thread Collective",
+"dur": "26:22"
+},
+"b4ddPmPdQcY": {
+"titulo": "How to Track, Measure, and Report Contribution Margin\r",
+"canal": "Common Thread Collective",
+"dur": "7:29"
+},
+"1hH48Btr3sU": {
+"titulo": "The TRUE Success Metrics for Ecommerce Growth\r",
+"canal": "Common Thread Collective",
+"dur": "16:32"
+},
+"tdLcX9vawbE": {
+"titulo": "How We Diagnose Every Ecommerce Problem (The Hierarchy of Metrics)\r",
+"canal": "Common Thread Collective",
+"dur": "31:27"
+},
+"yEO2ozJYFSo": {
+"titulo": "How to Grade Your Ecommerce Growth Using 7 Key Metrics\r",
+"canal": "Common Thread Collective",
+"dur": "15:33"
+},
+"IAKh8C8OLlo": {
+"titulo": "Unlocking First-Order Profitability: Bridges Episode 2\r",
+"canal": "Common Thread Collective",
+"dur": "29:34"
+},
+"_Hp2bEYbcR8": {
+"titulo": "Redesigning the P&L From A Marketers Point of View: Bridges Episode 1\r",
+"canal": "Common Thread Collective",
+"dur": "23:18"
+},
+"kcDXY78cIZM": {
+"titulo": "Unveiling the Blueprint: The Most Beautiful P&L in Ecommerce: Bridges Episode 4\r",
+"canal": "Common Thread Collective",
+"dur": "18:57"
+},
+"68TXBIoDy6I": {
+"titulo": "Pricing: Bridges Episode 10\r",
+"canal": "Common Thread Collective",
+"dur": "39:35"
+},
+"JoMoJ3cspnM": {
+"titulo": "How To Build A Cash-Flowing Ecommerce Brand\r",
+"canal": "Common Thread Collective",
+"dur": "18:15"
+},
+"xV8lunF9Dw8": {
+"titulo": "The Liquidity Crisis Facing 8-Figure Brands\r",
+"canal": "Common Thread Collective",
+"dur": "39:46"
+},
+"AtBgTxqzWzY": {
+"titulo": "Your Unsold Inventory Is Costing You More Than You Think\r",
+"canal": "Common Thread Collective",
+"dur": "25:47"
+},
+"CerbtYStDgM": {
+"titulo": "How To Build Your Approach To Ecommerce Forecasting\r",
+"canal": "Common Thread Collective",
+"dur": "12:43"
+},
+"l5TNioEJoRs": {
+"titulo": "Discover your marginal frontier!\r",
+"canal": "Common Thread Collective",
+"dur": "10:33"
+},
+"DeSdoaLOOoM": {
+"titulo": "Incrementality 101: Everything You Need to Know\r",
+"canal": "Common Thread Collective",
+"dur": "16:45"
+},
+"n7fAy8Ebj8E": {
+"titulo": "The Biggest Customer Mistake Brands Make (Avoid This!)\r",
+"canal": "Common Thread Collective",
+"dur": "14:21"
+},
+"9IEZMoq8f60": {
+"titulo": "Red To Black in 90 Days: 3 Month Journey From Millions In Losses To Profitability: Bridges Episode 3\r",
+"canal": "Common Thread Collective",
+"dur": "26:06"
+},
+"tIMQIWMd6LM": {
+"titulo": "Why Your Ads Aren't Working\r",
+"canal": "Common Thread Collective",
+"dur": "32:17"
+},
+"DZuVw_cUoAo": {
+"titulo": "How Many Meta Ads You Actually Need to Hit $500K/Month\r",
+"canal": "Common Thread Collective",
+"dur": "35:11"
+},
+"jbenUtVqCEg": {
+"titulo": "How to Build a Creator Content System for Your Brand\r",
+"canal": "Common Thread Collective",
+"dur": "10:23"
+},
+"PKOAQJavlCc": {
+"titulo": "Ecommerce Email Marketing: Calculate Your Campaign Revenue Target\r",
+"canal": "Common Thread Collective",
+"dur": "11:53"
+},
+"aqbxvIzTkOM": {
+"titulo": "How Seeding 1,000 Products to Influencers Generated $100M in Sales",
+"canal": "Common Thread Collective",
+"dur": "34:02"
 }
 };

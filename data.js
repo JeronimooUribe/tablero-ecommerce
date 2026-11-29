@@ -24,6 +24,8 @@ window.TABLERO = {
   referentes: [
     { nombre: "Juan Martínez", url: "https://www.youtube.com/@Jemartinezg", estado: "aprendido", total: 98, procesados: 98,
       quien: "Colombiano, fundador de marcas de e-commerce (ProSox, Hydra) y mentor de un programa. Enseña marca, producto, páginas y anuncios para LATAM. Sus cifras de ventas son autodeclaradas." },
+    { nombre: "Common Thread Collective", url: "https://www.youtube.com/@commonthreadco", estado: "aprendido", total: 26, procesados: 26,
+      quien: "Agencia de crecimiento de marcas DTC en EE. UU.; habla sobre todo su CEO, Taylor Holiday. Aporta lo que más le faltaba al tablero: números (margen de contribución, CAC objetivo, caja, pronóstico, precio). Se tomaron 26 de sus 685 videos, los de finanzas y crecimiento. Videos en inglés, resumidos en español; sus referencias son de EE. UU." },
   ],
   siguientes: [],
 
@@ -61,6 +63,14 @@ window.TABLERO = {
       r: "Solo si el cliente te vuelve a comprar lo suficiente. IM8 vende por suscripción y recupera lo pagado en meses; en LATAM, con contra entrega y casi sin suscripciones, un ROAS bajo con una sola compra suele ser pérdida. Juan mismo lo reconoce." },
     { p: "¿Sirve conseguir los primeros testimonios con familiares o fotos de IA, como sugiere en un video?",
       r: "No. Un testimonio fabricado es engañoso, puede violar las políticas de Meta y las normas de protección al consumidor, y contradice su propio consejo de usar datos reales. Lo honesto: regalar producto a cambio de opiniones reales y decirlo." },
+    { p: "Juan dice que gana quien puede pagar más por cliente; Taylor Holiday, que la primera compra no debe perder plata. ¿A quién le hago caso?",
+      r: "A los dos, en orden: poder pagar más sale de construir margen (producto, precio, costos); cuánto pagar lo fija tu CAC objetivo. Pasarte de lo que deja la primera compra solo vale si mediste la recompra de ese grupo de clientes y tienes caja para esperarla." },
+    { p: "¿Las referencias de Common Thread (margen bruto de 70 %, gastos fijos bajo 15 %) aplican a una tienda en Colombia?",
+      r: "Como dirección, sí; como meta exacta, no. Son de marcas de EE. UU. con pago con tarjeta. Con contra entrega pesan más los fletes, el recaudo y los rechazos, así que haz la cascada con tus costos reales y fija tus propias metas." },
+    { p: "Si exprimo a mis clientes actuales con promociones, la utilidad del mes sube. ¿Por qué sería malo?",
+      r: "Porque adelantas ventas futuras y dejas de sumar clientes nuevos: la base activa se encoge y el golpe llega meses después. Taylor pide medir los clientes activos netos, no solo la utilidad del mes." },
+    { p: "Mi búsqueda de marca en Google tiene el mejor ROAS de la cuenta. ¿Por qué no meterle todo?",
+      r: "Porque ese ROAS se atribuye ventas de gente que ya te iba a comprar. Lo que importa es cuánto agrega de verdad (incrementalidad); según CTC, la búsqueda de marca casi siempre está inflada." },
   ],
 
   notebooklm: {
