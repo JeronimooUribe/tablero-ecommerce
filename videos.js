@@ -1149,5 +1149,105 @@ window.VIDEOS = {
 "titulo": "META ADS ya no es RENTABLE para hacer DROPSHIPPING?",
 "canal": "Andrey Business",
 "dur": "16:48"
+},
+"_h31Hiy3ib0": {
+"titulo": "How to Build an 8-Figure Brand - What I Learned From $100M In Sales (Part 1) | Smart",
+"canal": "Smart Marketer",
+"dur": "13:26"
+},
+"aYNvOEHeSgo": {
+"titulo": "Optimize Your Store for 8 Figures - What I Learned From $100M In Sales (Part 2) | Sma",
+"canal": "Smart Marketer",
+"dur": "16:14"
+},
+"n_FCRqzLPpo": {
+"titulo": "Ultimate Product Pages",
+"canal": "Smart Marketer",
+"dur": "33:14"
+},
+"B9nGUUona-g": {
+"titulo": "“Love-Demo-Love” Video Ad Formula (What’s Working Now?)",
+"canal": "Smart Marketer",
+"dur": "22:14"
+},
+"5I8TAITE_k8": {
+"titulo": "Facebook Ads Case Study: My 10X Profit Ads Campaign",
+"canal": "Smart Marketer",
+"dur": "53:56"
+},
+"FLOk6mRRASY": {
+"titulo": "Copy the Winning Strategies Behind My 2018 Black Friday Sale",
+"canal": "Smart Marketer",
+"dur": "49:10"
+},
+"ht5mTtHeN-M": {
+"titulo": "How To Build A Winning Holiday Sales Page w/ Ezra Firestone of Zipify Apps [PART 2]",
+"canal": "Smart Marketer",
+"dur": "21:38"
+},
+"dSki-VREoxk": {
+"titulo": "How To Run A Holiday Sale Any Time Of The Year",
+"canal": "Smart Marketer",
+"dur": "28:57"
+},
+"qJvEo3gF1V0": {
+"titulo": "How to Turn Your Content Into Sales: My Easy-To-Use Content Marketing Strategy",
+"canal": "Smart Marketer",
+"dur": "56:24"
+},
+"l9f2VyROzRo": {
+"titulo": "Trending: Long Form Product Offer Pages",
+"canal": "Smart Marketer",
+"dur": "41:33"
+},
+"9m9tmrvOZRY": {
+"titulo": "Conversion Gold: How (and why) To Get Customer Video Reviews",
+"canal": "Smart Marketer",
+"dur": "15:53"
+},
+"QxxqR-64icY": {
+"titulo": "Making Money From Existing Customers w/ Austin Brawner #SML",
+"canal": "Smart Marketer",
+"dur": "26:16"
+},
+"O3ylG4lt03c": {
+"titulo": "The Optimization & Offer Strategy that Doubled AOV",
+"canal": "Smart Marketer",
+"dur": "21:19"
+},
+"zt2p-pxQeAs": {
+"titulo": "How We Boosted AOV Without Touching the Website",
+"canal": "Smart Marketer",
+"dur": "10:45"
+},
+"7BeIsCFDxFk": {
+"titulo": "The Only 3 Ad Metrics That Actually Matter (Ignore the Rest)",
+"canal": "Smart Marketer",
+"dur": "15:59"
+},
+"e0KSL5YmGpM": {
+"titulo": "Why Your Ads Get Clicks But No Conversions (And How to Fix It with Heart)",
+"canal": "Smart Marketer",
+"dur": "23:22"
+},
+"C7OTJ31nLKw": {
+"titulo": "How To Hire Top 1% Media Buyers",
+"canal": "Smart Marketer",
+"dur": "16:44"
+},
+"J-h5lFaZWRo": {
+"titulo": "Ecommerce Marketing Psychology: Why Customers Remember the Ending | Phill Agnew Smart",
+"canal": "Smart Marketer",
+"dur": "47:26"
+},
+"bLaFpYImL7Y": {
+"titulo": "How We Built a $130K Ecommerce Brand From Scratch in 90 Days | SM Podcast ep 299",
+"canal": "Smart Marketer",
+"dur": "1:00:06"
+},
+"GR8JS8sQiL8": {
+"titulo": "How We Doubled Ad Spend + Boosted Revenue 65% in 60 Days",
+"canal": "Smart Marketer",
+"dur": "39:38"
 }
 };

@@ -38,9 +38,13 @@ window.TABLERO = {
       quien: "Inglés; fundó Gymshark a los 19 años cosiendo la ropa él mismo. Resultados públicos: en 2020 un fondo compró cerca del 21 % con una valoración de más de 1.000 millones de libras, reportada por la prensa. Aporta cómo crecer con comunidad y atletas, probar por escalones, invertir en la operación antes de que haga falta y contratar gente mejor que tú. Se tomaron 21 de sus 90 videos largos, los de negocio; sus cifras anuales son dichas por él." },
     { nombre: "Andrey Business", url: "https://www.youtube.com/@andreybusiness690", estado: "aprendido", total: 20, procesados: 20,
       quien: "Andrey Rojas, de Bucaramanga; dropshipping contra entrega en Latinoamérica con Dropi y comunidad del directorio de Dropi. Dice llevar más de 300.000 pedidos. Es el más fuerte en los números de la contra entrega: CPA por entrega, costeo con peor escenario, devoluciones, novedades, diagnóstico de anuncios e importar a Colombia. Se tomaron 20 de sus 411 videos largos, los de método. Vende mentoría y herramientas propias; sus cifras son dichas por él." },
+    { nombre: "Smart Marketer", url: "https://www.youtube.com/@SmartMarketerYT", estado: "aprendido", total: 20, procesados: 20,
+      quien: "El canal de Ezra Firestone, estadounidense: fundador de BOOM!, una marca de maquillaje para mujeres mayores, de la agencia Smart Marketer y de las apps Zipify para Shopify. Aporta la receta más detallada de página de producto, la fórmula de video \"amor, demostración, amor\", cómo subir el valor del pedido y cómo armar las ventas de temporada. Se tomaron 20 de sus 149 videos largos. Vende apps, agencia y cursos; sus cifras son dichas por él." },
   ],
   siguientes: [
-    { nombre: "Ezra Firestone (Smart Marketer)", por: "Estadounidense; fundador de marcas de e-commerce y de una agencia de anuncios. Sus resultados se conocen sobre todo por lo que él publica." },
+    { nombre: "Ecomdroptv (Andrés Orjuela)", por: "Facatativá; comunidad del directorio de Dropi con unos 27.000 suscriptores en YouTube. Anuncios y Shopify para Latinoamérica; sus ventas son autodeclaradas." },
+    { nombre: "Steven Creaccion", por: "Colombia; comunidad del directorio de Dropi con unos 28.000 suscriptores en YouTube; e-commerce con IA y automatización. Sus ventas son autodeclaradas." },
+    { nombre: "Kamil Sattar (Ecom King)", por: "Inglés; uno de los canales de e-commerce más grandes del mundo. Sus resultados se conocen sobre todo por lo que él publica." },
   ],
 
 
