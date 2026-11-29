@@ -699,5 +699,140 @@ window.VIDEOS = {
 "titulo": "pov: you almost quit",
 "canal": "Daniel Dalen",
 "dur": "44:19"
+},
+"Mt1P7p9HmkU": {
+"titulo": "How I Went from $500 to Half a Billion in 5 Years",
+"canal": "Davie Fogarty",
+"dur": "13:16"
+},
+"hhdE-fICrkI": {
+"titulo": "The Oodie Journey: How I Built a Global Brand",
+"canal": "Davie Fogarty",
+"dur": "21:10"
+},
+"3rBnccUX-ic": {
+"titulo": "Unbelievable Story of How I Built Australia's Hottest Ecommerce Brand!",
+"canal": "Davie Fogarty",
+"dur": "11:13"
+},
+"567hU5QS_Wc": {
+"titulo": "10 Things To Guarantee Ecommerce Business Success | Oodie Founder",
+"canal": "Davie Fogarty",
+"dur": "16:16"
+},
+"w8aRSLYbu0A": {
+"titulo": "How To Build A Brand in 2024!",
+"canal": "Davie Fogarty",
+"dur": "1:16:32"
+},
+"2X_N6-WguPw": {
+"titulo": "Dropshipping is dead - Make a brand instead",
+"canal": "Davie Fogarty",
+"dur": "14:06"
+},
+"hBUWHa9lHEI": {
+"titulo": "Watch THIS before Dropshipping | 27 Year Old Millionaire | Davie Fogarty",
+"canal": "Davie Fogarty",
+"dur": "18:57"
+},
+"q9FLfCbWadY": {
+"titulo": "Think Twice Before You Dropship: How to Actually Make Money Online",
+"canal": "Davie Fogarty",
+"dur": "15:17"
+},
+"Jm4uarya86o": {
+"titulo": "Watch This First: How To Launch An E-Commerce Business",
+"canal": "Davie Fogarty",
+"dur": "17:54"
+},
+"J0V6UD5kVYU": {
+"titulo": "How To Turn Any Product Into A Viral Story",
+"canal": "Davie Fogarty",
+"dur": "30:51"
+},
+"zZ98iHy4amM": {
+"titulo": "COMPLETE How To Source The Best Ecommerce Products To Sell For Beginners in 2022",
+"canal": "Davie Fogarty",
+"dur": "1:08:22"
+},
+"BjsTbaZlnVo": {
+"titulo": "5 Tips to Find a Winning Product",
+"canal": "Davie Fogarty",
+"dur": "7:51"
+},
+"5zOIeBYhOyM": {
+"titulo": "Conversion Rate Optimisation (CRO) | Double your Shopify sales in 2024",
+"canal": "Davie Fogarty",
+"dur": "9:16"
+},
+"zbWTbunM1Nk": {
+"titulo": "How I Made $200M With This Shopify Website",
+"canal": "Davie Fogarty",
+"dur": "9:48"
+},
+"B13gAAcqrAc": {
+"titulo": "COMPLETE Copywriting For Beginners | Examples and Frameworks",
+"canal": "Davie Fogarty",
+"dur": "49:08"
+},
+"p7T85ltBuIY": {
+"titulo": "How To Win At Facebook Ads in 2024",
+"canal": "Davie Fogarty",
+"dur": "11:42"
+},
+"MWW5hsZ6W8s": {
+"titulo": "How We Make Millions With Influencer Marketing | Complete Guide",
+"canal": "Davie Fogarty",
+"dur": "25:50"
+},
+"yGDX8UXmsWc": {
+"titulo": "How to make VIRAL content for TikTok",
+"canal": "Davie Fogarty",
+"dur": "8:50"
+},
+"SH10bBh09RU": {
+"titulo": "3 Golden Rules of Email Marketing in 2024 (Podcast)",
+"canal": "Davie Fogarty",
+"dur": "24:22"
+},
+"313GvO3pScc": {
+"titulo": "Complete E-commerce Operations Guide (Advanced Tutorial)",
+"canal": "Davie Fogarty",
+"dur": "1:20:08"
+},
+"AgNZaOczhs8": {
+"titulo": "How I Got Faster Shipping On Shopify",
+"canal": "Davie Fogarty",
+"dur": "7:34"
+},
+"IRYfA1WjY0k": {
+"titulo": "How Comfrt Made $500M in 3 Years (and Became #1 Clothing Brand on TikTok Shops)",
+"canal": "Davie Fogarty",
+"dur": "44:51"
+},
+"7U8vYps8fMk": {
+"titulo": "How Licensing Really Works (And How to Land One for Your Brand)",
+"canal": "Davie Fogarty",
+"dur": "10:08"
+},
+"z2duNKR4XHM": {
+"titulo": "How to Grow a Business Fast (Tips From an $1B Founder)",
+"canal": "Davie Fogarty",
+"dur": "39:08"
+},
+"hAq-Ia8R4DI": {
+"titulo": "$850M Founder Reveals His Secret Hiring Formula",
+"canal": "Davie Fogarty",
+"dur": "10:49"
+},
+"qgsV9dTTdiA": {
+"titulo": "I Made $270 Million Using 8 Mental Models | The Oodie Founder",
+"canal": "Davie Fogarty",
+"dur": "10:25"
+},
+"I5knKyLDki4": {
+"titulo": "Can I Save This Failing Dog Treat Business?",
+"canal": "Davie Fogarty",
+"dur": "20:44"
 }
 };

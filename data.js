@@ -28,9 +28,10 @@ window.TABLERO = {
       quien: "Agencia de crecimiento de marcas DTC en EE. UU.; habla sobre todo su CEO, Taylor Holiday. Aporta lo que más le faltaba al tablero: números (margen de contribución, CAC objetivo, caja, pronóstico, precio). Se tomaron 26 de sus 685 videos, los de finanzas y crecimiento. Videos en inglés, resumidos en español; sus referencias son de EE. UU." },
     { nombre: "Daniel Dalen", url: "https://www.youtube.com/@danieldalen", estado: "aprendido", total: 16, procesados: 16,
       quien: "Neerlandés criado en China, habla mandarín; fundó ecomflow, empresa de cadena de suministro y fulfillment desde China para marcas de e-commerce. Aporta lo que nadie más había cubierto: proveedores, bodega, despacho y cómo delegar. Se tomaron los 16 videos de negocio de sus 79 públicos (el resto son vlogs). Su bodega y su equipo se ven en video; sus cifras de facturación y ahorros son dichas por él." },
+    { nombre: "Davie Fogarty", url: "https://www.youtube.com/@DavieFogarty", estado: "aprendido", total: 27, procesados: 27,
+      quien: "Australiano, fundador de The Oodie y jurado de Shark Tank Australia. Es el de resultados más comprobables del tablero: la prensa financiera (AFR, Forbes Australia) reporta que The Oodie pasó los 500 millones de dólares australianos en ventas. Aporta diferenciación, optimización de la página, influenciadores, operación (ficha técnica, bodega tercerizada, pronóstico) y contratar. Se tomaron 27 de sus 139 videos largos, los de negocio. Vende mentoría y tiene enlaces de afiliado; sus cifras finas son dichas por él." },
   ],
   siguientes: [
-    { nombre: "Davie Fogarty (The Oodie)", por: "Australiano; su marca pasó los 500 millones de dólares australianos en ventas según la prensa financiera (AFR, Forbes Australia). Resultados comprobables por fuera de sus videos." },
     { nombre: "Antonia Villa", por: "Pereira; la comunidad número 1 del directorio de Dropi (unos 720.000 seguidores). Dropshipping contra entrega en Colombia; sus ventas son autodeclaradas." },
     { nombre: "Esteban Hype", por: "Medellín; entre las 4 comunidades más grandes del directorio de Dropi. Dropshipping en Colombia; sus ventas son autodeclaradas." },
   ],
@@ -85,6 +86,14 @@ window.TABLERO = {
       r: "Para dropshipping contra entrega, no: el envío internacional se paga por adelantado y no hay recaudo en la puerta. Sirve para una marca propia que cobra antes de enviar o para importar el stock y despacharlo desde aquí. Lo que sí aplica siempre: contar bien el stock, medir los errores de despacho y cuidar el peso del paquete." },
     { p: "\"Somos un equipo deportivo, no una familia\", dice Dalen. ¿Hay que dirigir así?",
       r: "Es su estilo, no una regla. La parte útil es exigir resultados medibles y que cada puesto se gane. Llevado al extremo (\"nadar o ahogarse\") genera miedo y rotación, y en Colombia despedir tiene reglas laborales que hay que cumplir." },
+    { p: "¿Los resultados de Davie Fogarty están comprobados?",
+      r: "El tamaño, sí: la prensa financiera de Australia (AFR, Forbes Australia) reporta más de 500 millones de dólares australianos en ventas de The Oodie. Lo fino no: las cifras de cada prueba (\"+15,9 %\", \"de 3 % a 5 %\") y lo de \"mil millones\" en ventas son dichos suyos, y vende mentoría y herramientas con enlace de afiliado." },
+    { p: "Fogarty dice probar todo con pruebas A/B. ¿Lo hago con mi tienda nueva?",
+      r: "No como él. Con pocas visitas una prueba de un detalle nunca da un resultado claro; él mismo dice que por debajo de unos 200.000 dólares al año primero se arreglan los anuncios. Prueba cambios grandes y apóyate en encuestas y en lo que preguntan los clientes por WhatsApp." },
+    { p: "Fogarty arrancó con preventa: cobró antes de tener el producto. ¿Sirve en Colombia?",
+      r: "Con contra entrega, no de la misma forma, porque el cliente paga al recibir. Además a él la aduana le retuvo el envío cinco semanas con 400 clientes esperando. Si haces preventa con pago anticipado, di la fecha real y cúmplela; si no, valida con pocas unidades antes de importar." },
+    { p: "En uno de sus videos, dos invitados sugieren usar cuentas de familiares o esconder la ubicación para que Meta no te bloquee. ¿Vale?",
+      r: "No. Es evadir los controles de la plataforma: si te detectan, pierdes todas las cuentas ligadas. Lo que sí sirve es lo que también dicen ahí: empresa registrada, contenido propio, productos que cumplan las políticas, buena página y atención rápida." },
   ],
 
   notebooklm: {
