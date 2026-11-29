@@ -36,9 +36,10 @@ window.TABLERO = {
       quien: "De Medellín; su comunidad está entre las 4 más grandes del directorio de Dropi. Casi todo su contenido son videos cortos: en YouTube tiene un solo video largo de negocio, y es sobre todo promoción de su academia. Aporta poco y concreto: vender en otros países de Dropi (Ecuador y Panamá cobran en dólares) y la regla de vender a unas tres veces el costo. Sus cifras son dichas por él." },
     { nombre: "Ben Francis", url: "https://www.youtube.com/@BenFrancis", estado: "aprendido", total: 21, procesados: 21,
       quien: "Inglés; fundó Gymshark a los 19 años cosiendo la ropa él mismo. Resultados públicos: en 2020 un fondo compró cerca del 21 % con una valoración de más de 1.000 millones de libras, reportada por la prensa. Aporta cómo crecer con comunidad y atletas, probar por escalones, invertir en la operación antes de que haga falta y contratar gente mejor que tú. Se tomaron 21 de sus 90 videos largos, los de negocio; sus cifras anuales son dichas por él." },
+    { nombre: "Andrey Business", url: "https://www.youtube.com/@andreybusiness690", estado: "aprendido", total: 20, procesados: 20,
+      quien: "Andrey Rojas, de Bucaramanga; dropshipping contra entrega en Latinoamérica con Dropi y comunidad del directorio de Dropi. Dice llevar más de 300.000 pedidos. Es el más fuerte en los números de la contra entrega: CPA por entrega, costeo con peor escenario, devoluciones, novedades, diagnóstico de anuncios e importar a Colombia. Se tomaron 20 de sus 411 videos largos, los de método. Vende mentoría y herramientas propias; sus cifras son dichas por él." },
   ],
   siguientes: [
-    { nombre: "Andrey Business", por: "Bucaramanga; dropshipping contra entrega en Latinoamérica, comunidad del directorio de Dropi. Sus ventas son autodeclaradas." },
     { nombre: "Ezra Firestone (Smart Marketer)", por: "Estadounidense; fundador de marcas de e-commerce y de una agencia de anuncios. Sus resultados se conocen sobre todo por lo que él publica." },
   ],
 
@@ -112,6 +113,10 @@ window.TABLERO = {
       r: "No hay garantía, y Ben Francis lo dice: parte de su éxito fue la época (casi nadie mandaba producto a youtubers) y un producto que no existía. Lo copiable es el principio: hacer lo que tu propia comunidad quiere, escoger a los que la representan de verdad y probar cada paso con poca plata." },
     { p: "¿Tengo que crecer hasta volverme una empresa grande?",
       r: "No. Ben Francis, que llevó Gymshark a más de 1.000 millones de libras, dice que en la mayoría de casos tiene sentido quedarse como negocio pequeño que da buena vida: crecer trae más riesgo, más horas y más costos fijos." },
+    { p: "¿Dropi o MasterShop?",
+      r: "Depende de tus números. En la prueba de Andrey Business, MasterShop salió más barato en unas transportadoras y más caro en otras, y Dropi pagaba todos los días. Él es afiliado de Dropi. Simula tu propio pedido típico en ambas, con tus ciudades, y compara flete, días de pago, soporte y cobro por devoluciones." },
+    { p: "¿Puedo traer de China por un casillero en EE. UU. para pagar menos arancel?",
+      r: "No como truco. El arancel depende del país de origen de la mercancía, no de por dónde pase: un producto hecho en China sigue siendo de origen chino aunque llegue desde Miami. Declararlo de otra forma puede ser evasión. Pregúntale a un agente de aduanas antes de importar." },
   ],
 
   notebooklm: {

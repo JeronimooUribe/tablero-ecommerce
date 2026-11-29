@@ -477,4 +477,18 @@ window.CONCEPTOS = [
     enTema: "Ben Francis dice que dar el salto a empresa trae más riesgo, más horas y más costos (el equipo se come la utilidad), y que en la mayoría de casos quedarse pequeño tiene sentido.",
     pregunta: { p: "¿Qué cambia cuando pasas de negocio de estilo de vida a empresa?", r: "Contratas equipo y sistemas: crece la base de costos y el riesgo, y la utilidad del dueño baja al principio a cambio de poder crecer más." },
     video: { id: "zXpD_ERK-tw", t: "8:26" } },
+
+  // Octavo referente: Andrey Business (contra entrega en Colombia)
+  { id: "cpa-entrega", grupo: "numeros", nombre: "CPA por entrega",
+    que: "Lo que de verdad te cuesta en anuncios cada venta que se entrega y se cobra: el CPA de Meta dividido por la parte de pedidos que sí llega.",
+    analogia: "Es como el precio real de un pasaje cuando la mitad de las veces el bus no sale: lo pagas igual y viajas menos.",
+    enTema: "Fórmula de Andrey: CPA de Meta ÷ [(1 − cancelación) × (1 − devolución)]. Con 20.000, 20 % y 20 %, cada entrega cuesta unos 31.250.",
+    pregunta: { p: "¿Por qué el CPA de Meta engaña en contra entrega?", r: "Porque cuenta pedidos, no entregas: los cancelados y devueltos también costaron anuncios y no te pagaron." },
+    video: { id: "02Xt2eBcuEU", t: "12:00" } },
+  { id: "subpartida", grupo: "producto", nombre: "Subpartida arancelaria",
+    que: "El código de 10 dígitos que clasifica cada producto en aduana y define su arancel, su IVA y qué permisos necesita para entrar al país.",
+    analogia: "Es la cédula del producto en la aduana: con ella saben quién es y qué le cobran.",
+    enTema: "Andrey pide la subpartida al fabricante y la verifica en la consulta de aranceles de la DIAN antes de importar; cosméticos y perfumes además piden registro del INVIMA.",
+    pregunta: { p: "¿Qué pasa si importas cosméticos sin registro sanitario?", r: "La mercancía puede quedar retenida en aduana aunque hayas pagado los impuestos." },
+    video: { id: "Mqma3fwR27g", t: "4:20" } },
 ];

@@ -1049,5 +1049,105 @@ window.VIDEOS = {
 "titulo": "I'm Not Gymshark CEO Anymore",
 "canal": "Ben Francis",
 "dur": "15:37"
+},
+"oalBs_MkIxc": {
+"titulo": "Reducción de Devoluciones: De 30% a 15% con Este Sistema",
+"canal": "Andrey Business",
+"dur": "39:10"
+},
+"EUUVtrH_JJc": {
+"titulo": "CONFIRMACIONES AUTOMÁTICAS CON IA | El secreto que usan los dropshippers",
+"canal": "Andrey Business",
+"dur": "45:47"
+},
+"syBFOlTH2sQ": {
+"titulo": "Cómo Costear Productos de DROPI para Dropshipping en 2026",
+"canal": "Andrey Business",
+"dur": "21:56"
+},
+"02Xt2eBcuEU": {
+"titulo": "La verdad sobre tus ganancias en Dropshipping: Calculadora paso a paso",
+"canal": "Andrey Business",
+"dur": "42:11"
+},
+"pfbYxZwROzc": {
+"titulo": "¿10 Pedidos al Día en Dropshipping Son Rentables? La Verdad",
+"canal": "Andrey Business",
+"dur": "16:56"
+},
+"6znEu80EynU": {
+"titulo": "El problema de DROPI y las Devoluciones Injustificadas",
+"canal": "Andrey Business",
+"dur": "21:54"
+},
+"f1fUXS2n6wk": {
+"titulo": "El sistema 'Kill/Fix/Go' para testear productos en Facebook Ads",
+"canal": "Andrey Business",
+"dur": "1:11:07"
+},
+"Sa1Z8_zGtXk": {
+"titulo": "La Estructura de Campañas Que Separa a Ganadores de Quemadores de Presupuesto",
+"canal": "Andrey Business",
+"dur": "30:57"
+},
+"x5Wj_VV9hAo": {
+"titulo": "Reducir Costo por Adquisición Dropshipping: 7 Estrategias",
+"canal": "Andrey Business",
+"dur": "21:14"
+},
+"r51J5_HwryM": {
+"titulo": "Escalar Facebook Ads Dropshipping: Sin Perder Dinero",
+"canal": "Andrey Business",
+"dur": "11:29"
+},
+"8icXSJJYjdk": {
+"titulo": "El fin de los productos basura: Validación real para Dropshipping 2026",
+"canal": "Andrey Business",
+"dur": "41:29"
+},
+"8gXCijB4mw0": {
+"titulo": "Producto No Ganador: Cómo Identificarlo en Dropshipping",
+"canal": "Andrey Business",
+"dur": "22:45"
+},
+"tRpijBKIWlQ": {
+"titulo": "300 Mil Pedidos en Shopify: Todo lo que Aprendí (Real)",
+"canal": "Andrey Business",
+"dur": "20:30"
+},
+"WUVTBgVOs10": {
+"titulo": "Las razones por las cuáles tu negocio de dropshipping quebró",
+"canal": "Andrey Business",
+"dur": "46:06"
+},
+"RaerZNMu0d0": {
+"titulo": "La GRAN ESTAFA de las Mentorias de Dropshipping en 2026",
+"canal": "Andrey Business",
+"dur": "25:43"
+},
+"1ftCVTqNRJM": {
+"titulo": "Dropi vs MasterShop 2026: Cuál es Mejor para Dropshipping Colombia",
+"canal": "Andrey Business",
+"dur": "18:29"
+},
+"Mqma3fwR27g": {
+"titulo": "Importar desde China a Colombia Sin Problemas de Aduana",
+"canal": "Andrey Business",
+"dur": "22:29"
+},
+"YKA-Q0w-fZ4": {
+"titulo": "Estrategia Q4 Dropshipping: Maximiza Ventas en Temporada",
+"canal": "Andrey Business",
+"dur": "19:01"
+},
+"AZjHloSMl0M": {
+"titulo": "Tiktok ads para Dropshipping (la ESTRATEGIA de TESTEO que usamos en 2026)",
+"canal": "Andrey Business",
+"dur": "13:15"
+},
+"lVhFedeIyHE": {
+"titulo": "META ADS ya no es RENTABLE para hacer DROPSHIPPING?",
+"canal": "Andrey Business",
+"dur": "16:48"
 }
 };
