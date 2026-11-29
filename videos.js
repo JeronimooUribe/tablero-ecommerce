@@ -1324,5 +1324,45 @@ window.VIDEOS = {
 "titulo": "Este es el último video de EcomDropTV",
 "canal": "EcomDropTV",
 "dur": "15:13"
+},
+"fN74p7djyfs": {
+"titulo": "Que tal es Dropi: Mi experiencia buena y mala (ACTUALIZADO 2026: Ver Descripción)",
+"canal": "Steven Creaccion",
+"dur": "23:05"
+},
+"_QNJJ2KnWGY": {
+"titulo": "¿Por qué VOLVÍ a DROPI y cómo facturé $29M? (Caso Real 2026)",
+"canal": "Steven Creaccion",
+"dur": "25:38"
+},
+"AeYwowwWIO4": {
+"titulo": "Dropshipping con IA: tu negocio listo en horas, no en semanas (GRATIS)",
+"canal": "Steven Creaccion",
+"dur": "1:11:16"
+},
+"WThTg5q92Zw": {
+"titulo": "Cómo validar una idea de negocio con Claude (agentes gratis)",
+"canal": "Steven Creaccion",
+"dur": "19:21"
+},
+"jwl-Ibhb7_4": {
+"titulo": "Clase 1 | Como ganar dinero desde la primera semana ¡Curso Dropshipping!",
+"canal": "Steven Creaccion",
+"dur": "11:17"
+},
+"bQDzakqd-rE": {
+"titulo": "Clase 6 | Crear Campaña de Prueba ¡Curso Dropshipping!",
+"canal": "Steven Creaccion",
+"dur": "47:41"
+},
+"5s2vGJ0gYIY": {
+"titulo": "Clase 8 | como despachar pedidos en dropi ¡Curso Dropshipping!",
+"canal": "Steven Creaccion",
+"dur": "17:03"
+},
+"u3G52ac24uI": {
+"titulo": "Clase 4 | Cómo Encontrar Productos Ganadores ¡Curso Dropshipping!",
+"canal": "Steven Creaccion",
+"dur": "15:49"
 }
 };

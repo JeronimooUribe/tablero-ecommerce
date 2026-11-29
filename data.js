@@ -42,9 +42,10 @@ window.TABLERO = {
       quien: "El canal de Ezra Firestone, estadounidense: fundador de BOOM!, una marca de maquillaje para mujeres mayores, de la agencia Smart Marketer y de las apps Zipify para Shopify. Aporta la receta más detallada de página de producto, la fórmula de video \"amor, demostración, amor\", cómo subir el valor del pedido y cómo armar las ventas de temporada. Se tomaron 20 de sus 149 videos largos. Vende apps, agencia y cursos; sus cifras son dichas por él." },
     { nombre: "EcomDropTV", url: "https://www.youtube.com/@EcomDropTV", estado: "aprendido", total: 15, procesados: 15,
       quien: "Andrés Orjuela, de Facatativá; comunidad del directorio de Dropi y unos 31.000 suscriptores. Aporta cómo vender por WhatsApp sin tienda (anuncios de mensajes, guion, etiquetas, catálogo), las bodegas mayoristas del centro de Bogotá y cómo poner el precio. Se tomaron 15 de sus 139 videos largos. Cerró el canal en 2026 para dedicarse a su e-commerce; sus cifras son dichas por él." },
+    { nombre: "Steven Creaccion", url: "https://www.youtube.com/@steven.creaccion", estado: "aprendido", total: 8, procesados: 8,
+      quien: "Colombiano; comunidad del directorio de Dropi y unos 28.000 suscriptores. Aporta la cara mala de Dropi (garantías que no se resuelven) y cómo volvió, lo que de verdad retiró frente a lo que entró, y cómo usa IA para validar ideas y montar el negocio. Se tomaron 8 de sus 51 videos largos; el resto son tutoriales de herramientas. Vende comunidad y enlaces de referido; sus cifras son dichas por él." },
   ],
   siguientes: [
-    { nombre: "Steven Creaccion", por: "Colombia; comunidad del directorio de Dropi con unos 28.000 suscriptores en YouTube; e-commerce con IA y automatización. Sus ventas son autodeclaradas." },
     { nombre: "Kamil Sattar (Ecom King)", por: "Inglés; uno de los canales de e-commerce más grandes del mundo. Sus resultados se conocen sobre todo por lo que él publica." },
   ],
 
